@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "lwkb-001",
+    "title": "试用期拒绝违法超时加班，不能被认定为不符合录用条件",
+    "tags": [
+      "试用期",
+      "加班费",
+      "违法解除",
+      "赔偿金2N",
+      "规章制度"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称；裁决为终局裁决）",
+    "path": "cases/probation/lwkb-001-refuse-illegal-overtime-probation.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "probation",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-002",
+    "title": "签订“放弃加班费”“奋斗者计划”协议后，仍可依法主张加班费",
+    "tags": [
+      "加班费",
+      "格式条款",
+      "劳动合同无效条款"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/overtime-pay/lwkb-002-waiver-of-overtime-pay-void.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-003",
+    "title": "公司未走加班审批手续，不等于可以不认定加班事实",
+    "tags": [
+      "加班费",
+      "举证责任",
+      "规章制度",
+      "取证"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "劳动人事争议仲裁委员会作出裁决后，一审法院判决与裁决一致，公司未上诉，判决已生效（官方未公布法院名称和案号）",
+    "path": "cases/overtime-pay/lwkb-003-overtime-without-approval-form.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-004",
+    "title": "约定“工资已含加班费”的包薪制，仍须依法足额支付加班费",
+    "tags": [
+      "加班费",
+      "包薪制",
+      "最低工资"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称；裁决为终局裁决）",
+    "path": "cases/overtime-pay/lwkb-004-inclusive-salary-overtime-shortfall.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-005",
+    "title": "未经协商大幅增加工作任务构成变相强迫加班，拒绝后被辞可获赔偿",
+    "tags": [
+      "加班费",
+      "违法解除",
+      "赔偿金2N",
+      "变更劳动合同"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称；裁决为终局裁决）",
+    "path": "cases/overtime-pay/lwkb-005-unilateral-workload-increase.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-006",
+    "title": "加班费争议中，单位掌握考勤却不提交的，应承担不利后果",
+    "tags": [
+      "加班费",
+      "举证责任",
+      "取证"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称；裁决为终局裁决）",
+    "path": "cases/overtime-pay/lwkb-006-overtime-burden-of-proof.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-007",
+    "title": "被派遣劳动者超时加班发生工亡，用工单位与劳务派遣单位应连带赔偿",
+    "tags": [
+      "加班费",
+      "工伤",
+      "劳务派遣",
+      "连带责任"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "一审、二审人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/overtime-pay/lwkb-007-dispatch-overtime-work-injury-joint-liability.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-008",
+    "title": "以规章制度把加班起算点故意推后，不能据此否定已申请的加班事实",
+    "tags": [
+      "加班费",
+      "规章制度"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "一审、二审人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/overtime-pay/lwkb-008-handbook-cannot-deny-overtime.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-009",
+    "title": "离职文件签字“加班费已结清”与事实不符的，仍可请求支付欠付加班费",
+    "tags": [
+      "加班费",
+      "离职结算",
+      "劳务派遣"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "一审、二审人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/overtime-pay/lwkb-009-settlement-form-not-true-waiver.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-010",
+    "title": "加班费属于劳动报酬，劳动关系终止后一年内申请仲裁一般不超过时效",
+    "tags": [
+      "加班费",
+      "仲裁时效"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2021-08-26",
+    "court": "一审人民法院（官方发布未列明具体法院名称；双方未上诉，判决已生效）",
+    "path": "cases/overtime-pay/lwkb-010-overtime-arbitration-limitation.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/319151.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第二批，超时加班）"
+  },
+  {
+    "id": "lwkb-011",
+    "title": "名为“合作经营”、实为劳动管理的，应当认定存在劳动关系",
+    "tags": [
+      "新就业形态",
+      "书面劳动合同",
+      "二倍工资",
+      "合作协议"
+    ],
+    "case_no": "（2017）京0108民初45496号；（2018）京01民终5911号；（2019）京民申986号",
+    "date": "2022-07-06",
+    "court": "一审北京市海淀区人民法院，二审北京市第一中级人民法院，再审审查北京市高级人民法院",
+    "path": "cases/unsigned-contract/lwkb-011-guiding-179-cooperation-as-employment.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/364631.html",
+    "theme": "unsigned-contract",
+    "source_type": "最高人民法院指导性案例（第32批，指导案例179号）"
+  },
+  {
+    "id": "lwkb-012",
+    "title": "判断违法解除，以解除通知载明的理由为准，单位不能事后补理由",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "举证责任"
+    ],
+    "case_no": "（2018）苏0724民初2732号；（2019）苏07民终658号",
+    "date": "2022-07-06",
+    "court": "一审江苏省灌南县人民法院，二审江苏省连云港市中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-012-guiding-180-dismissal-notice-grounds.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/364641.html",
+    "theme": "layoff-compensation",
+    "source_type": "最高人民法院指导性案例（第32批，指导案例180号）"
+  },
+  {
+    "id": "lwkb-013",
+    "title": "管理人员纵容职场性骚扰或干扰调查的，单位依法解除一般不构成违法",
+    "tags": [
+      "性骚扰",
+      "职场霸凌",
+      "违法解除",
+      "规章制度"
+    ],
+    "case_no": "请以指导案例181号官方全文为准；本条不编造案号",
+    "date": "2022-07-06",
+    "court": "审理经过劳动仲裁及诉讼，生效裁判认定公司解除合法（具体终审法院及案号见最高人民法院指导案例181号全文）",
+    "path": "cases/workplace-bullying/lwkb-013-guiding-181-harassment-manager-dismissal.md",
+    "source_url": "https://www.court.gov.cn/fabu/xiangqing/364651.html",
+    "theme": "workplace-bullying",
+    "source_type": "最高人民法院指导性案例（第32批，指导案例181号）"
+  },
+  {
+    "id": "lwkb-014",
+    "title": "奖金条件已成就，单位无正当理由拒绝审批的，仍应按规定发放",
+    "tags": [
+      "年终奖",
+      "劳动报酬",
+      "诚实信用"
+    ],
+    "case_no": "（2018）苏0104民初6032号；（2018）苏01民终10066号",
+    "date": "2022-07-06",
+    "court": "一审南京市秦淮区人民法院，二审江苏省南京市中级人民法院",
+    "path": "cases/other/lwkb-014-guiding-182-bonus-approval-duty.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/364661.html",
+    "theme": "other",
+    "source_type": "最高人民法院指导性案例（第32批，指导案例182号）"
+  },
+  {
+    "id": "lwkb-015",
+    "title": "非因劳动者单方过失或主动辞职而离职，符合条件的仍可主张年终奖",
+    "tags": [
+      "年终奖",
+      "违法解除",
+      "二倍工资"
+    ],
+    "case_no": "（2018）沪0101民初10726号；（2018）沪02民终11292号",
+    "date": "2022-07-06",
+    "court": "一审上海市黄浦区人民法院，二审上海市第二中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-015-guiding-183-year-end-bonus-after-dismissal.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/364671.html",
+    "theme": "layoff-compensation",
+    "source_type": "最高人民法院指导性案例（第32批，指导案例183号）"
+  },
+  {
+    "id": "lwkb-016",
+    "title": "约定“仲裁诉讼期间不计入竞业限制期限”的条款无效",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "（2017）京0108民初45728号；（2018）京01民终5826号",
+    "date": "2022-07-06",
+    "court": "一审北京市海淀区人民法院，二审北京市第一中级人民法院",
+    "path": "cases/non-compete/lwkb-016-guiding-184-noncompete-period-suspension-void.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/364681.html",
+    "theme": "non-compete",
+    "source_type": "最高人民法院指导性案例（第32批，指导案例184号）"
+  },
+  {
+    "id": "lwkb-017",
+    "title": "仅因地域等与工作内在要求无关的因素拒绝录用，构成就业歧视",
+    "tags": [
+      "就业歧视"
+    ],
+    "case_no": "（2019）浙0192民初6405号；（2020）浙01民终736号",
+    "date": "2022-07-06",
+    "court": "一审杭州互联网法院，二审杭州市中级人民法院",
+    "path": "cases/other/lwkb-017-guiding-185-regional-employment-discrimination.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/364691.html",
+    "theme": "other",
+    "source_type": "最高人民法院指导性案例（第32批，指导案例185号）"
+  },
+  {
+    "id": "lwkb-018",
+    "title": "判断竞业限制中的竞争关系，不能只看营业执照经营范围是否重合",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "（2021）沪0115民初35993号；（2021）沪01民终12282号",
+    "date": "2022-12-09",
+    "court": "一审上海市浦东新区人民法院，二审上海市第一中级人民法院",
+    "path": "cases/non-compete/lwkb-018-guiding-190-competition-not-just-business-scope.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/382491.html",
+    "theme": "non-compete",
+    "source_type": "最高人民法院指导性案例（第34批，指导案例190号）"
+  },
+  {
+    "id": "lwkb-019",
+    "title": "平台或合作企业对劳动者实施支配性劳动管理的，应当认定劳动关系",
+    "tags": [
+      "新就业形态",
+      "平台用工"
+    ],
+    "case_no": "（2021）沪0117民初600号；（2021）沪01民终11591号",
+    "date": "2024-12-24",
+    "court": "一审上海市松江区人民法院，二审上海市第一中级人民法院",
+    "path": "cases/other/lwkb-019-guiding-237-platform-dominant-control.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/450721.html",
+    "theme": "other",
+    "source_type": "最高人民法院指导性案例（第42批，指导性案例237号）"
+  },
+  {
+    "id": "lwkb-020",
+    "title": "要求骑手注册个体工商户再签协议，仍应依据实际用工认定劳动关系",
+    "tags": [
+      "新就业形态",
+      "平台用工",
+      "个体工商户外观"
+    ],
+    "case_no": "（2020）苏0505民初5582号",
+    "date": "2024-12-24",
+    "court": "江苏省苏州市虎丘区人民法院（双方未上诉，判决已生效）",
+    "path": "cases/other/lwkb-020-guiding-238-individual-business-facade.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/450731.html",
+    "theme": "other",
+    "source_type": "最高人民法院指导性案例（第42批，指导性案例238号）"
+  },
+  {
+    "id": "lwkb-021",
+    "title": "主播对收益有议价权且不受劳动纪律约束的，经纪要求不等于劳动管理",
+    "tags": [
+      "新就业形态",
+      "网络主播"
+    ],
+    "case_no": "（2022）京0105民初9090号；（2023）京03民终7051号",
+    "date": "2024-12-24",
+    "court": "一审北京市朝阳区人民法院，二审北京市第三中级人民法院",
+    "path": "cases/other/lwkb-021-guiding-239-anchor-no-employment.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/450741.html",
+    "theme": "other",
+    "source_type": "最高人民法院指导性案例（第42批，指导性案例239号）"
+  },
+  {
+    "id": "lwkb-022",
+    "title": "代驾平台必要的运营管理和风控，不等于支配性劳动管理",
+    "tags": [
+      "新就业形态",
+      "二倍工资",
+      "平台用工"
+    ],
+    "case_no": "（2023）京01民终6036号",
+    "date": "2024-12-24",
+    "court": "一审后经北京市第一中级人民法院二审",
+    "path": "cases/unsigned-contract/lwkb-022-guiding-240-ride-hailing-no-employment.md",
+    "source_url": "https://www.court.gov.cn/shenpan/xiangqing/450751.html",
+    "theme": "unsigned-contract",
+    "source_type": "最高人民法院指导性案例（第42批，指导性案例240号）"
+  },
+  {
+    "id": "lwkb-023",
+    "title": "网约货车司机受平台派单、监控和奖惩管理的，应认定劳动关系并支付经济补偿",
+    "tags": [
+      "新就业形态",
+      "平台用工",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-05-26",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/other/lwkb-023-batch3-truck-driver-employment.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/401172.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第三批，新就业形态）"
+  },
+  {
+    "id": "lwkb-024",
+    "title": "网约配送员与平台企业之间是否存在劳动关系，应依据劳动管理事实认定",
+    "tags": [
+      "新就业形态",
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-05-26",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/other/lwkb-024-batch3-delivery-rider.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/401172.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第三批，新就业形态）"
+  },
+  {
+    "id": "lwkb-025",
+    "title": "外卖平台合作企业通过劳务公司招用配送员时，应认定与谁存在劳动关系",
+    "tags": [
+      "新就业形态",
+      "劳务派遣",
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-05-26",
+    "court": "劳动人事争议仲裁委员会或人民法院（以官方全文为准）",
+    "path": "cases/other/lwkb-025-batch3-multi-layer-dispatch.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/401172.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第三批，新就业形态）"
+  },
+  {
+    "id": "lwkb-026",
+    "title": "劳动者注册个体工商户后再与平台订立合作协议，仍可能被认定劳动关系",
+    "tags": [
+      "新就业形态",
+      "个体工商户外观",
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-05-26",
+    "court": "劳动人事争议仲裁委员会或人民法院（以官方全文为准）",
+    "path": "cases/other/lwkb-026-batch3-individual-business-agreement.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/401172.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第三批，新就业形态）"
+  },
+  {
+    "id": "lwkb-027",
+    "title": "判断网络主播与文化传播公司是否存在劳动关系，关键看是否属于劳动管理",
+    "tags": [
+      "新就业形态",
+      "网络主播"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-05-26",
+    "court": "劳动人事争议仲裁委员会或人民法院（以官方全文为准）",
+    "path": "cases/other/lwkb-027-batch3-livestream-management.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/401172.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第三批，新就业形态）"
+  },
+  {
+    "id": "lwkb-028",
+    "title": "网约家政服务人员与家政公司是否存在劳动关系，应看是否符合订立劳动合同的情形",
+    "tags": [
+      "新就业形态",
+      "家政"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-05-26",
+    "court": "劳动人事争议仲裁委员会或人民法院（以官方全文为准）",
+    "path": "cases/other/lwkb-028-batch3-domestic-worker.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/401172.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第三批，新就业形态）"
+  },
+  {
+    "id": "lwkb-029",
+    "title": "用人单位不能通过订立承包合同规避劳动关系",
+    "tags": [
+      "合作协议",
+      "工伤",
+      "劳动关系认定"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "审理法院（官方发布未列明具体名称）；此前劳动人事争议仲裁委员会支持确认劳动关系",
+    "path": "cases/other/lwkb-029-spc2024-contractor-disguise.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/431252.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的劳动争议典型案例（2024年4月30日）"
+  },
+  {
+    "id": "lwkb-030",
+    "title": "连续订立二次固定期限合同后，符合条件的劳动者对无固定期限合同有单方选择权",
+    "tags": [
+      "无固定期限劳动合同",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/layoff-compensation/lwkb-030-spc2024-open-ended-contract-option.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/431252.html",
+    "theme": "layoff-compensation",
+    "source_type": "最高人民法院发布的劳动争议典型案例（2024年4月30日）"
+  },
+  {
+    "id": "lwkb-031",
+    "title": "竞业限制协议不能限制不负有保密义务的普通劳动者的自主择业权",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/non-compete/lwkb-031-spc2024-massage-therapist-not-restricted.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/431252.html",
+    "theme": "non-compete",
+    "source_type": "最高人民法院发布的劳动争议典型案例（2024年4月30日）"
+  },
+  {
+    "id": "lwkb-032",
+    "title": "劳动者配偶投资经营与原单位有竞争关系的企业，可构成违反竞业限制",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/non-compete/lwkb-032-spc2024-spouse-competing-business.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/431252.html",
+    "theme": "non-compete",
+    "source_type": "最高人民法院发布的劳动争议典型案例（2024年4月30日）"
+  },
+  {
+    "id": "lwkb-033",
+    "title": "研发人员辞职后拒不交接工作造成损失的，应承担赔偿责任",
+    "tags": [
+      "违法解除",
+      "工作交接"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "劳动仲裁不予受理后，公司诉至人民法院（官方未列明法院名称）",
+    "path": "cases/other/lwkb-033-spc2024-handover-liability.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/431252.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的劳动争议典型案例（2024年4月30日）"
+  },
+  {
+    "id": "lwkb-034",
+    "title": "男职工在妻子生育后依法享受护理假，假期视为出勤并应照发工资",
+    "tags": [
+      "护理假",
+      "三期女职工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/other/lwkb-034-spc2024-paternity-nursing-leave.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/431252.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的劳动争议典型案例（2024年4月30日）"
+  },
+  {
+    "id": "lwkb-035",
+    "title": "工伤职工仅持医院病休建议、不配合鉴定的，不能当然延长停工留薪期",
+    "tags": [
+      "工伤",
+      "停工留薪期"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/other/lwkb-035-batch4-stop-work-salary-period.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/462311.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第四批）"
+  },
+  {
+    "id": "lwkb-036",
+    "title": "用人单位不得因女职工怀孕擅自调岗并降低工资待遇",
+    "tags": [
+      "三期女职工",
+      "调岗",
+      "降薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/forced-resignation/lwkb-036-batch4-pregnant-transfer-pay-cut.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/462311.html",
+    "theme": "forced-resignation",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第四批）"
+  },
+  {
+    "id": "lwkb-037",
+    "title": "用人单位未依法缴纳养老保险，病亡职工遗属可请求补足抚恤金差额",
+    "tags": [
+      "社会保险"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-16",
+    "court": "劳动人事争议仲裁委员会（以官方全文为准）",
+    "path": "cases/other/lwkb-037-batch4-pension-survivors-allowance.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/462311.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第四批）"
+  },
+  {
+    "id": "lwkb-038",
+    "title": "劳动者自行承担了用人单位应缴未缴的社会保险费的，用人单位应予赔偿",
+    "tags": [
+      "社会保险"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-16",
+    "court": "劳动人事争议仲裁委员会（以官方全文为准）",
+    "path": "cases/other/lwkb-038-batch4-employee-paid-social-insurance.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/462311.html",
+    "theme": "other",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第四批）"
+  },
+  {
+    "id": "lwkb-039",
+    "title": "普通保安难以知悉商业秘密的，竞业限制条款对其不具有约束力",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/non-compete/lwkb-039-batch4-security-guard-noncompete-invalid.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/462311.html",
+    "theme": "non-compete",
+    "source_type": "人力资源社会保障部、最高人民法院联合发布的典型案例（第四批）"
+  },
+  {
+    "id": "lwkb-040",
+    "title": "建设工程转包给个人后发生工伤，承包人仍须支付工伤保险待遇",
+    "tags": [
+      "工伤",
+      "转包"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-08-01",
+    "court": "审理法院（官方发布未列明具体名称）；仲裁已支持劳动者请求",
+    "path": "cases/other/lwkb-040-interp2-subcontract-work-injury.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/472681.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的《劳动争议司法解释（二）》配套典型案例"
+  },
+  {
+    "id": "lwkb-041",
+    "title": "关联企业混同用工时，人民法院可根据劳动者主张并结合案情认定劳动关系",
+    "tags": [
+      "混同用工",
+      "书面劳动合同"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-08-01",
+    "court": "审理法院（官方发布未列明具体名称）；仲裁未支持后劳动者起诉",
+    "path": "cases/unsigned-contract/lwkb-041-interp2-mixed-employment.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/472681.html",
+    "theme": "unsigned-contract",
+    "source_type": "最高人民法院发布的《劳动争议司法解释（二）》配套典型案例"
+  },
+  {
+    "id": "lwkb-042",
+    "title": "劳动者故意不订立书面劳动合同的，用人单位不支付二倍工资",
+    "tags": [
+      "二倍工资",
+      "书面劳动合同"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-08-01",
+    "court": "审理法院（官方发布未列明具体名称）；仲裁作出不予受理通知书后劳动者起诉",
+    "path": "cases/unsigned-contract/lwkb-042-interp2-employee-refuses-to-sign-contract.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/472681.html",
+    "theme": "unsigned-contract",
+    "source_type": "最高人民法院发布的《劳动争议司法解释（二）》配套典型案例"
+  },
+  {
+    "id": "lwkb-043",
+    "title": "竞业限制义务应与劳动者实际知悉的商业秘密范围相适应",
+    "tags": [
+      "竞业限制",
+      "商业秘密"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-08-01",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/non-compete/lwkb-043-interp2-noncompete-scope-match-secrets.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/472681.html",
+    "theme": "non-compete",
+    "source_type": "最高人民法院发布的《劳动争议司法解释（二）》配套典型案例"
+  },
+  {
+    "id": "lwkb-044",
+    "title": "劳动者违反在职期间竞业限制约定，应依法承担违约责任",
+    "tags": [
+      "竞业限制",
+      "在职竞业"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-08-01",
+    "court": "仲裁不予受理后，公司诉至人民法院（官方未列明法院名称）",
+    "path": "cases/non-compete/lwkb-044-interp2-in-service-noncompete.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/472681.html",
+    "theme": "non-compete",
+    "source_type": "最高人民法院发布的《劳动争议司法解释（二）》配套典型案例"
+  },
+  {
+    "id": "lwkb-045",
+    "title": "约定不缴纳社会保险费无效，劳动者据此解除劳动合同有权请求经济补偿",
+    "tags": [
+      "社会保险",
+      "经济补偿",
+      "被迫解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-08-01",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/layoff-compensation/lwkb-045-interp2-no-social-insurance-clause-void.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/472681.html",
+    "theme": "layoff-compensation",
+    "source_type": "最高人民法院发布的《劳动争议司法解释（二）》配套典型案例"
+  },
+  {
+    "id": "lwkb-046",
+    "title": "因收取幼儿赠送的小额零食而开除教师，属于违法解除",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "规章制度"
+    ],
+    "case_no": "（2023）渝0107民初29151号；（2024）渝05民终5515号",
+    "date": "2024-10-31",
+    "court": "一审重庆市九龙坡区人民法院，二审重庆市第五中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-046-ref-kindergarten-chocolate-dismissal.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/446321.html",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例（最高人民法院官网转载）"
+  },
+  {
+    "id": "lwkb-047",
+    "title": "普通冷菜厨师“无密可保”的，竞业限制协议不具约束力",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "（2023）苏0191民初7212号；（2024）苏01民终1476号",
+    "date": "2025-06-19",
+    "court": "一审江苏省江宁经济技术开发区人民法院，二审江苏省南京市中级人民法院",
+    "path": "cases/non-compete/lwkb-047-ref-chef-noncompete-no-secrets.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/468431.html",
+    "theme": "non-compete",
+    "source_type": "人民法院案例库入库参考案例（最高人民法院官网转载）"
+  },
+  {
+    "id": "lwkb-048",
+    "title": "以“下班前一分钟离开工位”累计早退为由开除，属于违法解除",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "加班费",
+      "规章制度"
+    ],
+    "case_no": "武劳人仲东办裁字（2023）492号；（2023）鄂0192民初7160号；（2024）鄂01民终12126号",
+    "date": "2025-07-03",
+    "court": "一审湖北省武汉东湖新技术开发区人民法院，二审湖北省武汉市中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-048-ref-one-minute-early-leave.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/469681.html",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例（入库编号2025-07-2-186-001，最高人民法院官网转载）"
+  },
+  {
+    "id": "lwkb-049",
+    "title": "线上加班费应结合加班频率、时长、工资标准和工作内容等因素认定",
+    "tags": [
+      "加班费",
+      "线上加班",
+      "取证"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-01-25",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/overtime-pay/lwkb-049-wage2024-online-overtime.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/423922.html",
+    "theme": "overtime-pay",
+    "source_type": "人力资源社会保障部、最高人民法院、中华全国总工会联合发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-050",
+    "title": "用人单位变更工资支付方式应与劳动者协商一致",
+    "tags": [
+      "降薪",
+      "劳动报酬"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-01-25",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/forced-resignation/lwkb-050-wage2024-change-pay-method.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/423922.html",
+    "theme": "forced-resignation",
+    "source_type": "人力资源社会保障部、最高人民法院、中华全国总工会联合发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-051",
+    "title": "超龄劳动者正常提供劳动的，工资不得低于当地最低工资标准",
+    "tags": [
+      "超龄劳动者",
+      "最低工资"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-27",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/other/lwkb-051-wage2026-overage-minimum-wage.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/518671.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的人民法院治理欠薪典型案例"
+  },
+  {
+    "id": "lwkb-052",
+    "title": "无资质个人挂靠单位招用劳动者欠薪的，被挂靠单位应承担支付责任",
+    "tags": [
+      "劳动报酬",
+      "挂靠"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-27",
+    "court": "审理法院（官方发布未列明具体名称）",
+    "path": "cases/other/lwkb-052-wage2026-affiliation-wage-liability.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/518671.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的人民法院治理欠薪典型案例"
+  },
+  {
+    "id": "lwkb-053",
+    "title": "用人单位不得把办公电费等经营成本转嫁给劳动者并克扣工资",
+    "tags": [
+      "劳动报酬",
+      "规章制度"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-04-27",
+    "court": "珠海市香洲区人民法院",
+    "path": "cases/other/lwkb-053-gd2023-electricity-cost-shift.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1151344.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-054",
+    "title": "负有竞业义务的技术管理人员在限制期内入职竞争单位，应承担违约责任",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-04-27",
+    "court": "东莞市中级人民法院",
+    "path": "cases/non-compete/lwkb-054-gd2023-noncompete-breach.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1151344.html",
+    "theme": "non-compete",
+    "source_type": "广东省高级人民法院发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-055",
+    "title": "劳动合同约定超出法律规定范围的违约金，应认定无效",
+    "tags": [
+      "违约金"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-04-27",
+    "court": "广州市中级人民法院",
+    "path": "cases/other/lwkb-055-gd2023-illegal-penalty-clause.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1151344.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-056",
+    "title": "用人单位合理调岗属于依法行使用工自主权，拒不到岗连续旷工可合法解除",
+    "tags": [
+      "调岗",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-04-27",
+    "court": "肇庆市中级人民法院",
+    "path": "cases/forced-resignation/lwkb-056-gd2023-reasonable-transfer.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1151344.html",
+    "theme": "forced-resignation",
+    "source_type": "广东省高级人民法院发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-057",
+    "title": "家属获得交通事故民事赔偿后，仍可向未参保的用人单位主张工伤保险待遇",
+    "tags": [
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-04-27",
+    "court": "茂名市中级人民法院",
+    "path": "cases/other/lwkb-057-gd2023-work-injury-and-tort.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1151344.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-058",
+    "title": "隐瞒竞争身份入职并窃取商业秘密的，应承担违约赔偿责任",
+    "tags": [
+      "商业秘密"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-04-27",
+    "court": "中山市中级人民法院",
+    "path": "cases/other/lwkb-058-gd2023-trade-secret-theft.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1151344.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-059",
+    "title": "以公司股权变动为由解除劳动合同，不属于“客观情况发生重大变化”",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "客观情况变化"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-04-27",
+    "court": "珠海市中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-059-gd2023-equity-change-not-material-change.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1151344.html",
+    "theme": "layoff-compensation",
+    "source_type": "广东省高级人民法院发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-060",
+    "title": "用人单位单方降薪，劳动者未立即提出异议不能视为默认",
+    "tags": [
+      "降薪",
+      "被迫解除",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-04-27",
+    "court": "深圳市中级人民法院",
+    "path": "cases/forced-resignation/lwkb-060-gd2023-unilateral-pay-cut.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1151344.html",
+    "theme": "forced-resignation",
+    "source_type": "广东省高级人民法院发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-061",
+    "title": "发出聘用通知后又拒绝建立劳动关系，构成预约合同违约",
+    "tags": [
+      "录用通知",
+      "试用期"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "广州市中级人民法院",
+    "path": "cases/probation/lwkb-061-gd2024-offer-breach.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "probation",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-062",
+    "title": "幼儿住院请育儿假或事假未获批准即按旷工解除，构成违法解除",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "育儿假"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "东莞市中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-062-gd2024-parental-leave-dismissal.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "layoff-compensation",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-063",
+    "title": "通过对赌协议把经营亏损从工资中扣除的约定无效",
+    "tags": [
+      "劳动报酬"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "深圳市中级人民法院",
+    "path": "cases/other/lwkb-063-gd2024-gambling-agreement-void.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-064",
+    "title": "严重超载危及安全生产并违反已告知的规章制度，用人单位可依法解除",
+    "tags": [
+      "违法解除",
+      "规章制度"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "韶关市中级人民法院",
+    "path": "cases/other/lwkb-064-gd2024-overloading-dismissal.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-065",
+    "title": "密切接触未成年人的工作人员有暴力犯罪记录的，单位应当及时解聘",
+    "tags": [
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "中山市第一人民法院",
+    "path": "cases/other/lwkb-065-gd2024-violence-record-school.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-066",
+    "title": "劳动合同终止后拒不为外籍劳动者注销工作许可证的，应承担相应责任",
+    "tags": [
+      "涉外用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "珠海市中级人民法院",
+    "path": "cases/other/lwkb-066-gd2024-foreigner-work-permit.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-067",
+    "title": "终止劳动合同的经济补偿应在离职时依法支付，不能用平时工资“提前抵充”",
+    "tags": [
+      "经济补偿",
+      "N+1"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "广东省高级人民法院",
+    "path": "cases/layoff-compensation/lwkb-067-gd2024-severance-must-be-paid-at-exit.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "layoff-compensation",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-068",
+    "title": "对视同缴费年限和养老保险待遇核定有异议，应向社会保险经办机构主张",
+    "tags": [
+      "社会保险"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "广东省高级人民法院",
+    "path": "cases/other/lwkb-068-gd2024-pension-years-agency.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-069",
+    "title": "用人单位不需要劳动者履行竞业限制的，应明确告知，否则仍应支付相应补偿",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "广州市劳动人事争议仲裁委员会",
+    "path": "cases/non-compete/lwkb-069-gd2024-release-noncompete-notice.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "non-compete",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-070",
+    "title": "未特别约定时，限制性股票行权收益不应计入竞业限制补偿计算基数",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-30",
+    "court": "深圳市劳动人事争议仲裁委员会",
+    "path": "cases/non-compete/lwkb-070-gd2024-rsu-not-in-noncompete-base.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1842476.html",
+    "theme": "non-compete",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-071",
+    "title": "网约家政工接受公司考勤、培训、派单和报酬管理的，应认定存在劳动关系",
+    "tags": [
+      "新就业形态",
+      "家政",
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会，一审、二审判决结果与仲裁一致（官方未列明具体名称）",
+    "path": "cases/other/lwkb-071-bj2024-domestic-platform-employment.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "other",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-072",
+    "title": "劳动者为索要双倍工资而故意拖延不签劳动合同的，请求不应支持",
+    "tags": [
+      "二倍工资",
+      "书面劳动合同"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会，一审、二审判决结果与仲裁一致（官方未列明具体名称）",
+    "path": "cases/unsigned-contract/lwkb-072-bj2024-refuse-to-sign-for-double-wage.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "unsigned-contract",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-073",
+    "title": "劳动合同约定“发薪后几日内未书面异议即视为结清”的条款应属无效",
+    "tags": [
+      "劳动报酬",
+      "格式条款"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会（本案经调解结案）",
+    "path": "cases/other/lwkb-073-bj2024-wage-objection-period-void.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "other",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-074",
+    "title": "孕期被突然调往外地且岗位待遇不明，继而以不服从安排解除的，应继续履行劳动合同",
+    "tags": [
+      "三期女职工",
+      "调岗",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会，一审、二审判决结果与仲裁一致（官方未列明具体名称）",
+    "path": "cases/forced-resignation/lwkb-074-bj2024-pregnant-transfer-baoding.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "forced-resignation",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-075",
+    "title": "员工未到单位指定医院就诊，不必然构成严重违纪并被合法解除",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/layoff-compensation/lwkb-075-bj2024-sick-leave-hospital-designation.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "layoff-compensation",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-076",
+    "title": "试用期内多次迟到经提醒仍不改正的，可认定为不符合录用条件",
+    "tags": [
+      "试用期"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会（裁决已生效，官方未列明具体名称）",
+    "path": "cases/probation/lwkb-076-bj2024-probation-late-arrival.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "probation",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-077",
+    "title": "遭遇职场霸凌、被取消原岗位并罚抄经书的，可被迫解除并主张经济补偿",
+    "tags": [
+      "职场霸凌",
+      "被迫解除",
+      "经济补偿",
+      "调岗"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会，一审、二审判决结果与仲裁一致（官方未列明具体名称）",
+    "path": "cases/workplace-bullying/lwkb-077-bj2024-workplace-bullying-forced-resignation.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "workplace-bullying",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-078",
+    "title": "私人健身教练通常不是竞业限制适格主体，用人单位不得滥用竞业条款",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会（裁决已生效，官方未列明具体名称）",
+    "path": "cases/non-compete/lwkb-078-bj2024-fitness-coach-noncompete-abuse.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "non-compete",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-079",
+    "title": "非因本人原因被安排到关联公司换签合同的，工作年限应连续计算",
+    "tags": [
+      "经济补偿",
+      "工作年限连续计算"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/layoff-compensation/lwkb-079-bj2025-continuous-service-years.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "layoff-compensation",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-080",
+    "title": "离职补偿不能约定以“公司账户解封”等不确定事件作为支付前提",
+    "tags": [
+      "经济补偿",
+      "陷阱条款"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/layoff-compensation/lwkb-080-bj2025-severance-trap-clause.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "layoff-compensation",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-081",
+    "title": "因引入AI技术撤销岗位，不属于“客观情况发生重大变化”",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "AI与客观情况变化"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/layoff-compensation/lwkb-081-bj2025-ai-not-material-change.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "layoff-compensation",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-082",
+    "title": "竞业限制报告义务必须合理适度，不能把自拍工牌和高频定位当成违约条件",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/non-compete/lwkb-082-bj2025-noncompete-reporting-duty.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "non-compete",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-083",
+    "title": "大学生实习期间已获得毕业证书的，一般应认定劳动关系",
+    "tags": [
+      "实习",
+      "劳动关系认定"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/other/lwkb-083-bj2025-intern-with-diploma.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "other",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-084",
+    "title": "用人单位未及时支付生育津贴的，构成拖欠劳动报酬",
+    "tags": [
+      "三期女职工",
+      "劳动报酬"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/other/lwkb-084-bj2025-maternity-allowance-delay.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "other",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-085",
+    "title": "劳动者私自找人替岗的，用人单位可依法解除劳动合同",
+    "tags": [
+      "违法解除",
+      "规章制度"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/other/lwkb-085-bj2025-unauthorized-substitute.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "other",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  },
+  {
+    "id": "lwkb-086",
+    "title": "用人单位未依法落实国家延迟退休政策的，应承担相应责任",
+    "tags": [
+      "超龄劳动者"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "劳动人事争议仲裁委员会（官方未列明具体名称）",
+    "path": "cases/other/lwkb-086-bj2025-delayed-retirement-policy.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "other",
+    "source_type": "北京市人力资源和社会保障局发布的劳动人事争议仲裁典型案例"
+  }
+]
