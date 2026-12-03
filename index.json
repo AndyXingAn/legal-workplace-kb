@@ -4935,5 +4935,796 @@
     "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=8QY1K5hQ1Igq7DLJFDfFfMQpz8BCS8Q%252FtzRku%252FuMO8A%253D&lib=ck",
     "theme": "other",
     "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-332",
+    "title": "具备合法经营资格的承包人把业务再分包给无资质个人的，应承担用工主体责任",
+    "tags": [
+      "工伤",
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "人民法院（官方发布未列明具体法院名称；本案经劳动人事争议仲裁后提起诉讼）",
+    "path": "cases/other/lwkb-332-sd25-01-illegal-subcontract-employer-responsibility.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "other",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-333",
+    "title": "不能只凭工资改由另一家公司发放，就认定劳动关系已经转移",
+    "tags": [
+      "混同用工",
+      "被迫解除",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "人民法院（官方发布未列明具体法院名称；本案经劳动人事争议仲裁后提起诉讼）",
+    "path": "cases/other/lwkb-333-sd25-02-wage-payer-change-not-transfer-relationship.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "other",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-334",
+    "title": "工伤认定前达成的赔偿协议与法定标准差距悬殊构成显失公平的，可以依法撤销并补足差额",
+    "tags": [
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "人民法院（官方发布未列明具体法院名称；本案经劳动人事争议仲裁后提起诉讼）",
+    "path": "cases/other/lwkb-334-sd25-03-unfair-work-injury-settlement-revoked.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "other",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-335",
+    "title": "劳动者虚构病假事由逃避劳动义务的，用人单位可依据规章制度解除劳动合同",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "规章制度"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "人民法院（官方发布未列明具体法院名称；双方均不服仲裁后提起诉讼）",
+    "path": "cases/layoff-compensation/lwkb-335-sd25-04-fake-sick-leave-lawful-dismissal.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "layoff-compensation",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-336",
+    "title": "约定不缴社会保险无效，劳动者以此被迫解除劳动合同的，用人单位应支付经济补偿",
+    "tags": [
+      "社会保险",
+      "被迫解除",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "人民法院（官方发布未列明具体法院名称；本案经劳动人事争议仲裁后提起诉讼）",
+    "path": "cases/layoff-compensation/lwkb-336-sd25-05-waiver-of-social-insurance-invalid-severance.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "layoff-compensation",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-337",
+    "title": "弹性提前退休必须以劳动者自愿为前提，用人单位不得强制办理提前退休并终止合同",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "超龄劳动者"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-337-sd25-06-no-forced-flexible-early-retirement.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "layoff-compensation",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-338",
+    "title": "新就业形态劳动关系认定应坚持事实优先，以是否存在支配性劳动管理为标准",
+    "tags": [
+      "新就业形态",
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/other/lwkb-338-sd25-07-platform-rider-no-labor-relationship.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "other",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-339",
+    "title": "用人单位以调整工作地点和降薪迫使劳动者离职的，应当支付解除劳动合同经济补偿",
+    "tags": [
+      "调岗",
+      "降薪",
+      "被迫解除",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/forced-resignation/lwkb-339-sd25-08-transfer-pay-cut-forced-resignation-severance.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "forced-resignation",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-340",
+    "title": "不能简单以体检健康指标认定劳动者不能胜任工作并解除劳动合同",
+    "tags": [
+      "违法解除",
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-340-sd25-09-health-indicators-not-incompetence.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "layoff-compensation",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-341",
+    "title": "连续订立二次固定期限劳动合同后，劳动者原则上享有订立无固定期限劳动合同的单方选择权",
+    "tags": [
+      "无固定期限劳动合同",
+      "违法解除",
+      "赔偿金2N"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-341-sd25-10-two-fixed-term-open-ended-choice.md",
+    "source_url": "http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html",
+    "theme": "layoff-compensation",
+    "source_type": "山东省高级人民法院、山东省人力资源和社会保障厅联合发布的2025年度劳动人事争议十大典型案例（枣庄市人力资源和社会保障局官网转载）"
+  },
+  {
+    "id": "lwkb-342",
+    "title": "劳动关系是否成立看用工事实，不能只看合同名称写成了劳务合同",
+    "tags": [
+      "新就业形态",
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/other/lwkb-342-xz24-01-service-contract-name-labor-relationship.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "other",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-343",
+    "title": "已经订立书面劳动合同但未将文本交付劳动者的，不宜直接按未订立书面合同支付二倍工资",
+    "tags": [
+      "书面劳动合同",
+      "二倍工资",
+      "违法解除",
+      "赔偿金2N"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/unsigned-contract/lwkb-343-xz24-02-undelivered-contract-text-not-auto-double-wage.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "unsigned-contract",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-344",
+    "title": "劳动能力鉴定结论为无护理依赖的，停工留薪期内实际发生的护理费仍可能依法支持",
+    "tags": [
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称；确认劳动关系曾经人民法院二审判决）",
+    "path": "cases/other/lwkb-344-xz24-03-work-injury-nursing-fee-without-nursing-dependence.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "other",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-345",
+    "title": "因个人原因自动离职后，再以未缴社保或欠薪为由主张经济补偿的，一般不予支持",
+    "tags": [
+      "经济补偿",
+      "社会保险",
+      "被迫解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-345-xz24-04-personal-resignation-then-claim-severance-rejected.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "layoff-compensation",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-346",
+    "title": "用人单位违法解除并支付赔偿金的，不再同时支付经济补偿",
+    "tags": [
+      "经济补偿",
+      "赔偿金2N",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-346-xz24-05-severance-and-2n-not-both.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "layoff-compensation",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-347",
+    "title": "审查解除是否合法，应以解除通知载明的理由为依据，庭审中另行追加的违纪理由一般不予采纳",
+    "tags": [
+      "违法解除",
+      "赔偿金2N"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/layoff-compensation/lwkb-347-xz24-06-dismissal-notice-reason-controls-2n.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "layoff-compensation",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-348",
+    "title": "足球教练与俱乐部之间属于特殊劳动关系，未履行法定程序单方解除的应支付赔偿金",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "社会保险"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "人民法院（官方发布未列明具体法院名称；劳动人事争议仲裁委员会不予受理，足协仲裁委员会驳回申请后起诉）",
+    "path": "cases/layoff-compensation/lwkb-348-xz24-07-football-coach-illegal-dismissal-bonus.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "layoff-compensation",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-349",
+    "title": "具有人事管理职责的企业高管对未签订书面劳动合同存在过错的，其双倍工资请求一般不予支持",
+    "tags": [
+      "书面劳动合同",
+      "二倍工资",
+      "经济补偿",
+      "混同用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "人民法院（官方发布未列明具体法院名称；云某与A某公司均不服仲裁后起诉）",
+    "path": "cases/unsigned-contract/lwkb-349-xz24-08-executive-fault-no-double-wage.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "unsigned-contract",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-350",
+    "title": "劳动者主张未签书面劳动合同二倍工资的，用人单位应对已经订立书面合同承担举证责任",
+    "tags": [
+      "书面劳动合同",
+      "二倍工资",
+      "举证责任"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/unsigned-contract/lwkb-350-xz24-09-employer-bears-burden-written-contract.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "unsigned-contract",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-351",
+    "title": "劳动合同期满后继续用工但未续签书面合同的，用人单位仍应支付二倍工资差额",
+    "tags": [
+      "书面劳动合同",
+      "二倍工资"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-06",
+    "court": "人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/unsigned-contract/lwkb-351-xz24-10-expired-contract-continued-work-double-wage.md",
+    "source_url": "https://hrss.xizang.gov.cn/xwzx/tzgg/202412/P020241206465265761698.doc",
+    "theme": "unsigned-contract",
+    "source_type": "西藏自治区人力资源和社会保障厅、西藏自治区高级人民法院联合印发的劳动人事争议典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-362",
+    "title": "用人单位未按渐进式延迟法定退休年龄提前终止劳动合同的，构成违法终止",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "超龄劳动者"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-362-yn26-01-illegal-termination-before-delayed-retirement-age.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-363",
+    "title": "通过关联单位交替签订劳动合同的，主张经济补偿时工作年限应连续计算",
+    "tags": [
+      "经济补偿",
+      "工作年限连续计算",
+      "混同用工",
+      "N+1"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-363-yn26-02-associated-companies-continuous-service-years.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-364",
+    "title": "基层群众性自治组织聘用人员符合从属性特征的，应认定存在劳动关系",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/other/lwkb-364-yn26-03-residents-committee-labor-relationship.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "other",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-365",
+    "title": "以其他单位名义为职工参保的行为违法，劳动者可解除合同并主张工伤待遇和经济补偿",
+    "tags": [
+      "社会保险",
+      "工伤",
+      "被迫解除",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-365-yn26-04-social-insurance-in-other-unit-name-illegal.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-366",
+    "title": "工伤赔偿协议数额明显低于法定标准的，劳动者可以要求用人单位补足差额",
+    "tags": [
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/other/lwkb-366-yn26-05-work-injury-settlement-top-up.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "other",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-367",
+    "title": "工伤认定决定书载明的用人单位，并不当然等于劳动关系上的用人单位",
+    "tags": [
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）",
+    "path": "cases/other/lwkb-367-yn26-06-injury-decision-not-proof-of-relationship.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "other",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-368",
+    "title": "连续两次订立固定期限劳动合同后，劳动者要求订立无固定期限合同而单位终止的，属于违法终止",
+    "tags": [
+      "无固定期限劳动合同",
+      "违法解除",
+      "赔偿金2N",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "人民法院（官方发布未列明具体法院名称）；本案经劳动人事争议仲裁后起诉",
+    "path": "cases/layoff-compensation/lwkb-368-yn26-07-refuse-open-ended-contract-illegal-termination.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-369",
+    "title": "非因本人原因变换劳务派遣单位但仍在原岗位工作的，工作年限应连续计算，违法解除可由用工单位连带赔偿",
+    "tags": [
+      "工作年限连续计算",
+      "赔偿金2N",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "人民法院（官方发布未列明具体法院名称）；本案因甲公司和某旅游公司不服仲裁起诉",
+    "path": "cases/layoff-compensation/lwkb-369-yn26-08-dispatched-worker-continuous-years-joint-liability.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-370",
+    "title": "要求劳动者主动辞职未果后，不合理调岗并停工停薪的，构成违法解除",
+    "tags": [
+      "调岗",
+      "被迫解除",
+      "违法解除",
+      "赔偿金2N"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "人民法院（官方发布未列明具体法院名称）；本案经劳动争议仲裁后起诉",
+    "path": "cases/forced-resignation/lwkb-370-yn26-09-forced-transfer-stop-work-illegal-dismissal.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "forced-resignation",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-371",
+    "title": "短期内频繁入职却未实际提供劳动，以不规范用工为由主张高额赔偿的，不应支持",
+    "tags": [
+      "违法解除",
+      "二倍工资"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "人民法院（官方发布未列明具体法院名称）；本案经劳动人事争议仲裁后起诉",
+    "path": "cases/other/lwkb-371-yn26-10-short-stay-bad-faith-claims-rejected.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "other",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-372",
+    "title": "用人单位不能证明劳动者接触商业秘密的，竞业限制条款对其不发生法律效力",
+    "tags": [
+      "竞业限制",
+      "商业秘密"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "人民法院（官方发布未列明具体法院名称）；本案经劳动人事争议仲裁后由公司起诉",
+    "path": "cases/non-compete/lwkb-372-yn26-11-noncompete-invalid-without-secret-access.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "non-compete",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-373",
+    "title": "负有竞业限制义务的劳动者到竞争单位就业的，应返还补偿并支付违约金",
+    "tags": [
+      "竞业限制",
+      "商业秘密"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-27",
+    "court": "人民法院（官方发布未列明具体法院名称）；本案经劳动人事争议仲裁后由公司起诉",
+    "path": "cases/non-compete/lwkb-373-yn26-12-breach-of-noncompete-return-and-penalty.md",
+    "source_url": "https://zwfw.hrss.yn.gov.cn/Uploads/NewsPhoto/2026-04-27/45dd48af-8ec9-4863-9f84-3dd9a0808081.pdf",
+    "theme": "non-compete",
+    "source_type": "云南省人力资源和社会保障厅、云南省高级人民法院联合发布的劳动人事争议典型案例（2026）"
+  },
+  {
+    "id": "lwkb-352",
+    "title": "群体性欠薪可分类分阶段化解，优先兑付工资并对经济补偿促成分期履行",
+    "tags": [
+      "经济补偿",
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "淮安市清江浦区人民法院、人力资源和社会保障局（官方标注的案例来源）",
+    "path": "cases/other/lwkb-352-js25-01-group-wage-arrears-staged-resolution.md",
+    "source_url": "https://jshrss.jiangsu.gov.cn/art/2026/4/30/art_78504_11764450.html",
+    "theme": "other",
+    "source_type": "江苏省高级人民法院、江苏省人力资源和社会保障厅联合发布的2025年度江苏省劳动争议裁审衔接典型案例"
+  },
+  {
+    "id": "lwkb-353",
+    "title": "招用超过法定退休年龄的劳动者，仍应保障其劳动报酬等基本权益",
+    "tags": [
+      "超龄劳动者"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "宝应县人民法院、人力资源和社会保障局（官方标注的案例来源）",
+    "path": "cases/other/lwkb-353-js25-02-overage-worker-mediation.md",
+    "source_url": "https://jshrss.jiangsu.gov.cn/art/2026/4/30/art_78504_11764450.html",
+    "theme": "other",
+    "source_type": "江苏省高级人民法院、江苏省人力资源和社会保障厅联合发布的2025年度江苏省劳动争议裁审衔接典型案例"
+  },
+  {
+    "id": "lwkb-354",
+    "title": "关联企业混同用工的，可由具备履行能力的企业承担并兑现劳动报酬",
+    "tags": [
+      "混同用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "泗洪县人民法院、人力资源和社会保障局（官方标注的案例来源）",
+    "path": "cases/other/lwkb-354-js25-03-mixed-employment-associated-companies.md",
+    "source_url": "https://jshrss.jiangsu.gov.cn/art/2026/4/30/art_78504_11764450.html",
+    "theme": "other",
+    "source_type": "江苏省高级人民法院、江苏省人力资源和社会保障厅联合发布的2025年度江苏省劳动争议裁审衔接典型案例"
+  },
+  {
+    "id": "lwkb-355",
+    "title": "裁审协同及时财产保全，有助于把拖欠的工资兑现到位",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "常熟市人民法院、人力资源和社会保障局（官方标注的案例来源）",
+    "path": "cases/other/lwkb-355-js25-04-property-preservation-wage-claims.md",
+    "source_url": "https://jshrss.jiangsu.gov.cn/art/2026/4/30/art_78504_11764450.html",
+    "theme": "other",
+    "source_type": "江苏省高级人民法院、江苏省人力资源和社会保障厅联合发布的2025年度江苏省劳动争议裁审衔接典型案例"
+  },
+  {
+    "id": "lwkb-356",
+    "title": "合同期满集中终止引发的群体性争议，可通过示范裁决推动批量支付工资和经济补偿",
+    "tags": [
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "徐州市云龙区人民法院、人力资源和社会保障局（官方标注的案例来源）",
+    "path": "cases/layoff-compensation/lwkb-356-js25-05-model-award-batch-severance.md",
+    "source_url": "https://jshrss.jiangsu.gov.cn/art/2026/4/30/art_78504_11764450.html",
+    "theme": "layoff-compensation",
+    "source_type": "江苏省高级人民法院、江苏省人力资源和社会保障厅联合发布的2025年度江苏省劳动争议裁审衔接典型案例"
+  },
+  {
+    "id": "lwkb-357",
+    "title": "科技企业资金困难时，可在依法保障工资和经济补偿的前提下协商分期履行",
+    "tags": [
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "南京江北新区人民法院、管理委员会综合行政执法局（官方标注的案例来源）",
+    "path": "cases/layoff-compensation/lwkb-357-js25-06-case-library-mediated-severance-installments.md",
+    "source_url": "https://jshrss.jiangsu.gov.cn/art/2026/4/30/art_78504_11764450.html",
+    "theme": "layoff-compensation",
+    "source_type": "江苏省高级人民法院、江苏省人力资源和社会保障厅联合发布的2025年度江苏省劳动争议裁审衔接典型案例"
+  },
+  {
+    "id": "lwkb-374",
+    "title": "超过法定退休年龄后入职的，当时有效规定下一般不认定成立劳动关系",
+    "tags": [
+      "超龄劳动者"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会、人民法院（官方发布未列明具体机构名称；仲裁后经一审、二审）",
+    "path": "cases/other/lwkb-374-sx22-01-over-retirement-age-no-labor-relationship.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "other",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-375",
+    "title": "被迫注册个体工商户的外卖骑手，仍可根据用工管理事实认定劳动关系",
+    "tags": [
+      "新就业形态",
+      "平台用工",
+      "个体工商户外观"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）；双方未向人民法院起诉，裁决生效",
+    "path": "cases/other/lwkb-375-sx22-02-forced-individual-business-still-labor-relationship.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "other",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-376",
+    "title": "新单位与原单位经营范围并不相同或类似的，不能仅因同城就认定违反竞业限制",
+    "tags": [
+      "竞业限制",
+      "商业秘密"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）；早教中心不服起诉，一审判决与裁决一致后生效",
+    "path": "cases/non-compete/lwkb-376-sx22-03-noncompete-requires-actual-competition.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "non-compete",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-377",
+    "title": "品牌方派驻超市的促销员，不能仅因穿着超市工服就认定与超市存在劳动关系",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）；刘某不服起诉，一审判决与裁决一致后生效",
+    "path": "cases/other/lwkb-377-sx22-04-supermarket-promoter-no-store-relationship.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "other",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-378",
+    "title": "季节性用工可按周期认定劳动关系，但往年终止后的经济补偿可能已过仲裁时效",
+    "tags": [
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）；双方未向人民法院起诉，裁决生效",
+    "path": "cases/layoff-compensation/lwkb-378-sx22-05-seasonal-employment-severance-time-bar.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "layoff-compensation",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-379",
+    "title": "经民主程序制定并公示的考核制度，用人单位可对年度考核不合格的员工安排待岗培训",
+    "tags": [
+      "规章制度",
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）；杨某不服起诉，一审判决与裁决一致后生效",
+    "path": "cases/other/lwkb-379-sx22-06-performance-unqualified-training-lawful.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "other",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-380",
+    "title": "女职工产假期间劳动合同期满的，用人单位不得以合同到期为由终止",
+    "tags": [
+      "三期女职工",
+      "违法解除",
+      "赔偿金2N"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）；双方未向人民法院起诉，裁决生效",
+    "path": "cases/layoff-compensation/lwkb-380-sx22-07-maternity-contract-expiry-illegal-termination.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "layoff-compensation",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-381",
+    "title": "个人车辆挂靠单位经营的，驾驶员与被挂靠单位一般不成立劳动关系，但被挂靠单位应承担工伤保险责任",
+    "tags": [
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）；双方未向人民法院起诉，裁决生效",
+    "path": "cases/other/lwkb-381-sx22-08-vehicle-affiliation-work-injury-liability.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "other",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-382",
+    "title": "未签订书面劳动合同的二倍工资差额，应在仲裁时效内提出，长期不主张可能被驳回",
+    "tags": [
+      "书面劳动合同",
+      "二倍工资",
+      "举证责任"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会（官方发布未列明具体机构名称）；双方未向人民法院起诉，裁决生效",
+    "path": "cases/unsigned-contract/lwkb-382-sx22-09-double-wage-arbitration-time-bar.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "unsigned-contract",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-383",
+    "title": "将机械维修工单方调整为保洁并明显降薪的，属于违法调岗，应恢复原岗位及工资待遇",
+    "tags": [
+      "调岗",
+      "降薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2022-11-16",
+    "court": "劳动人事争议仲裁委员会、人民法院（官方发布未列明具体机构名称；经仲裁及两审判决）",
+    "path": "cases/forced-resignation/lwkb-383-sx22-10-unreasonable-transfer-to-cleaning-job-restored.md",
+    "source_url": "https://www.hanyin.gov.cn/Content-2496894.html",
+    "theme": "forced-resignation",
+    "source_type": "陕西省人力资源和社会保障厅、陕西省高级人民法院联合发布的第一批劳动人事争议典型案例（汉阴县人民政府官网转载）"
+  },
+  {
+    "id": "lwkb-358",
+    "title": "拖欠农民工工资后逃匿，构成拒不支付劳动报酬罪的，依法惩治并责令继续支付",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-27",
+    "court": "人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/other/lwkb-358-spc26-wage-lei-refusal-to-pay-wages-crime.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/518671.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的人民法院治理欠薪典型案例"
+  },
+  {
+    "id": "lwkb-359",
+    "title": "一审宣判前足额支付拖欠劳动报酬的，对拒不支付劳动报酬罪可以从轻处罚",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-27",
+    "court": "人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/other/lwkb-359-spc26-wage-zhu-paid-before-judgment-probation.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/518671.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的人民法院治理欠薪典型案例"
+  },
+  {
+    "id": "lwkb-360",
+    "title": "建设工程价款代位权纠纷中，农民工可以参加诉讼且工资优先于普通债权受偿",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-27",
+    "court": "人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/other/lwkb-360-spc26-wage-migrant-priority-in-subrogation-suit.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/518671.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的人民法院治理欠薪典型案例"
+  },
+  {
+    "id": "lwkb-361",
+    "title": "企业资不抵债时，可通过执行管理与破产处置衔接，先行保障工资并清偿经济补偿",
+    "tags": [
+      "经济补偿",
+      "劳动权益保障"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-27",
+    "court": "人民法院（官方发布未列明具体法院名称）",
+    "path": "cases/layoff-compensation/lwkb-361-spc26-wage-execution-bankruptcy-severance-paid.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/518671.html",
+    "theme": "layoff-compensation",
+    "source_type": "最高人民法院发布的人民法院治理欠薪典型案例"
   }
 ]
