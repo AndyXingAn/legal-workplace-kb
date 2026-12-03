@@ -4355,5 +4355,585 @@
     "source_url": "https://jiuquan.chinagscourt.gov.cn/Wap/Show/99836",
     "theme": "non-compete",
     "source_type": "甘肃省高级人民法院与省人社厅联合发布全省劳动人事争议十大典型案例之一（酒泉中院官网全文）"
+  },
+  {
+    "id": "lwkb-293",
+    "title": "单方调岗导致工作内容或劳动条件发生实质性变更的，劳动者可解除合同并主张经济补偿",
+    "tags": [
+      "调岗",
+      "被迫解除",
+      "经济补偿"
+    ],
+    "case_no": "（2025）湘11民终3992号",
+    "date": "2025-12-22",
+    "court": "湖南省永州市中级人民法院",
+    "path": "cases/forced-resignation/lwkb-293-rmfy-longmou-unilateral-transfer-severance.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=dr2MBI0i1PaELQb1sYXUftTUIX0Xb%252B4zBDnfluZbEEs%253D&lib=ck",
+    "theme": "forced-resignation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-294",
+    "title": "以请假未获批准即离岗为由解除劳动合同，须综合判断是否达到严重违纪程度",
+    "tags": [
+      "违法解除",
+      "规章制度"
+    ],
+    "case_no": "（2025）京03民终9422号",
+    "date": "2025-07-15",
+    "court": "北京市第三中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-294-rmfy-qiaomouwei-leave-dismissal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=A0uIUTbT%252BbDqiH0PE8ef7ag5bdeIpZKa%252BJ6OdxGPZNw%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-295",
+    "title": "虚构病情或隐瞒关键信息骗取病假并拒不履行工作职责的，单位据此解除可不支付经济补偿",
+    "tags": [
+      "违法解除",
+      "经济补偿",
+      "规章制度"
+    ],
+    "case_no": "（2024）苏01民终16767号",
+    "date": "2025-02-20",
+    "court": "江苏省南京市中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-295-rmfy-zhoumou-fake-sick-leave-dismissal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=LFiIa5%252FWgbozspEQReSb9hstX5m4olAMm6de4%252BxIkpk%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-296",
+    "title": "以在岗短暂休息为由解除劳动合同，须结合工作时长、生理需要和是否造成严重损失综合判断",
+    "tags": [
+      "违法解除",
+      "规章制度"
+    ],
+    "case_no": "（2025）粤0115民初6558号",
+    "date": "2025-05-19",
+    "court": "广州市南沙区人民法院",
+    "path": "cases/layoff-compensation/lwkb-296-rmfy-yumou-brief-rest-dismissal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=jIqbCz1uo8soHoQAMRq3oD%252FarQXBCLiMLr9JRcT7XvU%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-297",
+    "title": "约定或承诺无需缴纳社会保险费无效，劳动者仍可据此解除合同并请求经济补偿",
+    "tags": [
+      "社会保险",
+      "经济补偿",
+      "被迫解除"
+    ],
+    "case_no": "（2025）京民申2181号",
+    "date": "2025-06-23",
+    "court": "北京市高级人民法院",
+    "path": "cases/layoff-compensation/lwkb-297-rmfy-zhumouping-no-social-insurance-severance.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=Jjsev5aOL5IGFeK0dfQnsqrUBTaklcvShupf%252B%252FSym7E%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-298",
+    "title": "组织劳动者“抓阄”并以抓阄结果解除劳动关系的，属于违法解除而非协商一致解除",
+    "tags": [
+      "违法解除",
+      "赔偿金2N"
+    ],
+    "case_no": "（2025）苏02民终753号",
+    "date": "2025-03-25",
+    "court": "江苏省无锡市中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-298-rmfy-yumoifei-lottery-dismissal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=77I4fOmFusLVMCW8FOSyocf5u3%252FqODEI6eYOfCGyYeU%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-299",
+    "title": "把离职人员工作安排给工作量已饱和的员工并因拒绝而解除的，属于违法解除",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "加班费"
+    ],
+    "case_no": "（2025）京03民终5083号",
+    "date": "2025-05-29",
+    "court": "北京市第三中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-299-rmfy-gaomouhong-forced-overtime-dismissal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=kX3NO%252BvfTvaKt7ySDTlju4nxvjkiy%252BqrMiLIxmdD5Ho%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-300",
+    "title": "“上一休一”未向劳动行政部门办理审批的，不能认定为不定时工作制",
+    "tags": [
+      "加班费",
+      "举证责任"
+    ],
+    "case_no": "（2025）辽11民终123号",
+    "date": "2025-04-18",
+    "court": "辽宁省盘锦市中级人民法院",
+    "path": "cases/overtime-pay/lwkb-300-rmfy-chenmouzhen-unapproved-irregular-hours.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=bktH%252FkgNQFrcZbPLym1FopQPLRQaWTTREFAMUN3qG2M%253D&lib=ck",
+    "theme": "overtime-pay",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-301",
+    "title": "合同期满后继续工作但拒绝续订书面合同的，不能再主张未签书面合同的二倍工资",
+    "tags": [
+      "书面劳动合同",
+      "二倍工资"
+    ],
+    "case_no": "（2024）渝0240民初3949号",
+    "date": "2024-11-05",
+    "court": "石柱土家族自治县人民法院",
+    "path": "cases/unsigned-contract/lwkb-301-rmfy-ranmou-refuse-renewal-double-wage.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=CykTrHIWfIv4JVJQsbZlMTxCKdT1eZ8N5pXag0SSO5M%253D&lib=ck",
+    "theme": "unsigned-contract",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-302",
+    "title": "研发人员单方解除劳动合同应依法提前通知并办理交接，拒不交接造成损失的应予赔偿",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "（2023）渝05民终8769号",
+    "date": "2024-01-01",
+    "court": "重庆市第五中级人民法院",
+    "path": "cases/other/lwkb-302-rmfy-limoubing-handover-duty.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=ZEzB%252FKgyIsJKNx9YNwcwX98kRFA8YwMod8moTf9PU10%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-303",
+    "title": "高级管理人员通过配偶投资经营竞争企业的，可构成违反竞业限制，违约金应合理确定",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "（2024）京03民终683号",
+    "date": "2024-02-04",
+    "court": "北京市第三中级人民法院",
+    "path": "cases/non-compete/lwkb-303-rmfy-zhangmoulei-spouse-noncompete.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=rG3lg7%252BCehweMR%252FKDRA6lg2%252BZO7BMEDrCDpMzXGJKz4%253D&lib=ck",
+    "theme": "non-compete",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-304",
+    "title": "群体性欠薪纠纷可通过示范诉讼等工作机制促进实质化解",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "（2024）苏0192民初165号",
+    "date": "2024-01-31",
+    "court": "南京江北新区人民法院",
+    "path": "cases/other/lwkb-304-rmfy-guomou-group-wage-mediation.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=XN1FQW%252F2tAzpumk8mUkVfcLOo69V40qiadrCdvnbzwk%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-305",
+    "title": "劳动争议再审应对案件全面审查，不能只审申诉请求而忽视未申诉一方的抗辩",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "（2023）黑民再648号",
+    "date": "2024-01-10",
+    "court": "黑龙江省高级人民法院",
+    "path": "cases/other/lwkb-305-rmfy-zhaomou-retrial-full-review.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=IQk21yZ25SQ%252B6Oj6ZxWNil4sBzay9h1yUktVPtIeSqs%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-306",
+    "title": "违法解除生育女职工劳动合同并停缴社保导致无法领取生育津贴的，还应赔偿津贴损失",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "三期女职工",
+      "社会保险"
+    ],
+    "case_no": "（2023）渝01民终7708号",
+    "date": "2023-10-20",
+    "court": "重庆市第一中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-306-rmfy-zhangmou-maternity-illegal-dismissal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=YkrW7caOnMU6lenMMUMP%252Ft58TpOsE7e5MVCVUr8Bhjo%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-307",
+    "title": "产假视为提供正常劳动，生育津贴高于本人工资的用人单位应全额发放，超出法定产假期间按规则支付工资",
+    "tags": [
+      "三期女职工",
+      "社会保险"
+    ],
+    "case_no": "（2023）晋0108民初1052号",
+    "date": "2023-06-26",
+    "court": "太原市尖草坪区人民法院",
+    "path": "cases/other/lwkb-307-rmfy-jingmouxia-maternity-allowance.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=W7TchTFrsdQ85WMlMLqfTBmjp7%252FY5JIhaIzdUX8YC0k%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-308",
+    "title": "未经民主程序制定、仅经工会事后同意的规章制度，不能作为用工管理依据",
+    "tags": [
+      "规章制度"
+    ],
+    "case_no": "（2023）津01民终4642号",
+    "date": "2023-06-28",
+    "court": "天津市第一中级人民法院",
+    "path": "cases/other/lwkb-308-rmfy-mamou-rules-democratic-procedure.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=0it67RO8%252BSuZpMGTXkNfyH1nqzYjEb2fjFjU7aSyhng%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-309",
+    "title": "利用从属关系对女职工实施性骚扰并严重违反规章制度的，用人单位有权解除且不必支付赔偿金",
+    "tags": [
+      "性骚扰",
+      "职场霸凌",
+      "违法解除",
+      "规章制度"
+    ],
+    "case_no": "（2023）渝0101民初12337号",
+    "date": "2023-12-07",
+    "court": "重庆市万州区人民法院",
+    "path": "cases/workplace-bullying/lwkb-309-rmfy-huangmou-harassment-lawful-dismissal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=CRfA8L9f9ihCkU%252B0jqwCtZWGCV4NcnzPwylBa%252BN9HL4%253D&lib=ck",
+    "theme": "workplace-bullying",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-310",
+    "title": "不负有保密义务的劳动者被无差别签订竞业限制协议的，离职后进入竞争单位不必承担高额违约金",
+    "tags": [
+      "竞业限制",
+      "商业秘密"
+    ],
+    "case_no": "（2023）苏03民终6278号",
+    "date": "2023-12-04",
+    "court": "江苏省徐州市中级人民法院",
+    "path": "cases/non-compete/lwkb-310-rmfy-limou-noncompete-no-confidential-duty.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=XnNMJxRd9Wl8sr7BZ6ZI66VTHqn1SwriLAXCGyJGUNI%253D&lib=ck",
+    "theme": "non-compete",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-311",
+    "title": "不能仅因签订内部承包合同就否认劳动关系，应依合同内容和实际履行审查从属性",
+    "tags": [
+      "新就业形态"
+    ],
+    "case_no": "（2023）皖18民终526号",
+    "date": "2023-03-22",
+    "court": "安徽省宣城市中级人民法院",
+    "path": "cases/other/lwkb-311-rmfy-cuimouping-internal-contract-employment.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=7WmR2844neUzjhFZFstzO360XViEpxOLzwq7AMkbVqY%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-312",
+    "title": "未建立真实劳动关系而以欺诈、伪造材料等手段骗取社会保险待遇的，应予否定评价",
+    "tags": [
+      "社会保险"
+    ],
+    "case_no": "（2022）苏0105民初20778号",
+    "date": "2023-06-09",
+    "court": "南京市建邺区人民法院",
+    "path": "cases/other/lwkb-312-rmfy-feimou-fake-employment-social-insurance.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=F6sDuBlxZXyAvl74iOoh5qJSs4XY2UPpwRIkPm%252FUYlc%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-313",
+    "title": "实际施工人招用的劳动者请求与发包人确认劳动关系的一般不予支持，但特定情形下发包人仍可能承担工伤保险责任",
+    "tags": [
+      "工伤",
+      "新就业形态"
+    ],
+    "case_no": "（2023）兵民申938号",
+    "date": "2023-11-13",
+    "court": "新疆维吾尔自治区高级人民法院生产建设兵团分院",
+    "path": "cases/other/lwkb-313-rmfy-xuemoujing-illegal-subcontract-injury.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=Hs%252BNtmr%252FJnXkO0baQWTBrUPknQwSM%252B3End6awMuuPls%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-314",
+    "title": "未达法定退休年龄且未享受养老保险待遇的自主择业退役军人具有劳动者主体资格，单位不能因身份认知混淆而免除订立书面合同的义务",
+    "tags": [
+      "书面劳动合同",
+      "超龄劳动者"
+    ],
+    "case_no": "（2023）辽02民终2394号",
+    "date": "2023-05-08",
+    "court": "辽宁省大连市中级人民法院",
+    "path": "cases/unsigned-contract/lwkb-314-rmfy-sunmou-veteran-written-contract.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=3VwjLx9g%252Fhh174oRe3T09zW1xYfSw4t1iwq%252BAxwLD0o%253D&lib=ck",
+    "theme": "unsigned-contract",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-315",
+    "title": "审查事假是否违反规章制度，应综合判断请假事由、时长和审批是否合法合理，尤其紧急家事应给予补正机会",
+    "tags": [
+      "规章制度",
+      "违法解除"
+    ],
+    "case_no": "（2022）京0101民初14533号",
+    "date": "2022-11-14",
+    "court": "北京市东城区人民法院",
+    "path": "cases/layoff-compensation/lwkb-315-rmfy-limou-personal-leave-approval.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=pG2fr%252BiqpAn4t0PUM%252Fc80HEKSlaijfCdCqeRAcM4ie0%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-316",
+    "title": "地方性法规规定的男职工陪产护理假期间视为出勤，用人单位应当照发工资",
+    "tags": [
+      "护理假"
+    ],
+    "case_no": "（2022）苏0581民初4587号",
+    "date": "2022-06-16",
+    "court": "常熟市人民法院",
+    "path": "cases/other/lwkb-316-rmfy-limoushan-paternity-leave-pay.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=CDIR9CLJr1X4ZO6nN8TbW51vT0YM%252F4CdGFWUzFH8W4o%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-317",
+    "title": "劳动者投诉用人单位，不属于可拒绝续订无固定期限劳动合同的法定情形",
+    "tags": [
+      "无固定期限劳动合同",
+      "违法解除"
+    ],
+    "case_no": "（2022）闽01民终1168号",
+    "date": "2022-03-20",
+    "court": "福建省福州市中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-317-rmfy-zhangmou-complaint-open-ended-renewal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=X%252Bo2d05frS3cZFtq8VvkdtPbkI4eQ%252B5Eg2RD5eG2IiA%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-318",
+    "title": "在非工作时间通过微信等社交媒体付出实质性劳动并明显占用休息时间的，应支付加班费，数额可综合酌定",
+    "tags": [
+      "加班费",
+      "举证责任"
+    ],
+    "case_no": "（2022）京03民终9602号",
+    "date": "2022-10-17",
+    "court": "北京市第三中级人民法院",
+    "path": "cases/overtime-pay/lwkb-318-rmfy-limouyan-invisible-overtime.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=5DxyZ7G1A7zAwNluynYCSyzLUNGSCdrXHiefvh4Sv4g%253D&lib=ck",
+    "theme": "overtime-pay",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-319",
+    "title": "运动员追索劳动报酬纠纷属于人民法院民事案件受案范围，持工资欠条起诉且不涉及其他劳动争议的可不经仲裁前置",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "（2021）内01民终6248号",
+    "date": "2022-02-21",
+    "court": "内蒙古自治区呼和浩特市中级人民法院",
+    "path": "cases/other/lwkb-319-rmfy-limou-athlete-wage-jurisdiction.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=KBBdE%252BsDZ21YiwSLXNtmf5sra%252FmBbYe7HPRuiJHEisU%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-320",
+    "title": "平台用工是否构成劳动关系，应审查指挥管理监督权和从属性等核心特征，注册个体户等外观不影响认定",
+    "tags": [
+      "新就业形态",
+      "平台用工",
+      "个体工商户外观"
+    ],
+    "case_no": "（2022）粤01民终6300号",
+    "date": "2022-08-31",
+    "court": "广东省广州市中级人民法院",
+    "path": "cases/other/lwkb-320-rmfy-hemou-platform-employment-status.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=UK191MAwTu%252B9dighJ0KYHDeKz2BOTZa7mYFL90gw3QE%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-321",
+    "title": "劳动合同法实施前已有支付经济补偿规定的，用人单位仍应依法支付相应期间的经济补偿",
+    "tags": [
+      "经济补偿"
+    ],
+    "case_no": "（2020）渝民再92号",
+    "date": "2021-07-15",
+    "court": "重庆市高级人民法院",
+    "path": "cases/layoff-compensation/lwkb-321-rmfy-tangmou-pre-lcl-severance.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=yo1jtE8HdyVqtdUl7q4mlBq5fJae3lATpr29lx5lBQ4%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-322",
+    "title": "审查配偶持股是否构成劳动者违反竞业限制，应综合考虑牵连关系并可在初步证据后适当分配举证责任，违约金过高可调整",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "（2020）沪01民终13707号",
+    "date": "2021-01-11",
+    "court": "上海市第一中级人民法院",
+    "path": "cases/non-compete/lwkb-322-rmfy-hanmoumou-spouse-shareholding-noncompete.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=8ZpDP1P%252FKQKJ6cUGTxQwG%252Fukovvp6rWKCmlvt3eGE%252FE%253D&lib=ck",
+    "theme": "non-compete",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-323",
+    "title": "用人单位知情权限于与劳动合同直接相关的基本情况，与岗位和工作能力不直接相关的信息除外",
+    "tags": [
+      "就业歧视"
+    ],
+    "case_no": "（2021）沪01民终6197号",
+    "date": "2021-09-14",
+    "court": "上海市第一中级人民法院",
+    "path": "cases/other/lwkb-323-rmfy-niumoumou-employer-inquiry-scope.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=xdIOhx6Pb1kH9rpYitwWptezSLUj0Xl2dsoMySar8hQ%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-324",
+    "title": "合同到期终止后主张无需支付经济补偿的，单位应对“维持或提高条件续订而劳动者不同意”承担举证责任",
+    "tags": [
+      "经济补偿",
+      "降薪"
+    ],
+    "case_no": "（2021）沪01民终10455号",
+    "date": "2021-10-25",
+    "court": "上海市第一中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-324-rmfy-zhangmou-renewal-severance-burden.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=ncmjVFIUbHOe4zPj2bKJ%252F2a98t7HFPRoVRZpg4E4zos%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-325",
+    "title": "解除劳动合同经济补偿不能以劳动者离职后履行竞业限制等义务作为支付条件",
+    "tags": [
+      "经济补偿",
+      "竞业限制"
+    ],
+    "case_no": "（2021）京02民终12085号",
+    "date": "2021-09-06",
+    "court": "北京市第二中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-325-rmfy-wangmou-severance-conditioned-on-noncompete.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=D5Ls9InXjcleBXY%252FSfpBTsdeAX4wSgw2rwgedUK%252Brbs%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-326",
+    "title": "医疗期内违法解除的，除赔偿金外仍应支持病假工资和医疗补助；未参保职工医保的应补足报销差额",
+    "tags": [
+      "违法解除",
+      "赔偿金2N",
+      "社会保险"
+    ],
+    "case_no": "（2020）粤民再330号",
+    "date": "2021-05-10",
+    "court": "广东省高级人民法院",
+    "path": "cases/layoff-compensation/lwkb-326-rmfy-yangmou-disability-medical-period.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=bkqi%252Bk0s3VyQNtpCn1DIYEj6Tpsff7%252FNHsDeXPfnUL0%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-327",
+    "title": "用人单位违法解除致使劳动者不满足年终奖发放条件的，不能再以限制性规定拒绝支付年终奖",
+    "tags": [
+      "年终奖",
+      "违法解除"
+    ],
+    "case_no": "（2021）京02民终13615号",
+    "date": "2021-12-15",
+    "court": "北京市第二中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-327-rmfy-liumou-year-end-bonus-illegal-dismissal.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=%252FCQPoyuv1SZzE%252BUnMHUb6lI6rFeJZ7IWR5jJB8CCaoA%253D&lib=ck",
+    "theme": "layoff-compensation",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-328",
+    "title": "新就业形态下约定更加灵活，并不当然否定劳动关系，具备组织、业务和经济从属性的应予确认",
+    "tags": [
+      "新就业形态",
+      "平台用工"
+    ],
+    "case_no": "（2021）吉04民终63号",
+    "date": "2021-03-12",
+    "court": "吉林省辽源市中级人民法院",
+    "path": "cases/other/lwkb-328-rmfy-chenmoumou-flexible-employment-status.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=pxMbK2b9zupWgbb70z7HjtxvoQBAuHm3dfGiZUjGebg%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-329",
+    "title": "船舶挂靠不能当然认定船员与被挂靠公司存在劳动合同或事实劳动关系，须审查凭证、从属性和报酬来源",
+    "tags": [
+      "新就业形态"
+    ],
+    "case_no": "（2021）粤72民初55号",
+    "date": "2021-03-19",
+    "court": "广州海事法院",
+    "path": "cases/other/lwkb-329-rmfy-chenmou-seafarer-affiliation.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=N%252Bb0qw56Soe1NZ86ho%252Br%252FAAFqES8krKpOQViuj1hDbI%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-330",
+    "title": "事业单位与实行聘用制的工作人员可以在聘用合同中约定违约金条款",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "（2022）闽民再248号",
+    "date": "2022-07-29",
+    "court": "福建省高级人民法院",
+    "path": "cases/other/lwkb-330-rmfy-zhengmou-university-penalty-clause.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=JNOrVYE7Osu4zkTS4qTZfA3yf37SA%252BWxKuM4olXtgnA%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
+  },
+  {
+    "id": "lwkb-331",
+    "title": "因解除通知中的不良职业评价侵害名誉并妨碍再就业的，可按名誉权纠纷起诉并依法认定侵权",
+    "tags": [
+      "劳动权益保障"
+    ],
+    "case_no": "（2022）鲁14民终1126号",
+    "date": "2022-05-31",
+    "court": "山东省德州市中级人民法院",
+    "path": "cases/other/lwkb-331-rmfy-zhangmou-reputation-termination-notice.md",
+    "source_url": "https://rmfyalk.court.gov.cn/view/content.html?id=8QY1K5hQ1Igq7DLJFDfFfMQpz8BCS8Q%252FtzRku%252FuMO8A%253D&lib=ck",
+    "theme": "other",
+    "source_type": "人民法院案例库入库参考案例"
   }
 ]
