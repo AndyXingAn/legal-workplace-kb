@@ -6,7 +6,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path("/workspace/legal-workplace-kb")
+ROOT = Path(__file__).resolve().parent.parent
 CASES_DIR = ROOT / "cases"
 DATA_DIR = ROOT / "tools" / "data"
 
