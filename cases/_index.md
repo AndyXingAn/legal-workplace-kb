@@ -1,10 +1,10 @@
 # 案例总目录
 
-本库第一批共收录 **254** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
+本库共收录 **292** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
 
 > 这是普法科普与内容生产用知识库，不是法律意见；覆盖并非全部五年案例。
 
-## 裁员赔偿与经济补偿（66）
+## 裁员赔偿与经济补偿（74）
 
 - [lwkb-012](layoff-compensation/lwkb-012-guiding-180-dismissal-notice-grounds.md) 判断违法解除，以解除通知载明的理由为准，单位不能事后补理由（2022-07-06；（2018）苏0724民初2732号；（2019）苏07民终658号）
 - [lwkb-015](layoff-compensation/lwkb-015-guiding-183-year-end-bonus-after-dismissal.md) 非因劳动者单方过失或主动辞职而离职，符合条件的仍可主张年终奖（2022-07-06；（2018）沪0101民初10726号；（2018）沪02民终11292号）
@@ -72,8 +72,16 @@
 - [lwkb-208](layoff-compensation/lwkb-208-sh26-04-labor-case.md) 法定退休年龄计算错误引发的劳动合同终止案（2026-06-11；官方发布时未公布案号）
 - [lwkb-211](layoff-compensation/lwkb-211-sh26-07-employment-status-dismissal.md) 船员拒绝上船调度解除劳动关系案（2026-06-18；官方发布时未公布案号）
 - [lwkb-212](layoff-compensation/lwkb-212-sh26-08-labor-case.md) 超期续订致企业丧失劳动合同“任意终止权”案（2026-06-25；官方发布时未公布案号）
+- [lwkb-260](layoff-compensation/lwkb-260-fj23-06-severance-dismissal.md) 在计算经济补偿时应否以病假工资作为劳动合同解除前十二个月平均工资的计算基数？（2023-07-26；官方发布时未公布案号）
+- [lwkb-263](layoff-compensation/lwkb-263-fj23-09-work-injury.md) 赔偿协议排除用人单位法定义务时，用人单位是否仍应向劳动者支付法定工伤保险待遇？（2023-07-26；官方发布时未公布案号）
+- [lwkb-264](layoff-compensation/lwkb-264-nx24-01-dismissal.md) 职工因履行合同客观情况发生重大变化无法完成工作任务，用人单位作出不予追责承诺，随后又以违反单位规定解除劳动合同是否违法（2024-02-28；官方发布时未公布案号）
+- [lwkb-270](layoff-compensation/lwkb-270-nx24-07-dismissal.md) 将不担负职责的职工认定为失职且按照违规解除劳动合同是否属于违法解除（2024-02-28；官方发布时未公布案号）
+- [lwkb-271](layoff-compensation/lwkb-271-nx24-08-labor-case.md) 用工协议与实际用工情形不符时如何确定双方劳动权利义务（2024-02-28；官方发布时未公布案号）
+- [lwkb-273](layoff-compensation/lwkb-273-jl24-02-labor-case.md) 劳动者严重违反用人单位规章制度的认定（2024-12-26；吉林省劳动人事争议仲裁委员会吉劳人仲（2023）68号）
+- [lwkb-275](layoff-compensation/lwkb-275-jl24-04-dispatch.md) 劳务派遣中用工单位承担连带责任的认定（2024-12-26；吉林省长春市中级人民法院（2024）吉01民终1997号）
+- [lwkb-291](layoff-compensation/lwkb-291-whdh25-01-dismissal.md) 用人单位对已处罚的违纪行为“翻旧账”再行解除构成违法解除——张某与某人力资源公司劳动争议案（2025-07-15；官方发布时未公布案号）
 
-## 变相逼退 / 恶意调岗（12）
+## 变相逼退 / 恶意调岗（15）
 
 - [lwkb-036](forced-resignation/lwkb-036-batch4-pregnant-transfer-pay-cut.md) 用人单位不得因女职工怀孕擅自调岗并降低工资待遇（2025-04-16；官方发布时未公布案号）
 - [lwkb-050](forced-resignation/lwkb-050-wage2024-change-pay-method.md) 用人单位变更工资支付方式应与劳动者协商一致（2024-01-25；官方发布时未公布案号）
@@ -87,6 +95,9 @@
 - [lwkb-237](forced-resignation/lwkb-237-ha26-01-labor-case.md) 保障用人单位合法行使用工自主权（2026-05-20；官方发布时未公布案号）
 - [lwkb-243](forced-resignation/lwkb-243-ha26-07-dismissal.md) 用人单位内部管理制度应合法合规 "末位淘汰" 不能直接作为解除劳动合同的理由（2026-05-20；官方发布时未公布案号）
 - [lwkb-253](forced-resignation/lwkb-253-gc23-09-transfer-dismissal.md) 恶意调岗被辞职，违法解除应赔偿（2023-04-28；官方发布时未公布案号）
+- [lwkb-262](forced-resignation/lwkb-262-fj23-08-labor-case.md) 用人单位能否仅凭劳动合同约定对劳动者岗位及薪酬进行重大调整？（2023-07-26；官方发布时未公布案号）
+- [lwkb-274](forced-resignation/lwkb-274-jl24-03-transfer.md) 用人单位调岗行为的合法性审查（2024-12-26；吉林省劳动人事争议仲裁委员会吉劳人仲（2022）431号）
+- [lwkb-286](forced-resignation/lwkb-286-hn25-0五-transfer-dismissal.md) 劳动者拒绝合理必要的调岗，用人单位解除劳动合同不属于违法解除——廖某诉某物业公司劳动争议纠纷案（2025-12-10；官方发布时未公布案号）
 
 ## 试用期被辞退（4）
 
@@ -117,7 +128,7 @@
 - [lwkb-254](overtime-pay/lwkb-254-gc23-10-overtime.md) 实行综合工时制，超时加班看过来（2023-04-28；官方发布时未公布案号）
 - [lwkb-207](overtime-pay/lwkb-207-sh26-03-overtime.md) 法定节假日支付提成替代加班工资案（2026-06-11；官方发布时未公布案号）
 
-## 不签劳动合同的双倍工资（29）
+## 不签劳动合同的双倍工资（32）
 
 - [lwkb-011](unsigned-contract/lwkb-011-guiding-179-cooperation-as-employment.md) 名为“合作经营”、实为劳动管理的，应当认定存在劳动关系（2022-07-06；（2017）京0108民初45496号；（2018）京01民终5911号；（2019）京民申986号）
 - [lwkb-022](unsigned-contract/lwkb-022-guiding-240-ride-hailing-no-employment.md) 代驾平台必要的运营管理和风控，不等于支配性劳动管理（2024-12-24；（2023）京01民终6036号）
@@ -148,8 +159,11 @@
 - [lwkb-250](unsigned-contract/lwkb-250-gc23-06-labor-case.md) 单位不交社保应赔偿（2023-04-28；官方发布时未公布案号）
 - [lwkb-251](unsigned-contract/lwkb-251-gc23-07-labor-case.md) 人事主管未签订劳动合同，请求双倍赔付不支持（2023-04-28；官方发布时未公布案号）
 - [lwkb-213](unsigned-contract/lwkb-213-sh26-09-employment-status.md) 混同用工确认劳动关系案（2026-06-25；官方发布时未公布案号）
+- [lwkb-257](unsigned-contract/lwkb-257-fj23-03-double-wage.md) 劳动者冒用他人身份订立劳动合同，是否可主张未订立劳动合同第二倍工资？（2023-07-26；官方发布时未公布案号）
+- [lwkb-266](unsigned-contract/lwkb-266-nx24-03-employment-status-affiliation.md) 挂靠物流公司的车辆所有者招用的劳动者与物流公司是否存在劳动关系（2024-02-28；官方发布时未公布案号）
+- [lwkb-269](unsigned-contract/lwkb-269-nx24-06-employment-status.md) 职工能否与两个用人单位同时保持劳动关系（2024-02-28；官方发布时未公布案号）
 
-## 竞业限制（25）
+## 竞业限制（27）
 
 - [lwkb-016](non-compete/lwkb-016-guiding-184-noncompete-period-suspension-void.md) 约定“仲裁诉讼期间不计入竞业限制期限”的条款无效（2022-07-06；（2017）京0108民初45728号；（2018）京01民终5826号）
 - [lwkb-018](non-compete/lwkb-018-guiding-190-competition-not-just-business-scope.md) 判断竞业限制中的竞争关系，不能只看营业执照经营范围是否重合（2022-12-09；（2021）沪0115民初35993号；（2021）沪01民终12282号）
@@ -176,8 +190,10 @@
 - [lwkb-215](non-compete/lwkb-215-sc24-01-illegal-dismissal-dismissal.md) 劳动者违反保密义务被解除劳动合同，是否可以获得赔偿金（2024-04-30；官方发布时未公布案号）
 - [lwkb-216](non-compete/lwkb-216-sc24-02-noncompete-employment-status-dismissal.md) 解除劳动关系协议中未约定竞业限制事项如何处理，是否应视为竞业限制合同一并解除（2024-04-30；官方发布时未公布案号）
 - [lwkb-224](non-compete/lwkb-224-sc24-10-noncompete.md) 可接触到企业具有核心竞争力保密资料的一般技术人员是否属于竞业限制人员（2024-04-30；官方发布时未公布案号）
+- [lwkb-285](non-compete/lwkb-285-hn25-0四-noncompete-severance.md) 用人单位未支付竞业限制经济补偿超三个月的，劳动者无需承担竞业限制违约责任——某热处理公司诉冯某竞业限制纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-292](non-compete/lwkb-292-gsjq25-01-noncompete-severance.md) 竞业限制违约金与经济补偿明显不对等的应予调整——某科技公司诉樊某竞业限制纠纷案（2025-05-15；官方发布时未公布案号）
 
-## 职场霸凌与职场性骚扰（7）
+## 职场霸凌与职场性骚扰（8）
 
 - [lwkb-013](workplace-bullying/lwkb-013-guiding-181-harassment-manager-dismissal.md) 管理人员纵容职场性骚扰或干扰调查的，单位依法解除一般不构成违法（2022-07-06；请以指导案例181号官方全文为准；本条不编造案号）
 - [lwkb-077](workplace-bullying/lwkb-077-bj2024-workplace-bullying-forced-resignation.md) 遭遇职场霸凌、被取消原岗位并罚抄经书的，可被迫解除并主张经济补偿（2024-12-17；官方发布时未公布案号）
@@ -186,8 +202,9 @@
 - [lwkb-223](workplace-bullying/lwkb-223-sc24-09-dismissal.md) 劳动者存在骚扰女同事的行为，用人单位能否以严重违反单位规章制度为由解除劳动合同（2024-04-30；官方发布时未公布案号）
 - [lwkb-236](workplace-bullying/lwkb-236-hn23-10-labor-case.md) 雇主“巧变”经手人，不能免除工资支付义务（2023-05-05；官方发布时未公布案号）
 - [lwkb-209](workplace-bullying/lwkb-209-sh26-05-harassment-dismissal.md) 性骚扰行为引发的劳动合同解除案（2026-06-11；官方发布时未公布案号）
+- [lwkb-259](workplace-bullying/lwkb-259-fj23-05-harassment-female-worker-dismissal.md) 男职工在工作场所性骚扰女职工，用人单位是否可根据规章制度解除劳动合同？（2023-07-26；官方发布时未公布案号）
 
-## 其他高频劳动争议（92）
+## 其他高频劳动争议（113）
 
 - [lwkb-014](other/lwkb-014-guiding-182-bonus-approval-duty.md) 奖金条件已成就，单位无正当理由拒绝审批的，仍应按规定发放（2022-07-06；（2018）苏0104民初6032号；（2018）苏01民终10066号）
 - [lwkb-017](other/lwkb-017-guiding-185-regional-employment-discrimination.md) 仅因地域等与工作内在要求无关的因素拒绝录用，构成就业歧视（2022-07-06；（2019）浙0192民初6405号；（2020）浙01民终736号）
@@ -281,3 +298,24 @@
 - [lwkb-252](other/lwkb-252-gc23-08-labor-case.md) 员工患病未续假，违反劳动纪律被解雇（2023-04-28；官方发布时未公布案号）
 - [lwkb-210](other/lwkb-210-sh26-06-dispatch.md) 用人单位异地派遣违规参保承担社保拒付责任案（2026-06-18；官方发布时未公布案号）
 - [lwkb-214](other/lwkb-214-sh26-10-rider.md) 外卖骑手不构成“支配性劳动管理”案（2026-06-25；官方发布时未公布案号）
+- [lwkb-255](other/lwkb-255-fj23-01-employment-status.md) 平台企业、平台用工合作企业与配送员之间的劳动关系如何认定？（2023-07-26；官方发布时未公布案号）
+- [lwkb-256](other/lwkb-256-fj23-02-employment-status.md) “租借资质”未驻场履职的，能否构成劳动关系？（2023-07-26；官方发布时未公布案号）
+- [lwkb-258](other/lwkb-258-fj23-04-labor-case.md) 混同用工的关联企业应否承担用工连带责任？（2023-07-26；官方发布时未公布案号）
+- [lwkb-261](other/lwkb-261-fj23-07-employment-status-rider.md) 外卖骑手被要求注册为个体工商户，其劳动关系如何认定？（2023-07-26；官方发布时未公布案号）
+- [lwkb-265](other/lwkb-265-nx24-02-employment-status.md) 外卖配送员与外卖平台或外卖业务运营方是否存在劳动关系（2024-02-28；官方发布时未公布案号）
+- [lwkb-267](other/lwkb-267-nx24-04-employment-status-outsourcing.md) 业务外包到期不及时实施用工管理劳动关系该如何归属（2024-02-28；官方发布时未公布案号）
+- [lwkb-268](other/lwkb-268-nx24-05-labor-case.md) 未签订服务期协议或约定不明是否要支付服务期违约金（2024-02-28；官方发布时未公布案号）
+- [lwkb-272](other/lwkb-272-jl24-01-employment-status.md) 餐饮公司依托互联网平台管理送餐员的劳动关系认定（2024-12-26；松原市劳动人事争议仲裁委员会松劳人仲（2023）第428号）
+- [lwkb-276](other/lwkb-276-jl24-05-labor-case.md) 混同用工情况下认定用人单位的依据（2024-12-26；吉林省德惠市人民法院（2022）吉0183民初2097号）
+- [lwkb-277](other/lwkb-277-jl24-06-work-injury.md) 工伤保险待遇中“本人工资”的认定依据（2024-12-26；吉林省磐石市人民法院（2024）吉0284民初44号）
+- [lwkb-278](other/lwkb-278-jl24-07-labor-case.md) 用人单位调整工作地点的合法性判断（2024-12-26；吉林省通化市中级人民法院（2023）吉05民终1033号）
+- [lwkb-279](other/lwkb-279-jl24-08-dismissal.md) 用人单位解除劳动合同事由的合法性审查（2024-12-26；吉林省东辽县人民法院（2021）吉0422民初137号）
+- [lwkb-280](other/lwkb-280-jl24-09-labor-case.md) “长期两不找”情形下用人单位义务的认定（2024-12-26；吉林省延吉市人民法院（2024）吉2401民初5931号）
+- [lwkb-281](other/lwkb-281-jl24-10-labor-case.md) 人民法院对终局仲裁裁决的审查判断（2024-12-26；吉林省抚松县人民法院（2024）吉0621民初285号）
+- [lwkb-282](other/lwkb-282-hn25-0一-work-injury.md) 工伤职工与用人单位签订的赔偿协议显失公平，劳动者可请求依法撤销——石某某诉某建筑公司工伤保险待遇纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-283](other/lwkb-283-hn25-0二-labor-case.md) 生育保险基金支付的生育津贴高于本人工资的，用人单位不得截留——姚某与某地产公司生育保险待遇纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-284](other/lwkb-284-hn25-0三-employment-status.md) 违法分包的用人单位与劳动者虽不存在劳动关系，劳动者仍可向用人单位主张用工主体责任——张某某与某建设公司劳动争议纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-287](other/lwkb-287-ahjcy25-0一-labor-case.md) 李某拒不支付劳动报酬案（2025-06-20；官方发布时未公布案号）
+- [lwkb-288](other/lwkb-288-ahjcy25-0二-labor-case.md) 周某某诉某市人力资源和社会保障局撤销特殊工种提前退休事项答复行政诉讼监督案（2025-06-20；官方发布时未公布案号）
+- [lwkb-289](other/lwkb-289-ahjcy25-0三-labor-case.md) 铜陵市义安区人民检察院督促整治就业性别歧视行政公益诉讼案（2025-06-20；官方发布时未公布案号）
+- [lwkb-290](other/lwkb-290-ahjcy25-0四-labor-case.md) 某建筑劳务有限公司拖欠农民工工资案（2025-06-20；官方发布时未公布案号）

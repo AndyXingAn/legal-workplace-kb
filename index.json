@@ -3800,5 +3800,560 @@
     "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-06-25/aid/02-01.html",
     "theme": "other",
     "source_type": "上海市人力资源和社会保障局与上海市第二中级人民法院发布的加强劳动争议纠纷裁审衔接十大典型案例"
+  },
+  {
+    "id": "lwkb-255",
+    "title": "平台企业、平台用工合作企业与配送员之间的劳动关系如何认定？",
+    "tags": [
+      "社会保险",
+      "平台用工",
+      "劳务派遣",
+      "业务外包"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "福建省高级人民法院、福建省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-255-fj23-01-employment-status.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "other",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-256",
+    "title": "“租借资质”未驻场履职的，能否构成劳动关系？",
+    "tags": [
+      "社会保险"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "福建省高级人民法院、福建省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-256-fj23-02-employment-status.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "other",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-257",
+    "title": "劳动者冒用他人身份订立劳动合同，是否可主张未订立劳动合同第二倍工资？",
+    "tags": [
+      "未签劳动合同",
+      "二倍工资",
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "福建省高级人民法院、福建省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/unsigned-contract/lwkb-257-fj23-03-double-wage.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "unsigned-contract",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-258",
+    "title": "混同用工的关联企业应否承担用工连带责任？",
+    "tags": [
+      "劳动争议"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "福建省高级人民法院、福建省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-258-fj23-04-labor-case.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "other",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-259",
+    "title": "男职工在工作场所性骚扰女职工，用人单位是否可根据规章制度解除劳动合同？",
+    "tags": [
+      "职场性骚扰"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "福建省高级人民法院、福建省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/workplace-bullying/lwkb-259-fj23-05-harassment-female-worker-dismissal.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "workplace-bullying",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-260",
+    "title": "在计算经济补偿时应否以病假工资作为劳动合同解除前十二个月平均工资的计算基数？",
+    "tags": [
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "福建省高级人民法院、福建省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/layoff-compensation/lwkb-260-fj23-06-severance-dismissal.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-261",
+    "title": "外卖骑手被要求注册为个体工商户，其劳动关系如何认定？",
+    "tags": [
+      "工伤",
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "周某向仲裁委（据官方发布文本）",
+    "path": "cases/other/lwkb-261-fj23-07-employment-status-rider.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "other",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-262",
+    "title": "用人单位能否仅凭劳动合同约定对劳动者岗位及薪酬进行重大调整？",
+    "tags": [
+      "调岗",
+      "社会保险"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "福建省高级人民法院、福建省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/forced-resignation/lwkb-262-fj23-08-labor-case.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "forced-resignation",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-263",
+    "title": "赔偿协议排除用人单位法定义务时，用人单位是否仍应向劳动者支付法定工伤保险待遇？",
+    "tags": [
+      "违法解除赔偿金",
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2023-07-26",
+    "court": "福建省高级人民法院、福建省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/layoff-compensation/lwkb-263-fj23-09-work-injury.md",
+    "source_url": "https://rst.fujian.gov.cn/zw/zfxxgk/zfxxgkml/zyywgz/ldgx/202308/P020231116544800664513.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "福建省人力资源和社会保障厅、福建省高级人民法院联合发布劳动人事争议典型案例（闽人社文〔2023〕93号）"
+  },
+  {
+    "id": "lwkb-264",
+    "title": "职工因履行合同客观情况发生重大变化无法完成工作任务，用人单位作出不予追责承诺，随后又以违反单位规定解除劳动合同是否违法",
+    "tags": [
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-02-28",
+    "court": "王某某向劳动人事争议仲裁委员会（据官方发布文本）",
+    "path": "cases/layoff-compensation/lwkb-264-nx24-01-dismissal.md",
+    "source_url": "https://hrss.nx.gov.cn/xxgk/zcj/zcfg/ldgx/202402/t20240228_4470605.html",
+    "theme": "layoff-compensation",
+    "source_type": "宁夏回族自治区人力资源和社会保障厅发布全区劳动人事争议仲裁典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-265",
+    "title": "外卖配送员与外卖平台或外卖业务运营方是否存在劳动关系",
+    "tags": [
+      "工伤",
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-02-28",
+    "court": "张某向劳动人事争议仲裁委员会（据官方发布文本）",
+    "path": "cases/other/lwkb-265-nx24-02-employment-status.md",
+    "source_url": "https://hrss.nx.gov.cn/xxgk/zcj/zcfg/ldgx/202402/t20240228_4470605.html",
+    "theme": "other",
+    "source_type": "宁夏回族自治区人力资源和社会保障厅发布全区劳动人事争议仲裁典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-266",
+    "title": "挂靠物流公司的车辆所有者招用的劳动者与物流公司是否存在劳动关系",
+    "tags": [
+      "未签劳动合同",
+      "二倍工资",
+      "劳动关系认定",
+      "挂靠用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-02-28",
+    "court": "李某的亲属向劳动人事争议仲裁委员会（据官方发布文本）",
+    "path": "cases/unsigned-contract/lwkb-266-nx24-03-employment-status-affiliation.md",
+    "source_url": "https://hrss.nx.gov.cn/xxgk/zcj/zcfg/ldgx/202402/t20240228_4470605.html",
+    "theme": "unsigned-contract",
+    "source_type": "宁夏回族自治区人力资源和社会保障厅发布全区劳动人事争议仲裁典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-267",
+    "title": "业务外包到期不及时实施用工管理劳动关系该如何归属",
+    "tags": [
+      "业务外包"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-02-28",
+    "court": "苏某向劳动人事争议仲裁委员会（据官方发布文本）",
+    "path": "cases/other/lwkb-267-nx24-04-employment-status-outsourcing.md",
+    "source_url": "https://hrss.nx.gov.cn/xxgk/zcj/zcfg/ldgx/202402/t20240228_4470605.html",
+    "theme": "other",
+    "source_type": "宁夏回族自治区人力资源和社会保障厅发布全区劳动人事争议仲裁典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-268",
+    "title": "未签订服务期协议或约定不明是否要支付服务期违约金",
+    "tags": [
+      "劳动争议"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-02-28",
+    "court": "该焦化厂向劳动人事争议仲裁委员会（据官方发布文本）",
+    "path": "cases/other/lwkb-268-nx24-05-labor-case.md",
+    "source_url": "https://hrss.nx.gov.cn/xxgk/zcj/zcfg/ldgx/202402/t20240228_4470605.html",
+    "theme": "other",
+    "source_type": "宁夏回族自治区人力资源和社会保障厅发布全区劳动人事争议仲裁典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-269",
+    "title": "职工能否与两个用人单位同时保持劳动关系",
+    "tags": [
+      "未签劳动合同",
+      "二倍工资",
+      "工伤",
+      "社会保险",
+      "超龄用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-02-28",
+    "court": "张某向劳动人事争议仲裁委员会（据官方发布文本）",
+    "path": "cases/unsigned-contract/lwkb-269-nx24-06-employment-status.md",
+    "source_url": "https://hrss.nx.gov.cn/xxgk/zcj/zcfg/ldgx/202402/t20240228_4470605.html",
+    "theme": "unsigned-contract",
+    "source_type": "宁夏回族自治区人力资源和社会保障厅发布全区劳动人事争议仲裁典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-270",
+    "title": "将不担负职责的职工认定为失职且按照违规解除劳动合同是否属于违法解除",
+    "tags": [
+      "违法解除赔偿金"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-02-28",
+    "court": "向劳动人事争议仲裁委员会（据官方发布文本）",
+    "path": "cases/layoff-compensation/lwkb-270-nx24-07-dismissal.md",
+    "source_url": "https://hrss.nx.gov.cn/xxgk/zcj/zcfg/ldgx/202402/t20240228_4470605.html",
+    "theme": "layoff-compensation",
+    "source_type": "宁夏回族自治区人力资源和社会保障厅发布全区劳动人事争议仲裁典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-271",
+    "title": "用工协议与实际用工情形不符时如何确定双方劳动权利义务",
+    "tags": [
+      "经济补偿",
+      "非全日制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-02-28",
+    "court": "郭某遂向劳动人事争议仲裁委员会（据官方发布文本）",
+    "path": "cases/layoff-compensation/lwkb-271-nx24-08-labor-case.md",
+    "source_url": "https://hrss.nx.gov.cn/xxgk/zcj/zcfg/ldgx/202402/t20240228_4470605.html",
+    "theme": "layoff-compensation",
+    "source_type": "宁夏回族自治区人力资源和社会保障厅发布全区劳动人事争议仲裁典型案例（第一批）"
+  },
+  {
+    "id": "lwkb-272",
+    "title": "餐饮公司依托互联网平台管理送餐员的劳动关系认定",
+    "tags": [
+      "平台用工"
+    ],
+    "case_no": "松原市劳动人事争议仲裁委员会松劳人仲（2023）第428号",
+    "date": "2024-12-26",
+    "court": "郭某向仲裁委员会（据官方发布文本）",
+    "path": "cases/other/lwkb-272-jl24-01-employment-status.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "other",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-273",
+    "title": "劳动者严重违反用人单位规章制度的认定",
+    "tags": [
+      "违法解除赔偿金"
+    ],
+    "case_no": "吉林省劳动人事争议仲裁委员会吉劳人仲（2023）68号",
+    "date": "2024-12-26",
+    "court": "某向仲裁委员会（据官方发布文本）",
+    "path": "cases/layoff-compensation/lwkb-273-jl24-02-labor-case.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-274",
+    "title": "用人单位调岗行为的合法性审查",
+    "tags": [
+      "调岗"
+    ],
+    "case_no": "吉林省劳动人事争议仲裁委员会吉劳人仲（2022）431号",
+    "date": "2024-12-26",
+    "court": "吉林省高级人民法院、吉林省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/forced-resignation/lwkb-274-jl24-03-transfer.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "forced-resignation",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-275",
+    "title": "劳务派遣中用工单位承担连带责任的认定",
+    "tags": [
+      "经济补偿",
+      "工伤",
+      "劳务派遣"
+    ],
+    "case_no": "吉林省长春市中级人民法院（2024）吉01民终1997号",
+    "date": "2024-12-26",
+    "court": "吉林省高级人民法院、吉林省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/layoff-compensation/lwkb-275-jl24-04-dispatch.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-276",
+    "title": "混同用工情况下认定用人单位的依据",
+    "tags": [
+      "劳动争议"
+    ],
+    "case_no": "吉林省德惠市人民法院（2022）吉0183民初2097号",
+    "date": "2024-12-26",
+    "court": "吉林省高级人民法院、吉林省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-276-jl24-05-labor-case.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "other",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-277",
+    "title": "工伤保险待遇中“本人工资”的认定依据",
+    "tags": [
+      "工伤",
+      "社会保险"
+    ],
+    "case_no": "吉林省磐石市人民法院（2024）吉0284民初44号",
+    "date": "2024-12-26",
+    "court": "吉林省高级人民法院、吉林省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-277-jl24-06-work-injury.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "other",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-278",
+    "title": "用人单位调整工作地点的合法性判断",
+    "tags": [
+      "社会保险"
+    ],
+    "case_no": "吉林省通化市中级人民法院（2023）吉05民终1033号",
+    "date": "2024-12-26",
+    "court": "吉林省高级人民法院、吉林省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-278-jl24-07-labor-case.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "other",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-279",
+    "title": "用人单位解除劳动合同事由的合法性审查",
+    "tags": [
+      "女职工权益"
+    ],
+    "case_no": "吉林省东辽县人民法院（2021）吉0422民初137号",
+    "date": "2024-12-26",
+    "court": "吉林省高级人民法院、吉林省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-279-jl24-08-dismissal.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "other",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-280",
+    "title": "“长期两不找”情形下用人单位义务的认定",
+    "tags": [
+      "社会保险"
+    ],
+    "case_no": "吉林省延吉市人民法院（2024）吉2401民初5931号",
+    "date": "2024-12-26",
+    "court": "吉林省高级人民法院、吉林省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-280-jl24-09-labor-case.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "other",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-281",
+    "title": "人民法院对终局仲裁裁决的审查判断",
+    "tags": [
+      "工伤",
+      "社会保险",
+      "劳务派遣"
+    ],
+    "case_no": "吉林省抚松县人民法院（2024）吉0621民初285号",
+    "date": "2024-12-26",
+    "court": "吉林省高级人民法院、吉林省人力资源和社会保障厅典型案例所涉办案机关",
+    "path": "cases/other/lwkb-281-jl24-10-labor-case.md",
+    "source_url": "https://xxgk.jl.gov.cn/PDFfile/202412/9016855.pdf",
+    "theme": "other",
+    "source_type": "吉林省人力资源和社会保障厅、吉林省高级人民法院联合发布劳动人事争议典型案例（吉人社联〔2024〕140号）"
+  },
+  {
+    "id": "lwkb-282",
+    "title": "工伤职工与用人单位签订的赔偿协议显失公平，劳动者可请求依法撤销——石某某诉某建筑公司工伤保险待遇纠纷案",
+    "tags": [
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-10",
+    "court": "湖南省高级人民法院典型案例所涉办案机关",
+    "path": "cases/other/lwkb-282-hn25-0一-work-injury.md",
+    "source_url": "https://hunan.voc.com.cn/news/202512/31094554.html",
+    "theme": "other",
+    "source_type": "湖南省高级人民法院联合省人力资源和社会保障厅发布的2025年劳动人事争议典型案例（湖南日报华声在线全文报道）"
+  },
+  {
+    "id": "lwkb-283",
+    "title": "生育保险基金支付的生育津贴高于本人工资的，用人单位不得截留——姚某与某地产公司生育保险待遇纠纷案",
+    "tags": [
+      "社会保险",
+      "女职工权益"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-10",
+    "court": "湖南省高级人民法院典型案例所涉办案机关",
+    "path": "cases/other/lwkb-283-hn25-0二-labor-case.md",
+    "source_url": "https://hunan.voc.com.cn/news/202512/31094554.html",
+    "theme": "other",
+    "source_type": "湖南省高级人民法院联合省人力资源和社会保障厅发布的2025年劳动人事争议典型案例（湖南日报华声在线全文报道）"
+  },
+  {
+    "id": "lwkb-284",
+    "title": "违法分包的用人单位与劳动者虽不存在劳动关系，劳动者仍可向用人单位主张用工主体责任——张某某与某建设公司劳动争议纠纷案",
+    "tags": [
+      "工伤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-10",
+    "court": "湖南省高级人民法院典型案例所涉办案机关",
+    "path": "cases/other/lwkb-284-hn25-0三-employment-status.md",
+    "source_url": "https://hunan.voc.com.cn/news/202512/31094554.html",
+    "theme": "other",
+    "source_type": "湖南省高级人民法院联合省人力资源和社会保障厅发布的2025年劳动人事争议典型案例（湖南日报华声在线全文报道）"
+  },
+  {
+    "id": "lwkb-285",
+    "title": "用人单位未支付竞业限制经济补偿超三个月的，劳动者无需承担竞业限制违约责任——某热处理公司诉冯某竞业限制纠纷案",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-10",
+    "court": "最高人民法院（据官方发布文本）",
+    "path": "cases/non-compete/lwkb-285-hn25-0四-noncompete-severance.md",
+    "source_url": "https://hunan.voc.com.cn/news/202512/31094554.html",
+    "theme": "non-compete",
+    "source_type": "湖南省高级人民法院联合省人力资源和社会保障厅发布的2025年劳动人事争议典型案例（湖南日报华声在线全文报道）"
+  },
+  {
+    "id": "lwkb-286",
+    "title": "劳动者拒绝合理必要的调岗，用人单位解除劳动合同不属于违法解除——廖某诉某物业公司劳动争议纠纷案",
+    "tags": [
+      "调岗"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-10",
+    "court": "湖南省高级人民法院典型案例所涉办案机关",
+    "path": "cases/forced-resignation/lwkb-286-hn25-0五-transfer-dismissal.md",
+    "source_url": "https://hunan.voc.com.cn/news/202512/31094554.html",
+    "theme": "forced-resignation",
+    "source_type": "湖南省高级人民法院联合省人力资源和社会保障厅发布的2025年劳动人事争议典型案例（湖南日报华声在线全文报道）"
+  },
+  {
+    "id": "lwkb-287",
+    "title": "李某拒不支付劳动报酬案",
+    "tags": [
+      "劳动争议"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-06-20",
+    "court": "安徽省人民检察院及相关办案检察机关",
+    "path": "cases/other/lwkb-287-ahjcy25-0一-labor-case.md",
+    "source_url": "https://www.ah.jcy.gov.cn/jwgk/xwfbh/202506/t20250620_7004762.shtml",
+    "theme": "other",
+    "source_type": "安徽省人民检察院、安徽省总工会发布“工会+检察”依法维护劳动者合法权益典型案例"
+  },
+  {
+    "id": "lwkb-288",
+    "title": "周某某诉某市人力资源和社会保障局撤销特殊工种提前退休事项答复行政诉讼监督案",
+    "tags": [
+      "超龄用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-06-20",
+    "court": "向某市某区人民法院（据官方发布文本）",
+    "path": "cases/other/lwkb-288-ahjcy25-0二-labor-case.md",
+    "source_url": "https://www.ah.jcy.gov.cn/jwgk/xwfbh/202506/t20250620_7004762.shtml",
+    "theme": "other",
+    "source_type": "安徽省人民检察院、安徽省总工会发布“工会+检察”依法维护劳动者合法权益典型案例"
+  },
+  {
+    "id": "lwkb-289",
+    "title": "铜陵市义安区人民检察院督促整治就业性别歧视行政公益诉讼案",
+    "tags": [
+      "劳动争议"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-06-20",
+    "court": "安徽省人民检察院及相关办案检察机关",
+    "path": "cases/other/lwkb-289-ahjcy25-0三-labor-case.md",
+    "source_url": "https://www.ah.jcy.gov.cn/jwgk/xwfbh/202506/t20250620_7004762.shtml",
+    "theme": "other",
+    "source_type": "安徽省人民检察院、安徽省总工会发布“工会+检察”依法维护劳动者合法权益典型案例"
+  },
+  {
+    "id": "lwkb-290",
+    "title": "某建筑劳务有限公司拖欠农民工工资案",
+    "tags": [
+      "平台用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-06-20",
+    "court": "安徽省人民检察院及相关办案检察机关",
+    "path": "cases/other/lwkb-290-ahjcy25-0四-labor-case.md",
+    "source_url": "https://www.ah.jcy.gov.cn/jwgk/xwfbh/202506/t20250620_7004762.shtml",
+    "theme": "other",
+    "source_type": "安徽省人民检察院、安徽省总工会发布“工会+检察”依法维护劳动者合法权益典型案例"
+  },
+  {
+    "id": "lwkb-291",
+    "title": "用人单位对已处罚的违纪行为“翻旧账”再行解除构成违法解除——张某与某人力资源公司劳动争议案",
+    "tags": [
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-07-15",
+    "court": "最高人民法院（据官方发布文本）",
+    "path": "cases/layoff-compensation/lwkb-291-whdh25-01-dismissal.md",
+    "source_url": "https://www.hbqj.gov.cn/zj/zfxxgk/fdzdgknr/gysyjs_34501/ggflfw_36245/202507/t20250715_5722190.html",
+    "theme": "layoff-compensation",
+    "source_type": "武汉市司法局、武汉市东湖高新区法院以案释法典型案例（潜江市人民政府网转载）"
+  },
+  {
+    "id": "lwkb-292",
+    "title": "竞业限制违约金与经济补偿明显不对等的应予调整——某科技公司诉樊某竞业限制纠纷案",
+    "tags": [
+      "竞业限制"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-15",
+    "court": "甘肃省酒泉市中级人民法院（据官方发布文本）",
+    "path": "cases/non-compete/lwkb-292-gsjq25-01-noncompete-severance.md",
+    "source_url": "https://jiuquan.chinagscourt.gov.cn/Wap/Show/99836",
+    "theme": "non-compete",
+    "source_type": "甘肃省高级人民法院与省人社厅联合发布全省劳动人事争议十大典型案例之一（酒泉中院官网全文）"
   }
 ]
