@@ -10,7 +10,7 @@ import json
 import re
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path("/workspace/legal-workplace-kb")
 DATA = ROOT / "tools" / "data"
 TXT = Path("/tmp/kb2/txt")
 QA = Path("/tmp/kb2/build/qa.md")

@@ -4,7 +4,7 @@ from __future__ import annotations
 import json, re, sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path("/workspace/legal-workplace-kb/tools")))
 from ingest_round2 import (
     DATA, ROOT, cut_nav, cn_to_n, existing_index, extract_issue, norm,
     section_map, slugify, split_by, squeeze_cjk, statutes_from, theme_of,
