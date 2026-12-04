@@ -12346,5 +12346,483 @@
     "source_url": "https://www.court.gov.cn/zixun/xiangqing/451201.html",
     "theme": "other",
     "source_type": "中华全国总工会、最高人民法院、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-821",
+    "title": "平台服务商与骑手签承揽协议的，仍可据实认定劳动关系",
+    "tags": [
+      "新业态",
+      "确认劳动关系",
+      "承揽协议",
+      "外卖骑手"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-30",
+    "court": "东莞市劳动人事争议仲裁院东城仲裁庭",
+    "path": "cases/other/lwkb-821-gd2025-01-courier-contract-labor.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1843338.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-822",
+    "title": "对网络主播工作内容、方式、时间地点实施较强控制管理的，应认定劳动关系",
+    "tags": [
+      "新业态",
+      "网络主播",
+      "确认劳动关系"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-30",
+    "court": "韶关市浈江区劳动人事争议仲裁院",
+    "path": "cases/other/lwkb-822-gd2025-02-streamer-control-labor.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1843338.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-823",
+    "title": "平台服务商与自主运营网约车驾驶员之间，可不构成劳动关系",
+    "tags": [
+      "新业态",
+      "网约车",
+      "确认劳动关系"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-30",
+    "court": "广东省高级人民法院（再审审查）",
+    "path": "cases/other/lwkb-823-gd2025-03-rideshare-autonomy-no-labor.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1843338.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-824",
+    "title": "仅提供信息匹配、无实质用工管理的平台与接单员，不构成劳动关系",
+    "tags": [
+      "新业态",
+      "信息中介",
+      "确认劳动关系"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-30",
+    "court": "深圳市中级人民法院",
+    "path": "cases/other/lwkb-824-gd2025-04-info-platform-no-labor.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1843338.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-825",
+    "title": "存在跨境共同用工的，内地关联企业可被判令承担用人单位责任",
+    "tags": [
+      "跨境用工",
+      "共同用工",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-30",
+    "court": "广东省高级人民法院（再审审查）",
+    "path": "cases/layoff-compensation/lwkb-825-gd2025-05-crossborder-joint-employment.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1843338.html",
+    "theme": "layoff-compensation",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-826",
+    "title": "跨境多主体用工应结合实际工作地点、内容和服务对象认定用人单位",
+    "tags": [
+      "跨境用工",
+      "未签劳动合同二倍工资",
+      "用人单位主体"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-30",
+    "court": "广东省高级人民法院（再审审查）",
+    "path": "cases/unsigned-contract/lwkb-826-gd2025-06-hengqin-actual-employer.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1843338.html",
+    "theme": "unsigned-contract",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-827",
+    "title": "未依法为外国劳动者办理就业证件的，用人单位仍应支付劳动报酬和经济补偿",
+    "tags": [
+      "涉外用工",
+      "就业证件",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-30",
+    "court": "清远市中级人民法院",
+    "path": "cases/layoff-compensation/lwkb-827-gd2025-07-foreigner-no-work-permit.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1843338.html",
+    "theme": "layoff-compensation",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-828",
+    "title": "新业态纠纷经人民调解达成协议的，可向法院申请司法确认",
+    "tags": [
+      "新业态",
+      "人民调解",
+      "司法确认",
+      "欠薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-30",
+    "court": "深圳市龙岗区依“调援裁诉”机制组织调解后由当事人申请司法确认（具体受理法院官方未单独点名）",
+    "path": "cases/other/lwkb-828-gd2025-08-courier-mediation-confirm.md",
+    "source_url": "https://www.gdcourts.gov.cn/gsxx/quanweifabu/anlihuicui/content/post_1843338.html",
+    "theme": "other",
+    "source_type": "广东省高级人民法院、广东省人力资源和社会保障厅联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-829",
+    "title": "企业规章制度规定的年休假天数不得低于法定标准",
+    "tags": [
+      "年休假",
+      "规章制度",
+      "休息休假"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-02",
+    "court": "上海市相关劳动人事争议仲裁委员会（官方电子报未公布具体机构名称）",
+    "path": "cases/other/lwkb-829-sh260402-annual-leave-floor.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-04-02/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-830",
+    "title": "普通客服岗位未报告既往劳动争议，一般不构成可解除的严重违纪",
+    "tags": [
+      "违法解除",
+      "诚实信用",
+      "就业歧视",
+      "个人信息"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-09",
+    "court": "上海市相关劳动人事争议仲裁委员会（官方电子报未公布具体机构名称）",
+    "path": "cases/forced-resignation/lwkb-830-sh260409-litigation-history-disclosure.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-04-09/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-831",
+    "title": "医疗期满且大部分丧失劳动能力、合同期满终止的，应支付医疗补助费",
+    "tags": [
+      "医疗期",
+      "医疗补助费",
+      "合同终止",
+      "丧失劳动能力"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-16",
+    "court": "上海市相关劳动人事争议仲裁委员会（官方电子报未公布具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-831-sh260416-medical-subsidy-termination.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-04-16/aid/02-01.html",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-832",
+    "title": "多次迟到构成严重违纪且制度合法公示的，用人单位可依法解除",
+    "tags": [
+      "严重违纪",
+      "考勤",
+      "规章制度",
+      "合法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-23",
+    "court": "上海市相关劳动人事争议仲裁委员会；后经法院审理维持（官方电子报未公布具体法院名称）",
+    "path": "cases/other/lwkb-832-sh260423-frequent-late-dismissal.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-04-23/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-833",
+    "title": "符合订立无固定期限条件时降薪逼拒续订的，构成违法终止",
+    "tags": [
+      "无固定期限",
+      "降薪",
+      "违法终止",
+      "N与2N"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-14",
+    "court": "上海市相关劳动人事争议仲裁委员会（官方电子报未公布具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-833-sh260514-paycut-open-ended-renewal.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-05-14/aid/02-01.html",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-834",
+    "title": "因战略调整撤销岗位引发协商解除的，可通过柔性调解就经济补偿达成一致",
+    "tags": [
+      "调岗",
+      "客观情况重大变化",
+      "经济补偿",
+      "调解"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-21",
+    "court": "上海市相关劳动争议调解组织（官方电子报未公布具体机构名称）",
+    "path": "cases/forced-resignation/lwkb-834-sh260521-transfer-mediation-severance.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-05-21/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-835",
+    "title": "医疗机构病情处理意见书具备诊断和休息时间的，可作为病假依据",
+    "tags": [
+      "病假",
+      "医疗期",
+      "违法解除",
+      "先兆流产"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-28",
+    "court": "上海某区劳动争议仲裁委员会（官方电子报仅作此表述）",
+    "path": "cases/forced-resignation/lwkb-835-sh260528-sick-leave-opinion-letter.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-05-28/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-836",
+    "title": "“考察期”不能成为劳动合同到期后不续签书面合同的挡箭牌",
+    "tags": [
+      "事实劳动关系",
+      "二倍工资",
+      "合同续签",
+      "考察期"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-07-02",
+    "court": "上海市相关劳动人事争议仲裁委员会；后经法院维持（官方电子报未公布具体法院名称）",
+    "path": "cases/unsigned-contract/lwkb-836-sh260702-observation-period-double-wage.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-07-02/aid/02-01.html",
+    "theme": "unsigned-contract",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-837",
+    "title": "共享用工临时派至借入单位的，一般不与借入单位成立劳动关系",
+    "tags": [
+      "共享用工",
+      "确认劳动关系",
+      "快递员",
+      "临时用工"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-07-09",
+    "court": "上海市相关劳动人事争议仲裁委员会（官方电子报未公布具体机构名称）",
+    "path": "cases/other/lwkb-837-sh260709-shared-employment-no-labor.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-07-09/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报案例分析"
+  },
+  {
+    "id": "lwkb-838",
+    "title": "以虚假高薪招聘诱签租车合同并扣保证金的，涉嫌合同诈骗",
+    "tags": [
+      "虚假招聘",
+      "合同诈骗",
+      "保证金",
+      "就业权益"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "公安机关已采取刑事强制措施（官方发布时案件仍在侦办，未公布法院案号）",
+    "path": "cases/other/lwkb-838-sh260430-er01-fake-recruit-fraud.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-04-30/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-839",
+    "title": "未取得人力资源服务许可证从事职业中介的，依法关闭并处罚",
+    "tags": [
+      "职业中介",
+      "行政许可",
+      "就业权益"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "上海市闵行区人力资源社会保障局（行政处罚）",
+    "path": "cases/other/lwkb-839-sh260430-er02-unlicensed-job-agency.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-04-30/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-840",
+    "title": "未经许可经营劳务派遣业务的，应责令停止并处罚款",
+    "tags": [
+      "劳务派遣",
+      "行政许可",
+      "就业权益"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-30",
+    "court": "上海市奉贤区人力资源社会保障局（行政处罚）",
+    "path": "cases/other/lwkb-840-sh260430-er03-unlicensed-dispatch.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-04-30/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-841",
+    "title": "招聘信息标注低于最低工资或超长月工时的，应责令改正",
+    "tags": [
+      "招聘信息",
+      "最低工资",
+      "工时",
+      "就业权益"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-07",
+    "court": "上海市松江区人力资源社会保障局（行政处理）",
+    "path": "cases/other/lwkb-841-sh260507-er04-illegal-recruit-info-wage-hours.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-05-07/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-842",
+    "title": "以直招司机为名实为车辆租赁的，构成发布不真实招聘信息",
+    "tags": [
+      "虚假招聘",
+      "车辆租赁",
+      "就业权益"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-07",
+    "court": "上海市嘉定区人力资源社会保障局（行政处理）",
+    "path": "cases/other/lwkb-842-sh260507-er05-fake-direct-hire-lease.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-05-07/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-843",
+    "title": "人力资源服务机构未建立保存服务台账的，应责令改正",
+    "tags": [
+      "人力资源服务",
+      "服务台账",
+      "就业权益"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-07",
+    "court": "上海市普陀区人力资源社会保障局（行政处理）",
+    "path": "cases/other/lwkb-843-sh260507-er06-service-ledger.md",
+    "source_url": "https://www.rsj.sh.gov.cn/dzb/rsj/2026-05-07/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-844",
+    "title": "涉外企业经营困境引发群体性绩效争议，多元调解可助力纾困解纷",
+    "tags": [
+      "绩效工资",
+      "群体性争议",
+      "多元调解",
+      "涉外企业"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "北京市相关劳动人事争议仲裁机构启动多元处理机制（官方未公布具体仲裁院名称）",
+    "path": "cases/other/lwkb-844-bj2025-09-foreign-jv-mediation.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "other",
+    "source_type": "北京市劳动人事争议仲裁十大典型案例"
+  },
+  {
+    "id": "lwkb-845",
+    "title": "事业单位改革中不得以缺乏证据的“试用期不胜任”草率解除聘用",
+    "tags": [
+      "试用期",
+      "事业单位",
+      "改革安置",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-26",
+    "court": "北京市相关劳动人事争议仲裁委员会（官方未公布具体机构名称）",
+    "path": "cases/probation/lwkb-845-bj2025-10-institution-reform-probation.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202512/t20251226_4366546.html",
+    "theme": "probation",
+    "source_type": "北京市劳动人事争议仲裁十大典型案例"
+  },
+  {
+    "id": "lwkb-846",
+    "title": "欠薪后逃匿拒不支付劳动报酬的，依法追究刑事责任",
+    "tags": [
+      "拒不支付劳动报酬",
+      "逃匿",
+      "餐饮欠薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-01-22",
+    "court": "北京市门头沟区人民法院",
+    "path": "cases/other/lwkb-846-bj2026-wagecrime-01-shan-escape.md",
+    "source_url": "https://rsj.beijing.gov.cn/xxgk/tzgg/202601/t20260122_4456493.html",
+    "theme": "other",
+    "source_type": "北京市高院、市检察院、市公安局、市人社局联合发布的拒不支付劳动报酬犯罪典型案例"
+  },
+  {
+    "id": "lwkb-847",
+    "title": "挂靠承包后挪用工程款欠薪的，应准确认定欠薪主体并追究刑事责任",
+    "tags": [
+      "拒不支付劳动报酬",
+      "挂靠",
+      "农民工欠薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-01-22",
+    "court": "北京市大兴区人民法院",
+    "path": "cases/other/lwkb-847-bj2026-wagecrime-02-mu-contractor.md",
+    "source_url": "https://rsj.beijing.gov.cn/xxgk/tzgg/202601/t20260122_4456493.html",
+    "theme": "other",
+    "source_type": "北京市高院、市检察院、市公安局、市人社局联合发布的拒不支付劳动报酬犯罪典型案例"
+  },
+  {
+    "id": "lwkb-848",
+    "title": "起诉前全额支付劳动报酬并获谅解、认罪认罚的，可依法不起诉",
+    "tags": [
+      "拒不支付劳动报酬",
+      "不起诉",
+      "保洁欠薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-01-22",
+    "court": "北京市朝阳区人民检察院（相对不起诉）",
+    "path": "cases/other/lwkb-848-bj2026-wagecrime-03-peng-nolle-prosequi.md",
+    "source_url": "https://rsj.beijing.gov.cn/xxgk/tzgg/202601/t20260122_4456493.html",
+    "theme": "other",
+    "source_type": "北京市高院、市检察院、市公安局、市人社局联合发布的拒不支付劳动报酬犯罪典型案例"
+  },
+  {
+    "id": "lwkb-849",
+    "title": "刑事调查阶段主动全额支付农民工工资并获谅解的，可不立案",
+    "tags": [
+      "拒不支付劳动报酬",
+      "农民工",
+      "不予立案"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-01-22",
+    "court": "北京市通州公安分局（不予立案）",
+    "path": "cases/other/lwkb-849-bj2026-wagecrime-04-chen-no-case.md",
+    "source_url": "https://rsj.beijing.gov.cn/xxgk/tzgg/202601/t20260122_4456493.html",
+    "theme": "other",
+    "source_type": "北京市高院、市检察院、市公安局、市人社局联合发布的拒不支付劳动报酬犯罪典型案例"
   }
 ]

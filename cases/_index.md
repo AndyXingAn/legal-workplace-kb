@@ -1,10 +1,10 @@
 # 案例总目录
 
-本库共收录 **820** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
+本库共收录 **849** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
 
 > 这是普法科普与内容生产用知识库，不是法律意见；覆盖并非全部五年案例。
 
-## 裁员赔偿与经济补偿（144）
+## 裁员赔偿与经济补偿（148）
 
 - [lwkb-012](layoff-compensation/lwkb-012-guiding-180-dismissal-notice-grounds.md) 判断违法解除，以解除通知载明的理由为准，单位不能事后补理由（2022-07-06；（2018）苏0724民初2732号；（2019）苏07民终658号）
 - [lwkb-015](layoff-compensation/lwkb-015-guiding-183-year-end-bonus-after-dismissal.md) 非因劳动者单方过失或主动辞职而离职，符合条件的仍可主张年终奖（2022-07-06；（2018）沪0101民初10726号；（2018）沪02民终11292号）
@@ -150,8 +150,12 @@
 - [lwkb-793](layoff-compensation/lwkb-793-sz24-07-disability-employment-discrimination.md) 用人单位以劳动者隐瞒肢体残疾为由解除劳动合同，构成违法解除（2025-04-30；官方发布时未公布案号）
 - [lwkb-802](layoff-compensation/lwkb-802-sz25-06-voluntary-flexible-early-retirement-no-severance.md) 劳动者自愿选择弹性提前退休的，不符合支付赔偿金或经济补偿的条件（2026-08-14；官方发布时未公布案号）
 - [lwkb-813](layoff-compensation/lwkb-813-yhls24-03-union-notice-before-dismissal.md) 用人单位单方解除劳动合同前，工会可通过监督程序纠正未依法通知工会等程序违法（2024-12-27；官方发布时未公布案号）
+- [lwkb-825](layoff-compensation/lwkb-825-gd2025-05-crossborder-joint-employment.md) 存在跨境共同用工的，内地关联企业可被判令承担用人单位责任（2025-04-30；官方发布时未公布案号）
+- [lwkb-827](layoff-compensation/lwkb-827-gd2025-07-foreigner-no-work-permit.md) 未依法为外国劳动者办理就业证件的，用人单位仍应支付劳动报酬和经济补偿（2025-04-30；官方发布时未公布案号）
+- [lwkb-831](layoff-compensation/lwkb-831-sh260416-medical-subsidy-termination.md) 医疗期满且大部分丧失劳动能力、合同期满终止的，应支付医疗补助费（2026-04-16；官方发布时未公布案号）
+- [lwkb-833](layoff-compensation/lwkb-833-sh260514-paycut-open-ended-renewal.md) 符合订立无固定期限条件时降薪逼拒续订的，构成违法终止（2026-05-14；官方发布时未公布案号）
 
-## 变相逼退 / 恶意调岗（23）
+## 变相逼退 / 恶意调岗（26）
 
 - [lwkb-036](forced-resignation/lwkb-036-batch4-pregnant-transfer-pay-cut.md) 用人单位不得因女职工怀孕擅自调岗并降低工资待遇（2025-04-16；官方发布时未公布案号）
 - [lwkb-050](forced-resignation/lwkb-050-wage2024-change-pay-method.md) 用人单位变更工资支付方式应与劳动者协商一致（2024-01-25；官方发布时未公布案号）
@@ -176,8 +180,11 @@
 - [lwkb-729](forced-resignation/lwkb-729-gz26-02-reasonable-transfer-absenteeism-lawful-dismissal.md) 因产业升级合理调岗且待遇地点不变，劳动者拒绝到岗构成严重违纪的，单位解除合法（2026-09-11；官方发布时未公布案号）
 - [lwkb-730](forced-resignation/lwkb-730-gz26-03-mixed-employment-joint-liability.md) 关联企业混同用工的，应共同向劳动者支付工资差额和经济补偿（2026-09-11；官方发布时未公布案号）
 - [lwkb-806](forced-resignation/lwkb-806-sz25-10-reasonable-relocation-lawful-dismissal.md) 劳动者不得以用人单位合理搬迁为由拒绝提供劳动，无故不到岗可构成合法解除（2026-08-14；官方发布时未公布案号）
+- [lwkb-830](forced-resignation/lwkb-830-sh260409-litigation-history-disclosure.md) 普通客服岗位未报告既往劳动争议，一般不构成可解除的严重违纪（2026-04-09；官方发布时未公布案号）
+- [lwkb-834](forced-resignation/lwkb-834-sh260521-transfer-mediation-severance.md) 因战略调整撤销岗位引发协商解除的，可通过柔性调解就经济补偿达成一致（2026-05-21；官方发布时未公布案号）
+- [lwkb-835](forced-resignation/lwkb-835-sh260528-sick-leave-opinion-letter.md) 医疗机构病情处理意见书具备诊断和休息时间的，可作为病假依据（2026-05-28；官方发布时未公布案号）
 
-## 试用期被辞退（6）
+## 试用期被辞退（7）
 
 - [lwkb-001](probation/lwkb-001-refuse-illegal-overtime-probation.md) 试用期拒绝违法超时加班，不能被认定为不符合录用条件（2021-08-26；官方发布时未公布案号）
 - [lwkb-061](probation/lwkb-061-gd2024-offer-breach.md) 发出聘用通知后又拒绝建立劳动关系，构成预约合同违约（2024-04-30；官方发布时未公布案号）
@@ -185,6 +192,7 @@
 - [lwkb-204](probation/lwkb-204-js24-probation-oral-dismissal-illegal.md) 试用期内单位主管口头让劳动者不要上班，不构成合法解除（2025-05-13；官方发布时未公布案号）
 - [lwkb-755](probation/lwkb-755-by26-04-probation-performance-target-unlawful-dismissal.md) 试用期内以尚未届满的整月业绩指标为由提前辞退，且不能证明不符合录用条件的，构成违法解除（2026-06-30；官方发布时案号作隐名处理（穗云劳人仲案〔2025〕XXX号））
 - [lwkb-786](probation/lwkb-786-jm24-10-probation-performance-unlawful-dismissal.md) 用人单位不得在试用期内仅凭单方考评结果随意解除劳动合同（2025-05-08；官方发布时未公布案号）
+- [lwkb-845](probation/lwkb-845-bj2025-10-institution-reform-probation.md) 事业单位改革中不得以缺乏证据的“试用期不胜任”草率解除聘用（2025-12-26；官方发布时未公布案号）
 
 ## 加班费取证与工时（24）
 
@@ -213,7 +221,7 @@
 - [lwkb-808](overtime-pay/lwkb-808-jm25-02-overtime-approval-not-decisive.md) 用人单位不得以未经内部审批为由否定合理的加班事实（2026-08-12；官方发布时未公布案号）
 - [lwkb-817](overtime-pay/lwkb-817-yhls24-07-overtime-pay-base-supervision.md) 工会劳动法律监督可督促企业依法支付加班工资并规范加班费计算基数（2024-12-27；官方发布时未公布案号）
 
-## 不签劳动合同的双倍工资（44）
+## 不签劳动合同的双倍工资（46）
 
 - [lwkb-011](unsigned-contract/lwkb-011-guiding-179-cooperation-as-employment.md) 名为“合作经营”、实为劳动管理的，应当认定存在劳动关系（2022-07-06；（2017）京0108民初45496号；（2018）京01民终5911号；（2019）京民申986号）
 - [lwkb-022](unsigned-contract/lwkb-022-guiding-240-ride-hailing-no-employment.md) 代驾平台必要的运营管理和风控，不等于支配性劳动管理（2024-12-24；（2023）京01民终6036号）
@@ -259,6 +267,8 @@
 - [lwkb-777](unsigned-contract/lwkb-777-jm24-01-heir-unsigned-contract-double-wage.md) 劳动者死亡后，其继承人可以请求未签订书面劳动合同的二倍工资差额（2025-05-08；官方发布时未公布案号）
 - [lwkb-782](unsigned-contract/lwkb-782-jm24-06-employee-fault-no-double-wage.md) 因劳动者原因未签订书面劳动合同的，不支持二倍工资差额（2025-05-08；官方发布时未公布案号）
 - [lwkb-804](unsigned-contract/lwkb-804-sz25-08-employee-gross-negligence-no-double-wage.md) 因劳动者重大过失导致未签订劳动合同的，无权主张二倍工资（2026-08-14；官方发布时未公布案号）
+- [lwkb-826](unsigned-contract/lwkb-826-gd2025-06-hengqin-actual-employer.md) 跨境多主体用工应结合实际工作地点、内容和服务对象认定用人单位（2025-04-30；官方发布时未公布案号）
+- [lwkb-836](unsigned-contract/lwkb-836-sh260702-observation-period-double-wage.md) “考察期”不能成为劳动合同到期后不续签书面合同的挡箭牌（2026-07-02；官方发布时未公布案号）
 
 ## 竞业限制（37）
 
@@ -312,7 +322,7 @@
 - [lwkb-259](workplace-bullying/lwkb-259-fj23-05-harassment-female-worker-dismissal.md) 男职工在工作场所性骚扰女职工，用人单位是否可根据规章制度解除劳动合同？（2023-07-26；官方发布时未公布案号）
 - [lwkb-309](workplace-bullying/lwkb-309-rmfy-huangmou-harassment-lawful-dismissal.md) 利用从属关系对女职工实施性骚扰并严重违反规章制度的，用人单位有权解除且不必支付赔偿金（2023-12-07；（2023）渝0101民初12337号）
 
-## 其他高频劳动争议（533）
+## 其他高频劳动争议（552）
 
 - [lwkb-014](other/lwkb-014-guiding-182-bonus-approval-duty.md) 奖金条件已成就，单位无正当理由拒绝审批的，仍应按规定发放（2022-07-06；（2018）苏0104民初6032号；（2018）苏01民终10066号）
 - [lwkb-017](other/lwkb-017-guiding-185-regional-employment-discrimination.md) 仅因地域等与工作内在要求无关的因素拒绝录用，构成就业歧视（2022-07-06；（2019）浙0192民初6405号；（2020）浙01民终736号）
@@ -847,3 +857,22 @@
 - [lwkb-818](other/lwkb-818-yhls24-08-auto-repair-occupational-protection.md) 检察公益诉讼与工会监督可督促汽修企业落实职业病防护用品和防治责任（2024-12-27；官方发布时未公布案号）
 - [lwkb-819](other/lwkb-819-yhls24-09-high-temperature-allowance.md) 检察机关可会同工会督促用人单位依法发放高温天气津贴（2024-12-27；官方发布时未公布案号）
 - [lwkb-820](other/lwkb-820-yhls24-10-courier-work-injury-insurance.md) 工会与检察机关协同，可推动基层快递网点依法参加工伤保险（2024-12-27；官方发布时未公布案号）
+- [lwkb-821](other/lwkb-821-gd2025-01-courier-contract-labor.md) 平台服务商与骑手签承揽协议的，仍可据实认定劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-822](other/lwkb-822-gd2025-02-streamer-control-labor.md) 对网络主播工作内容、方式、时间地点实施较强控制管理的，应认定劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-823](other/lwkb-823-gd2025-03-rideshare-autonomy-no-labor.md) 平台服务商与自主运营网约车驾驶员之间，可不构成劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-824](other/lwkb-824-gd2025-04-info-platform-no-labor.md) 仅提供信息匹配、无实质用工管理的平台与接单员，不构成劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-828](other/lwkb-828-gd2025-08-courier-mediation-confirm.md) 新业态纠纷经人民调解达成协议的，可向法院申请司法确认（2025-04-30；官方发布时未公布案号）
+- [lwkb-829](other/lwkb-829-sh260402-annual-leave-floor.md) 企业规章制度规定的年休假天数不得低于法定标准（2026-04-02；官方发布时未公布案号）
+- [lwkb-832](other/lwkb-832-sh260423-frequent-late-dismissal.md) 多次迟到构成严重违纪且制度合法公示的，用人单位可依法解除（2026-04-23；官方发布时未公布案号）
+- [lwkb-837](other/lwkb-837-sh260709-shared-employment-no-labor.md) 共享用工临时派至借入单位的，一般不与借入单位成立劳动关系（2026-07-09；官方发布时未公布案号）
+- [lwkb-838](other/lwkb-838-sh260430-er01-fake-recruit-fraud.md) 以虚假高薪招聘诱签租车合同并扣保证金的，涉嫌合同诈骗（2026-04-30；官方发布时未公布案号）
+- [lwkb-839](other/lwkb-839-sh260430-er02-unlicensed-job-agency.md) 未取得人力资源服务许可证从事职业中介的，依法关闭并处罚（2026-04-30；官方发布时未公布案号）
+- [lwkb-840](other/lwkb-840-sh260430-er03-unlicensed-dispatch.md) 未经许可经营劳务派遣业务的，应责令停止并处罚款（2026-04-30；官方发布时未公布案号）
+- [lwkb-841](other/lwkb-841-sh260507-er04-illegal-recruit-info-wage-hours.md) 招聘信息标注低于最低工资或超长月工时的，应责令改正（2026-05-07；官方发布时未公布案号）
+- [lwkb-842](other/lwkb-842-sh260507-er05-fake-direct-hire-lease.md) 以直招司机为名实为车辆租赁的，构成发布不真实招聘信息（2026-05-07；官方发布时未公布案号）
+- [lwkb-843](other/lwkb-843-sh260507-er06-service-ledger.md) 人力资源服务机构未建立保存服务台账的，应责令改正（2026-05-07；官方发布时未公布案号）
+- [lwkb-844](other/lwkb-844-bj2025-09-foreign-jv-mediation.md) 涉外企业经营困境引发群体性绩效争议，多元调解可助力纾困解纷（2025-12-26；官方发布时未公布案号）
+- [lwkb-846](other/lwkb-846-bj2026-wagecrime-01-shan-escape.md) 欠薪后逃匿拒不支付劳动报酬的，依法追究刑事责任（2026-01-22；官方发布时未公布案号）
+- [lwkb-847](other/lwkb-847-bj2026-wagecrime-02-mu-contractor.md) 挂靠承包后挪用工程款欠薪的，应准确认定欠薪主体并追究刑事责任（2026-01-22；官方发布时未公布案号）
+- [lwkb-848](other/lwkb-848-bj2026-wagecrime-03-peng-nolle-prosequi.md) 起诉前全额支付劳动报酬并获谅解、认罪认罚的，可依法不起诉（2026-01-22；官方发布时未公布案号）
+- [lwkb-849](other/lwkb-849-bj2026-wagecrime-04-chen-no-case.md) 刑事调查阶段主动全额支付农民工工资并获谅解的，可不立案（2026-01-22；官方发布时未公布案号）
