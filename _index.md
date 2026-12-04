@@ -1,0 +1,905 @@
+# 案例总目录
+
+本库共收录 **876** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
+
+> 这是普法科普与内容生产用知识库，不是法律意见；覆盖并非全部五年案例。
+
+## 裁员赔偿与经济补偿（149）
+
+- [lwkb-012](layoff-compensation/lwkb-012-guiding-180-dismissal-notice-grounds.md) 判断违法解除，以解除通知载明的理由为准，单位不能事后补理由（2022-07-06；（2018）苏0724民初2732号；（2019）苏07民终658号）
+- [lwkb-015](layoff-compensation/lwkb-015-guiding-183-year-end-bonus-after-dismissal.md) 非因劳动者单方过失或主动辞职而离职，符合条件的仍可主张年终奖（2022-07-06；（2018）沪0101民初10726号；（2018）沪02民终11292号）
+- [lwkb-030](layoff-compensation/lwkb-030-spc2024-open-ended-contract-option.md) 连续订立二次固定期限合同后，符合条件的劳动者对无固定期限合同有单方选择权（2024-04-30；官方发布时未公布案号）
+- [lwkb-045](layoff-compensation/lwkb-045-interp2-no-social-insurance-clause-void.md) 约定不缴纳社会保险费无效，劳动者据此解除劳动合同有权请求经济补偿（2025-08-01；官方发布时未公布案号）
+- [lwkb-046](layoff-compensation/lwkb-046-ref-kindergarten-chocolate-dismissal.md) 因收取幼儿赠送的小额零食而开除教师，属于违法解除（2024-10-31；（2023）渝0107民初29151号；（2024）渝05民终5515号）
+- [lwkb-048](layoff-compensation/lwkb-048-ref-one-minute-early-leave.md) 以“下班前一分钟离开工位”累计早退为由开除，属于违法解除（2025-07-03；武劳人仲东办裁字（2023）492号；（2023）鄂0192民初7160号；（2024）鄂01民终12126号）
+- [lwkb-059](layoff-compensation/lwkb-059-gd2023-equity-change-not-material-change.md) 以公司股权变动为由解除劳动合同，不属于“客观情况发生重大变化”（2023-04-27；官方发布时未公布案号）
+- [lwkb-062](layoff-compensation/lwkb-062-gd2024-parental-leave-dismissal.md) 幼儿住院请育儿假或事假未获批准即按旷工解除，构成违法解除（2024-04-30；官方发布时未公布案号）
+- [lwkb-067](layoff-compensation/lwkb-067-gd2024-severance-must-be-paid-at-exit.md) 终止劳动合同的经济补偿应在离职时依法支付，不能用平时工资“提前抵充”（2024-04-30；官方发布时未公布案号）
+- [lwkb-075](layoff-compensation/lwkb-075-bj2024-sick-leave-hospital-designation.md) 员工未到单位指定医院就诊，不必然构成严重违纪并被合法解除（2024-12-17；官方发布时未公布案号）
+- [lwkb-079](layoff-compensation/lwkb-079-bj2025-continuous-service-years.md) 非因本人原因被安排到关联公司换签合同的，工作年限应连续计算（2025-12-26；官方发布时未公布案号）
+- [lwkb-080](layoff-compensation/lwkb-080-bj2025-severance-trap-clause.md) 离职补偿不能约定以“公司账户解封”等不确定事件作为支付前提（2025-12-26；官方发布时未公布案号）
+- [lwkb-081](layoff-compensation/lwkb-081-bj2025-ai-not-material-change.md) 因引入AI技术撤销岗位，不属于“客观情况发生重大变化”（2025-12-26；官方发布时未公布案号）
+- [lwkb-092](layoff-compensation/lwkb-092-bj21-06-labor-case.md) 劳动者重大过失造成用人单位损失应赔偿（2021-11-05；官方发布时未公布案号）
+- [lwkb-094](layoff-compensation/lwkb-094-bj21-08-dismissal.md) 劳动者违规查询隐私信息单位可依法解除（2021-11-05；官方发布时未公布案号）
+- [lwkb-096](layoff-compensation/lwkb-096-bj21-10-dismissal.md) 违法解除聘用合同事业单位应支付违约金（2021-11-05；官方发布时未公布案号）
+- [lwkb-098](layoff-compensation/lwkb-098-bj22-02-part-time.md) 超过用工时长非全日制劳动合同不能成为免责挡箭牌（2022-12-22；官方发布时未公布案号）
+- [lwkb-102](layoff-compensation/lwkb-102-bj22-06-dismissal.md) 劳动者在职期间成立同业公司用人单位解除合同合法（2022-12-22；官方发布时未公布案号）
+- [lwkb-106](layoff-compensation/lwkb-106-bj22-10-labor-case.md) 违约金发生争议不应影响事业单位职工办理离职手续（2022-12-22；官方发布时未公布案号）
+- [lwkb-114](layoff-compensation/lwkb-114-bj23-08-dismissal.md) 员工虚假体检造成负面影响用人单位解除合法（2023-12-29；官方发布时未公布案号）
+- [lwkb-116](layoff-compensation/lwkb-116-bj23-10-labor-case.md) 第二次聘用合同到期事业单位可终止不再续订（2023-12-29；官方发布时未公布案号）
+- [lwkb-118](layoff-compensation/lwkb-118-gz23-02-labor-case.md) 杨某诉某煤矿公司劳动争议纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-122](layoff-compensation/lwkb-122-gz23-06-labor-case.md) 某旅游地产公司诉陈某某劳动争议纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-126](layoff-compensation/lwkb-126-gz23-10-labor-case.md) 祝某某诉某包装公司劳动争议纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-130](layoff-compensation/lwkb-130-gz25-04-illegal-dismissal-pregnancy-dismissal.md) 姚某与某科技公司劳动争议案——用人单位以劳动合同期满为由解除孕期职工的，应支付经济赔偿金和生育津贴损失（2025-04-30；官方发布时未公布案号）
+- [lwkb-133](layoff-compensation/lwkb-133-gz25-07-severance-female-worker.md) 罗某莹诉某房地产公司劳动争议案——女职工产期工资标准低于产前的，应就高计算经济补偿金（2025-04-30；官方发布时未公布案号）
+- [lwkb-136](layoff-compensation/lwkb-136-gz25-10-labor-case.md) 龙某祥诉某人力资源公司、某通信公司劳动争议案——用工单位不当评选给劳动者造成损害的，应承担赔偿责任（2025-04-30；官方发布时未公布案号）
+- [lwkb-138](layoff-compensation/lwkb-138-yn25-02-labor-case.md) 非因劳动者本人原因变更用人单位的，其工作年限应如何计算（2025-06-30；官方发布时未公布案号）
+- [lwkb-139](layoff-compensation/lwkb-139-yn25-03-severance.md) 劳动者离职原因与用人单位内部管理系统预设的离职原因不一致，劳动者能否获得经济补偿（2025-06-30；官方发布时未公布案号）
+- [lwkb-142](layoff-compensation/lwkb-142-yn25-06-dismissal.md) 用人单位未按照双方劳动合同解除的真实原因开具解除劳动合同证明，仍应承担赔偿责任（2025-06-30；官方发布时未公布案号）
+- [lwkb-156](layoff-compensation/lwkb-156-tj25-04-labor-case.md) 第二次固定期限劳动合同期满后，用人单位是否可以单方终止劳动合同（2025-04-30；官方发布时未公布案号）
+- [lwkb-157](layoff-compensation/lwkb-157-tj25-05-labor-case.md) “人社＋法院＋工会+园区管委会”联动联调，妥善化解矛盾纠纷（2025-04-30；官方发布时未公布案号）
+- [lwkb-191](layoff-compensation/lwkb-191-gzc25-04-female-worker-pregnancy.md) 依法保障女职工孕期产检权益（2025-04-30；官方发布时未公布案号）
+- [lwkb-192](layoff-compensation/lwkb-192-gzc25-05-labor-case.md) 用人单位合理行使用工自主权的司法认定（2025-04-30；官方发布时未公布案号）
+- [lwkb-193](layoff-compensation/lwkb-193-gzc25-06-labor-case.md) 劳动者非因本人原因被安排到新用人单位的权益保障（2025-04-30；官方发布时未公布案号）
+- [lwkb-194](layoff-compensation/lwkb-194-gzc25-07-labor-case.md) 用人单位对劳动者工作失误的处理应符合比例原则（2025-04-30；官方发布时未公布案号）
+- [lwkb-195](layoff-compensation/lwkb-195-gzc25-08-dismissal.md) 劳动者不配合正常工作安排单位可合法解除劳动合同（2025-04-30；官方发布时未公布案号）
+- [lwkb-160](layoff-compensation/lwkb-160-sz23-03-labor-case.md) 学校不得用拆分劳动合同期限的方式损害教师合法权益（2024-04-28；姑劳人仲案字〔2022〕第896号）
+- [lwkb-161](layoff-compensation/lwkb-161-sz23-04-labor-case.md) 劳动者违反企业规章制度的“严重”程度应结合用人单位性质、劳动者职位要求等要素综合判断（2024-04-28；张劳人仲案字〔2022〕第919号）
+- [lwkb-162](layoff-compensation/lwkb-162-sz23-05-labor-case.md) 劳动者在外投资或设立其他公司的，应按照规章制度要求履行告知义务（2024-04-28；昆劳人仲案字〔2022〕第5939号）
+- [lwkb-163](layoff-compensation/lwkb-163-sz23-06-labor-case.md) 用人单位在劳动合同履行过程中不得对劳动者实施就业歧视（2024-04-28；一审：（2023）苏0583民初8068号、10263号）
+- [lwkb-165](layoff-compensation/lwkb-165-sz23-08-labor-case.md) 用人单位在执行规章制度时应给予高龄劳动者适老的人文关怀（2024-04-28；一审：（2023）苏0585民初5446号）
+- [lwkb-172](layoff-compensation/lwkb-172-wx23-05-labor-case.md) 混同用工不担当劳动仲裁主公道（2024-04-29；官方发布时未公布案号）
+- [lwkb-174](layoff-compensation/lwkb-174-wx23-07-labor-case.md) 不服从工作安排不是旷工“挡箭牌”（2024-04-29；官方发布时未公布案号）
+- [lwkb-175](layoff-compensation/lwkb-175-wx23-08-labor-case.md) 员工未恢复劳动能力医疗期满可终止合同（2024-04-29；官方发布时未公布案号）
+- [lwkb-179](layoff-compensation/lwkb-179-zh24-02-illegal-dismissal-female-worker.md) 违法辞退“三期”女职工，公司应支付赔偿金及工资损失（2025-04-29；官方发布时未公布案号）
+- [lwkb-180](layoff-compensation/lwkb-180-zh24-03-labor-case.md) 劳动者因工受伤，用人单位应当按照其规章制度支付病假期间的工资（2025-04-29；官方发布时未公布案号）
+- [lwkb-182](layoff-compensation/lwkb-182-zh24-05-labor-case.md) 劳动者离职前已完成考核周期，用人单位应支付年终奖（2025-04-29；官方发布时未公布案号）
+- [lwkb-183](layoff-compensation/lwkb-183-zh24-06-labor-case.md) 关联公司存在混同用工情形的，应共同承担责任（2025-04-29；官方发布时未公布案号）
+- [lwkb-185](layoff-compensation/lwkb-185-zh24-08-dismissal.md) 频繁脱岗、串岗“摸鱼”属于严重违反用人单位规章制度，用人单位有权解除劳动合同（2025-04-29；官方发布时未公布案号）
+- [lwkb-187](layoff-compensation/lwkb-187-zh24-10-work-injury.md) 工伤私了协议金额远低于法定标准，劳动者可要求公司补足差额（2025-04-29；官方发布时未公布案号）
+- [lwkb-200](layoff-compensation/lwkb-200-spc-yrd-funeral-leave-unlawful-dismissal.md) 劳动者因直系亲属病故请假，单位不得机械以旷工解除劳动合同（2023-05；（2020）沪0118民初14509号；（2020）沪02民终10692号）
+- [lwkb-202](layoff-compensation/lwkb-202-js24-parental-leave-unlawful-dismissal.md) 用人单位不得将劳动者请休育儿假简单按旷工解除劳动合同（2025-05-13；官方发布时未公布案号）
+- [lwkb-218](layoff-compensation/lwkb-218-sc24-04-labor-case.md) 用人单位未如实申报劳动者离职原因，造成劳动者无法领取失业保险金，是否应赔偿（2024-04-30；官方发布时未公布案号）
+- [lwkb-226](layoff-compensation/lwkb-226-sc24-12-employment-status-dismissal.md) 劳动者拒绝用人单位休息期间的工作安排，用人单位能否仅以劳动者严重违反规章制度为由径行解除劳动关系（2024-04-30；官方发布时未公布案号）
+- [lwkb-228](layoff-compensation/lwkb-228-hn23-02-severance-dismissal.md) 员工严重违反公司规章制度，公司解除劳动合同无需赔偿经济补偿金（2023-05-05；官方发布时未公布案号）
+- [lwkb-232](layoff-compensation/lwkb-232-hn23-06-labor-case.md) 灵活就业人员退休年龄的认定（2023-05-05；官方发布时未公布案号）
+- [lwkb-234](layoff-compensation/lwkb-234-hn23-08-labor-case.md) 用工企业应当履行与员工之间达成的提成奖励协议（2023-05-05；官方发布时未公布案号）
+- [lwkb-242](layoff-compensation/lwkb-242-ha26-06-labor-case.md) 用人单位未足额缴纳社会保险费导致劳动者无法享受生育保险待遇应承担赔偿责任（2026-05-20；官方发布时未公布案号）
+- [lwkb-247](layoff-compensation/lwkb-247-gc23-03-employment-status-dismissal.md) 单位违法解除劳动关系，我该怎么办？（2023-04-28；官方发布时未公布案号）
+- [lwkb-249](layoff-compensation/lwkb-249-gc23-05-labor-case.md) 关联公司间连续用工，工作年限应连续计算（2023-04-28；官方发布时未公布案号）
+- [lwkb-205](layoff-compensation/lwkb-205-sh26-01-labor-case.md) 劳动者获批“户口”后离职赔偿损失案（2026-06-04；官方发布时未公布案号）
+- [lwkb-206](layoff-compensation/lwkb-206-sh26-02-severance.md) 非因本人原因变更劳动合同主体经济补偿年限计算案（2026-06-04；官方发布时未公布案号）
+- [lwkb-208](layoff-compensation/lwkb-208-sh26-04-labor-case.md) 法定退休年龄计算错误引发的劳动合同终止案（2026-06-11；官方发布时未公布案号）
+- [lwkb-211](layoff-compensation/lwkb-211-sh26-07-employment-status-dismissal.md) 船员拒绝上船调度解除劳动关系案（2026-06-18；官方发布时未公布案号）
+- [lwkb-212](layoff-compensation/lwkb-212-sh26-08-labor-case.md) 超期续订致企业丧失劳动合同“任意终止权”案（2026-06-25；官方发布时未公布案号）
+- [lwkb-260](layoff-compensation/lwkb-260-fj23-06-severance-dismissal.md) 在计算经济补偿时应否以病假工资作为劳动合同解除前十二个月平均工资的计算基数？（2023-07-26；官方发布时未公布案号）
+- [lwkb-263](layoff-compensation/lwkb-263-fj23-09-work-injury.md) 赔偿协议排除用人单位法定义务时，用人单位是否仍应向劳动者支付法定工伤保险待遇？（2023-07-26；官方发布时未公布案号）
+- [lwkb-264](layoff-compensation/lwkb-264-nx24-01-dismissal.md) 职工因履行合同客观情况发生重大变化无法完成工作任务，用人单位作出不予追责承诺，随后又以违反单位规定解除劳动合同是否违法（2024-02-28；官方发布时未公布案号）
+- [lwkb-270](layoff-compensation/lwkb-270-nx24-07-dismissal.md) 将不担负职责的职工认定为失职且按照违规解除劳动合同是否属于违法解除（2024-02-28；官方发布时未公布案号）
+- [lwkb-271](layoff-compensation/lwkb-271-nx24-08-labor-case.md) 用工协议与实际用工情形不符时如何确定双方劳动权利义务（2024-02-28；官方发布时未公布案号）
+- [lwkb-273](layoff-compensation/lwkb-273-jl24-02-labor-case.md) 劳动者严重违反用人单位规章制度的认定（2024-12-26；吉林省劳动人事争议仲裁委员会吉劳人仲（2023）68号）
+- [lwkb-275](layoff-compensation/lwkb-275-jl24-04-dispatch.md) 劳务派遣中用工单位承担连带责任的认定（2024-12-26；吉林省长春市中级人民法院（2024）吉01民终1997号）
+- [lwkb-291](layoff-compensation/lwkb-291-whdh25-01-dismissal.md) 用人单位对已处罚的违纪行为“翻旧账”再行解除构成违法解除——张某与某人力资源公司劳动争议案（2025-07-15；官方发布时未公布案号）
+- [lwkb-294](layoff-compensation/lwkb-294-rmfy-qiaomouwei-leave-dismissal.md) 以请假未获批准即离岗为由解除劳动合同，须综合判断是否达到严重违纪程度（2025-07-15；（2025）京03民终9422号）
+- [lwkb-295](layoff-compensation/lwkb-295-rmfy-zhoumou-fake-sick-leave-dismissal.md) 虚构病情或隐瞒关键信息骗取病假并拒不履行工作职责的，单位据此解除可不支付经济补偿（2025-02-20；（2024）苏01民终16767号）
+- [lwkb-296](layoff-compensation/lwkb-296-rmfy-yumou-brief-rest-dismissal.md) 以在岗短暂休息为由解除劳动合同，须结合工作时长、生理需要和是否造成严重损失综合判断（2025-05-19；（2025）粤0115民初6558号）
+- [lwkb-297](layoff-compensation/lwkb-297-rmfy-zhumouping-no-social-insurance-severance.md) 约定或承诺无需缴纳社会保险费无效，劳动者仍可据此解除合同并请求经济补偿（2025-06-23；（2025）京民申2181号）
+- [lwkb-298](layoff-compensation/lwkb-298-rmfy-yumoifei-lottery-dismissal.md) 组织劳动者“抓阄”并以抓阄结果解除劳动关系的，属于违法解除而非协商一致解除（2025-03-25；（2025）苏02民终753号）
+- [lwkb-299](layoff-compensation/lwkb-299-rmfy-gaomouhong-forced-overtime-dismissal.md) 把离职人员工作安排给工作量已饱和的员工并因拒绝而解除的，属于违法解除（2025-05-29；（2025）京03民终5083号）
+- [lwkb-306](layoff-compensation/lwkb-306-rmfy-zhangmou-maternity-illegal-dismissal.md) 违法解除生育女职工劳动合同并停缴社保导致无法领取生育津贴的，还应赔偿津贴损失（2023-10-20；（2023）渝01民终7708号）
+- [lwkb-315](layoff-compensation/lwkb-315-rmfy-limou-personal-leave-approval.md) 审查事假是否违反规章制度，应综合判断请假事由、时长和审批是否合法合理，尤其紧急家事应给予补正机会（2022-11-14；（2022）京0101民初14533号）
+- [lwkb-317](layoff-compensation/lwkb-317-rmfy-zhangmou-complaint-open-ended-renewal.md) 劳动者投诉用人单位，不属于可拒绝续订无固定期限劳动合同的法定情形（2022-03-20；（2022）闽01民终1168号）
+- [lwkb-321](layoff-compensation/lwkb-321-rmfy-tangmou-pre-lcl-severance.md) 劳动合同法实施前已有支付经济补偿规定的，用人单位仍应依法支付相应期间的经济补偿（2021-07-15；（2020）渝民再92号）
+- [lwkb-324](layoff-compensation/lwkb-324-rmfy-zhangmou-renewal-severance-burden.md) 合同到期终止后主张无需支付经济补偿的，单位应对“维持或提高条件续订而劳动者不同意”承担举证责任（2021-10-25；（2021）沪01民终10455号）
+- [lwkb-325](layoff-compensation/lwkb-325-rmfy-wangmou-severance-conditioned-on-noncompete.md) 解除劳动合同经济补偿不能以劳动者离职后履行竞业限制等义务作为支付条件（2021-09-06；（2021）京02民终12085号）
+- [lwkb-326](layoff-compensation/lwkb-326-rmfy-yangmou-disability-medical-period.md) 医疗期内违法解除的，除赔偿金外仍应支持病假工资和医疗补助；未参保职工医保的应补足报销差额（2021-05-10；（2020）粤民再330号）
+- [lwkb-327](layoff-compensation/lwkb-327-rmfy-liumou-year-end-bonus-illegal-dismissal.md) 用人单位违法解除致使劳动者不满足年终奖发放条件的，不能再以限制性规定拒绝支付年终奖（2021-12-15；（2021）京02民终13615号）
+- [lwkb-335](layoff-compensation/lwkb-335-sd25-04-fake-sick-leave-lawful-dismissal.md) 劳动者虚构病假事由逃避劳动义务的，用人单位可依据规章制度解除劳动合同（2026-05-14；官方发布时未公布案号）
+- [lwkb-336](layoff-compensation/lwkb-336-sd25-05-waiver-of-social-insurance-invalid-severance.md) 约定不缴社会保险无效，劳动者以此被迫解除劳动合同的，用人单位应支付经济补偿（2026-05-14；官方发布时未公布案号）
+- [lwkb-337](layoff-compensation/lwkb-337-sd25-06-no-forced-flexible-early-retirement.md) 弹性提前退休必须以劳动者自愿为前提，用人单位不得强制办理提前退休并终止合同（2026-05-14；官方发布时未公布案号）
+- [lwkb-340](layoff-compensation/lwkb-340-sd25-09-health-indicators-not-incompetence.md) 不能简单以体检健康指标认定劳动者不能胜任工作并解除劳动合同（2026-05-14；官方发布时未公布案号）
+- [lwkb-341](layoff-compensation/lwkb-341-sd25-10-two-fixed-term-open-ended-choice.md) 连续订立二次固定期限劳动合同后，劳动者原则上享有订立无固定期限劳动合同的单方选择权（2026-05-14；官方发布时未公布案号）
+- [lwkb-345](layoff-compensation/lwkb-345-xz24-04-personal-resignation-then-claim-severance-rejected.md) 因个人原因自动离职后，再以未缴社保或欠薪为由主张经济补偿的，一般不予支持（2024-12-06；官方发布时未公布案号）
+- [lwkb-346](layoff-compensation/lwkb-346-xz24-05-severance-and-2n-not-both.md) 用人单位违法解除并支付赔偿金的，不再同时支付经济补偿（2024-12-06；官方发布时未公布案号）
+- [lwkb-347](layoff-compensation/lwkb-347-xz24-06-dismissal-notice-reason-controls-2n.md) 审查解除是否合法，应以解除通知载明的理由为依据，庭审中另行追加的违纪理由一般不予采纳（2024-12-06；官方发布时未公布案号）
+- [lwkb-348](layoff-compensation/lwkb-348-xz24-07-football-coach-illegal-dismissal-bonus.md) 足球教练与俱乐部之间属于特殊劳动关系，未履行法定程序单方解除的应支付赔偿金（2024-12-06；官方发布时未公布案号）
+- [lwkb-362](layoff-compensation/lwkb-362-yn26-01-illegal-termination-before-delayed-retirement-age.md) 用人单位未按渐进式延迟法定退休年龄提前终止劳动合同的，构成违法终止（2026-04-27；官方发布时未公布案号）
+- [lwkb-363](layoff-compensation/lwkb-363-yn26-02-associated-companies-continuous-service-years.md) 通过关联单位交替签订劳动合同的，主张经济补偿时工作年限应连续计算（2026-04-27；官方发布时未公布案号）
+- [lwkb-365](layoff-compensation/lwkb-365-yn26-04-social-insurance-in-other-unit-name-illegal.md) 以其他单位名义为职工参保的行为违法，劳动者可解除合同并主张工伤待遇和经济补偿（2026-04-27；官方发布时未公布案号）
+- [lwkb-368](layoff-compensation/lwkb-368-yn26-07-refuse-open-ended-contract-illegal-termination.md) 连续两次订立固定期限劳动合同后，劳动者要求订立无固定期限合同而单位终止的，属于违法终止（2026-04-27；官方发布时未公布案号）
+- [lwkb-369](layoff-compensation/lwkb-369-yn26-08-dispatched-worker-continuous-years-joint-liability.md) 非因本人原因变换劳务派遣单位但仍在原岗位工作的，工作年限应连续计算，违法解除可由用工单位连带赔偿（2026-04-27；官方发布时未公布案号）
+- [lwkb-356](layoff-compensation/lwkb-356-js25-05-model-award-batch-severance.md) 合同期满集中终止引发的群体性争议，可通过示范裁决推动批量支付工资和经济补偿（2026-04-30；官方发布时未公布案号）
+- [lwkb-357](layoff-compensation/lwkb-357-js25-06-case-library-mediated-severance-installments.md) 科技企业资金困难时，可在依法保障工资和经济补偿的前提下协商分期履行（2026-04-30；官方发布时未公布案号）
+- [lwkb-378](layoff-compensation/lwkb-378-sx22-05-seasonal-employment-severance-time-bar.md) 季节性用工可按周期认定劳动关系，但往年终止后的经济补偿可能已过仲裁时效（2022-11-16；官方发布时未公布案号）
+- [lwkb-380](layoff-compensation/lwkb-380-sx22-07-maternity-contract-expiry-illegal-termination.md) 女职工产假期间劳动合同期满的，用人单位不得以合同到期为由终止（2022-11-16；官方发布时未公布案号）
+- [lwkb-361](layoff-compensation/lwkb-361-spc26-wage-execution-bankruptcy-severance-paid.md) 企业资不抵债时，可通过执行管理与破产处置衔接，先行保障工资并清偿经济补偿（2026-11-27；官方发布时未公布案号）
+- [lwkb-393](layoff-compensation/lwkb-393-dyjf-186-042-severance-mediation.md) 企业关停引发劳动合同纠纷且涉及孕产妇权益的，调解时应同步关注女职工特殊保护（2024-12-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-186-042））
+- [lwkb-399](layoff-compensation/lwkb-399-dyjf-192-021-severance-mediation.md) 电商企业集体裁员引发辞退争议的，可通过法院、仲裁与工会联动做示范调解和裁审衔接（2025-01-06（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-192-021））
+- [lwkb-474](layoff-compensation/lwkb-474-dyjf-186-437-severance-mediation.md) 用人单位辞退劳动者引发劳动合同纠纷的，可通过调解处理解除争议（2025-07-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-437））
+- [lwkb-480](layoff-compensation/lwkb-480-dyjf-490-481-severance-mediation.md) 用人单位停工停产进而解除劳动合同的，可通过调解处理群体性解除争议（2025-08-01（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-481））
+- [lwkb-495](layoff-compensation/lwkb-495-dyjf-186-586-severance-mediation.md) 企业远距离搬迁引发补偿金额争议的，可通过商会与诉调对接促成经济补偿兑付（2025-09-02（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-586））
+- [lwkb-498](layoff-compensation/lwkb-498-dyjf-186-605-severance-mediation.md) 劳动者离职后就经济补偿发生争议的，可通过调解明确补偿是否应支付及如何兑付（2025-09-08（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-605））
+- [lwkb-501](layoff-compensation/lwkb-501-dyjf-186-623-severance-mediation.md) 违法解除同时涉及连续用工、混同用工和社保混缴的，可通过调解把多方主体责任一并理清（2025-09-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-623））
+- [lwkb-516](layoff-compensation/lwkb-516-dyjf-490-743-severance-mediation.md) 经济性裁员引发的集体劳动争议，可通过调解兼顾劳动者权益和企业后续经营（2025-10-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-743））
+- [lwkb-532](layoff-compensation/lwkb-532-dyjf-186-894-severance-mediation.md) 企业违法解除劳动合同的，可通过调解处理解除后果，不必一律等待裁判（2025-12-05（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-894））
+- [lwkb-556](layoff-compensation/lwkb-556-dyjf-490-025-severance-mediation.md) 企业停止经营过程中拖欠工资、拒付经济补偿的，属于集体劳动争议，应及时调解避免矛盾激化（2026-01-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-025））
+- [lwkb-560](layoff-compensation/lwkb-560-dyjf-186-037-severance-mediation.md) 因经营困难裁员后就经济补偿发生争议的，应及时调解避免影响劳动关系稳定（2026-01-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-037））
+- [lwkb-583](layoff-compensation/lwkb-583-dyjf-186-248-severance-mediation.md) 同时拖欠经济补偿金和加班工资的，可通过跨区域联动调解处理集体讨薪（2026-04-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-248））
+- [lwkb-585](layoff-compensation/lwkb-585-dyjf-490-236-severance-mediation.md) 解除劳动关系时未按约支付经济补偿的，可通过调解在保障工人基本权利与企业继续经营之间取得兑付方案（2026-04-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-236））
+- [lwkb-588](layoff-compensation/lwkb-588-dyjf-490-262-severance-mediation.md) 物流企业拖欠工资、停缴社保并解除合同的，可通过多方调解一并处理薪酬、社保和解除后果（2026-04-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-262））
+- [lwkb-637](layoff-compensation/lwkb-637-dyjf-490-658-severance-mediation.md) 项目终止、经营调整引发调岗与经济补偿争议时，可通过法院与工会联动示范调解批量化解（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-658））
+- [lwkb-650](layoff-compensation/lwkb-650-dyjf-186-770-severance-mediation.md) 企业破产重整中经济性裁员却未到位支付经济补偿的，可通过批量调解推动补偿实质兑现（2026-08-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-770））
+- [lwkb-653](layoff-compensation/lwkb-653-dyjf-186-783-severance-mediation.md) 小微企业劳动合同纠纷中，可通过综治平台联动厘清经济补偿并借鉴分期支付促成履行（2026-08-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-783））
+- [lwkb-663](layoff-compensation/lwkb-663-dyjf-490-888-severance-mediation.md) 园区企业同时出现未签合同、欠薪、欠缴社保并拖欠经济补偿的，可结合普法与调解促成兑现（2026-09-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-888））
+- [lwkb-688](layoff-compensation/lwkb-688-dyjf-490-1027-severance-mediation.md) 因违法解除牵出竞业限制等关联请求的，可通过工会诉调对接一揽子化解，不必理解成多起独立纠纷（2026-10-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1027））
+- [lwkb-693](layoff-compensation/lwkb-693-dyjf-490-1044-severance-mediation.md) 企业停产引发批量劳动争议时，可用示范判决统一停工停产工资和经济补偿计算规则后再批量调解（2026-10-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1044））
+- [lwkb-712](layoff-compensation/lwkb-712-dyjf-490-1175-severance-mediation.md) 连锁超市关闭门店并跨门店调岗时，应依法厘清解除后的经济补偿责任，并可通过诉调对接调解化解（2026-11-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1175））
+- [lwkb-725](layoff-compensation/lwkb-725-lc26-08-oral-firing-words-not-dismissal.md) 部门负责人争吵中的口头“不用来上班了”，不必然构成用人单位单方解除劳动合同（2026-08-27；官方发布时未公布案号）
+- [lwkb-734](layoff-compensation/lwkb-734-gz26-07-paternity-leave-forced-resignation.md) 公司规章制度压缩法定陪产假并扣薪的，男职工据此解除劳动合同有权获得经济补偿（2026-09-11；官方发布时未公布案号）
+- [lwkb-739](layoff-compensation/lwkb-739-sx26-02-governance-center-mediation-arbitration.md) 综治中心联动“调解+仲裁”，可实质化解大规模欠薪并兑付工资和经济补偿（2026-05-15；官方发布时未公布案号）
+- [lwkb-743](layoff-compensation/lwkb-743-sx26-06-disguised-part-time-full-time.md) 名为非全日制、实际每日工作八小时以上并按月结算的，应认定全日制用工并支付经济补偿（2026-05-15；官方发布时未公布案号）
+- [lwkb-744](layoff-compensation/lwkb-744-sx26-07-abuse-of-management-power-dismissal.md) 职工已请假并获准居家办公，单位未核实事实即以旷工、考勤造假解除的，构成违法解除（2026-05-15；官方发布时未公布案号）
+- [lwkb-748](layoff-compensation/lwkb-748-sax24-02-sick-leave-miscarriage-threat-unlawful-dismissal.md) 女职工因先兆流产合理请假，用人单位不予批准并以旷工解除的，构成违法解除（2025-01-10；官方发布时未公布案号）
+- [lwkb-750](layoff-compensation/lwkb-750-sax24-04-pregnant-nurse-night-shift-unlawful-dismissal.md) 医院明知女职工怀孕且孕情不稳定仍安排深夜值班，并因拒绝不合理排班而解除的，构成违法解除（2025-01-10；官方发布时未公布案号）
+- [lwkb-754](layoff-compensation/lwkb-754-by26-03-subsidiary-rules-not-parent-company.md) 与劳动者建立劳动关系的是子公司的，应当适用该子公司而非总公司的规章制度（2026-06-30；官方发布时案号作隐名处理（穗云劳人仲案〔2024〕XXX号））
+- [lwkb-770](layoff-compensation/lwkb-770-dp26-04-related-companies-years-merged.md) 劳动者非因本人原因在关联公司轮流订立劳动合同的，经济补偿年限应合并计算（2026-07-28；官方发布时未公布案号）
+- [lwkb-779](layoff-compensation/lwkb-779-jm24-03-reasonable-relocation-no-compensation.md) 用人单位搬迁未对劳动者造成明显影响且采取合理弥补措施的，无需支付解除劳动合同经济补偿（2025-05-08；官方发布时未公布案号）
+- [lwkb-780](layoff-compensation/lwkb-780-jm24-04-maternity-pay-original-standard.md) 用人单位应按女职工产假前的原待遇标准发放产假期间工资（2025-05-08；官方发布时未公布案号）
+- [lwkb-783](layoff-compensation/lwkb-783-jm24-07-prepaid-compensation-counts-as-wage.md) 用人单位不得通过发放工资形式预付经济补偿（2025-05-08；官方发布时未公布案号）
+- [lwkb-790](layoff-compensation/lwkb-790-sz24-04-undisclosed-related-transaction-lawful-dismissal.md) 劳动者利用职务便利促成亲属交易且未按规定申报的，用人单位解除劳动合同合法（2025-04-30；官方发布时未公布案号）
+- [lwkb-793](layoff-compensation/lwkb-793-sz24-07-disability-employment-discrimination.md) 用人单位以劳动者隐瞒肢体残疾为由解除劳动合同，构成违法解除（2025-04-30；官方发布时未公布案号）
+- [lwkb-802](layoff-compensation/lwkb-802-sz25-06-voluntary-flexible-early-retirement-no-severance.md) 劳动者自愿选择弹性提前退休的，不符合支付赔偿金或经济补偿的条件（2026-08-14；官方发布时未公布案号）
+- [lwkb-813](layoff-compensation/lwkb-813-yhls24-03-union-notice-before-dismissal.md) 用人单位单方解除劳动合同前，工会可通过监督程序纠正未依法通知工会等程序违法（2024-12-27；官方发布时未公布案号）
+- [lwkb-825](layoff-compensation/lwkb-825-gd2025-05-crossborder-joint-employment.md) 存在跨境共同用工的，内地关联企业可被判令承担用人单位责任（2025-04-30；官方发布时未公布案号）
+- [lwkb-827](layoff-compensation/lwkb-827-gd2025-07-foreigner-no-work-permit.md) 未依法为外国劳动者办理就业证件的，用人单位仍应支付劳动报酬和经济补偿（2025-04-30；官方发布时未公布案号）
+- [lwkb-831](layoff-compensation/lwkb-831-sh260416-medical-subsidy-termination.md) 医疗期满且大部分丧失劳动能力、合同期满终止的，应支付医疗补助费（2026-04-16；官方发布时未公布案号）
+- [lwkb-833](layoff-compensation/lwkb-833-sh260514-paycut-open-ended-renewal.md) 符合订立无固定期限条件时降薪逼拒续订的，构成违法终止（2026-05-14；官方发布时未公布案号）
+- [lwkb-876](layoff-compensation/lwkb-876-ln25-freight-platform-labor.md) 网约货车司机签订车辆管理协议但接受平台派单、考勤和奖惩的，应认定劳动关系（2025-10-22；官方发布时未公布案号）
+
+## 变相逼退 / 恶意调岗（27）
+
+- [lwkb-036](forced-resignation/lwkb-036-batch4-pregnant-transfer-pay-cut.md) 用人单位不得因女职工怀孕擅自调岗并降低工资待遇（2025-04-16；官方发布时未公布案号）
+- [lwkb-050](forced-resignation/lwkb-050-wage2024-change-pay-method.md) 用人单位变更工资支付方式应与劳动者协商一致（2024-01-25；官方发布时未公布案号）
+- [lwkb-056](forced-resignation/lwkb-056-gd2023-reasonable-transfer.md) 用人单位合理调岗属于依法行使用工自主权，拒不到岗连续旷工可合法解除（2023-04-27；官方发布时未公布案号）
+- [lwkb-060](forced-resignation/lwkb-060-gd2023-unilateral-pay-cut.md) 用人单位单方降薪，劳动者未立即提出异议不能视为默认（2023-04-27；官方发布时未公布案号）
+- [lwkb-074](forced-resignation/lwkb-074-bj2024-pregnant-transfer-baoding.md) 孕期被突然调往外地且岗位待遇不明，继而以不服从安排解除的，应继续履行劳动合同（2024-12-17；官方发布时未公布案号）
+- [lwkb-129](forced-resignation/lwkb-129-gz25-03-labor-case.md) 钱某与某航天信息公司劳动争议案——用人单位制定不合理考核制度损害劳动者权益的，应承担损害赔偿责任（2025-04-30；官方发布时未公布案号）
+- [lwkb-134](forced-resignation/lwkb-134-gz25-08-labor-case.md) 某市政工程公司诉张某劳动争议案——用人单位不得依据不合理考核制度解聘劳动者（2025-04-30；官方发布时未公布案号）
+- [lwkb-154](forced-resignation/lwkb-154-tj25-02-dismissal.md) 员工拒绝用人单位调整工作岗位，用人单位解除劳动合同是否合法（2025-04-30；官方发布时未公布案号）
+- [lwkb-217](forced-resignation/lwkb-217-sc24-03-labor-case.md) 用人单位单方调整工作岗位（工作地点）是否合理需要审查哪些因素（2024-04-30；官方发布时未公布案号）
+- [lwkb-237](forced-resignation/lwkb-237-ha26-01-labor-case.md) 保障用人单位合法行使用工自主权（2026-05-20；官方发布时未公布案号）
+- [lwkb-243](forced-resignation/lwkb-243-ha26-07-dismissal.md) 用人单位内部管理制度应合法合规 "末位淘汰" 不能直接作为解除劳动合同的理由（2026-05-20；官方发布时未公布案号）
+- [lwkb-253](forced-resignation/lwkb-253-gc23-09-transfer-dismissal.md) 恶意调岗被辞职，违法解除应赔偿（2023-04-28；官方发布时未公布案号）
+- [lwkb-262](forced-resignation/lwkb-262-fj23-08-labor-case.md) 用人单位能否仅凭劳动合同约定对劳动者岗位及薪酬进行重大调整？（2023-07-26；官方发布时未公布案号）
+- [lwkb-274](forced-resignation/lwkb-274-jl24-03-transfer.md) 用人单位调岗行为的合法性审查（2024-12-26；吉林省劳动人事争议仲裁委员会吉劳人仲（2022）431号）
+- [lwkb-286](forced-resignation/lwkb-286-hn25-0五-transfer-dismissal.md) 劳动者拒绝合理必要的调岗，用人单位解除劳动合同不属于违法解除——廖某诉某物业公司劳动争议纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-293](forced-resignation/lwkb-293-rmfy-longmou-unilateral-transfer-severance.md) 单方调岗导致工作内容或劳动条件发生实质性变更的，劳动者可解除合同并主张经济补偿（2025-12-22；（2025）湘11民终3992号）
+- [lwkb-339](forced-resignation/lwkb-339-sd25-08-transfer-pay-cut-forced-resignation-severance.md) 用人单位以调整工作地点和降薪迫使劳动者离职的，应当支付解除劳动合同经济补偿（2026-05-14；官方发布时未公布案号）
+- [lwkb-370](forced-resignation/lwkb-370-yn26-09-forced-transfer-stop-work-illegal-dismissal.md) 要求劳动者主动辞职未果后，不合理调岗并停工停薪的，构成违法解除（2026-04-27；官方发布时未公布案号）
+- [lwkb-383](forced-resignation/lwkb-383-sx22-10-unreasonable-transfer-to-cleaning-job-restored.md) 将机械维修工单方调整为保洁并明显降薪的，属于违法调岗，应恢复原岗位及工资待遇（2022-11-16；官方发布时未公布案号）
+- [lwkb-395](forced-resignation/lwkb-395-dyjf-490-053-transfer-mediation.md) 企业搬离生产线后对劳动者调岗引发集体争议的，应及时纳入多元调解避免矛盾扩散（2024-12-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-490-053））
+- [lwkb-729](forced-resignation/lwkb-729-gz26-02-reasonable-transfer-absenteeism-lawful-dismissal.md) 因产业升级合理调岗且待遇地点不变，劳动者拒绝到岗构成严重违纪的，单位解除合法（2026-09-11；官方发布时未公布案号）
+- [lwkb-730](forced-resignation/lwkb-730-gz26-03-mixed-employment-joint-liability.md) 关联企业混同用工的，应共同向劳动者支付工资差额和经济补偿（2026-09-11；官方发布时未公布案号）
+- [lwkb-806](forced-resignation/lwkb-806-sz25-10-reasonable-relocation-lawful-dismissal.md) 劳动者不得以用人单位合理搬迁为由拒绝提供劳动，无故不到岗可构成合法解除（2026-08-14；官方发布时未公布案号）
+- [lwkb-830](forced-resignation/lwkb-830-sh260409-litigation-history-disclosure.md) 普通客服岗位未报告既往劳动争议，一般不构成可解除的严重违纪（2026-04-09；官方发布时未公布案号）
+- [lwkb-834](forced-resignation/lwkb-834-sh260521-transfer-mediation-severance.md) 因战略调整撤销岗位引发协商解除的，可通过柔性调解就经济补偿达成一致（2026-05-21；官方发布时未公布案号）
+- [lwkb-835](forced-resignation/lwkb-835-sh260528-sick-leave-opinion-letter.md) 医疗机构病情处理意见书具备诊断和休息时间的，可作为病假依据（2026-05-28；官方发布时未公布案号）
+- [lwkb-875](forced-resignation/lwkb-875-ln26-reinstate-after-illegal-dismissal.md) 违法解除后单位单方支付赔偿金的，不能据此拒绝劳动者要求继续履行劳动合同（2026-01-13；官方发布时未公布案号）
+
+## 试用期被辞退（7）
+
+- [lwkb-001](probation/lwkb-001-refuse-illegal-overtime-probation.md) 试用期拒绝违法超时加班，不能被认定为不符合录用条件（2021-08-26；官方发布时未公布案号）
+- [lwkb-061](probation/lwkb-061-gd2024-offer-breach.md) 发出聘用通知后又拒绝建立劳动关系，构成预约合同违约（2024-04-30；官方发布时未公布案号）
+- [lwkb-076](probation/lwkb-076-bj2024-probation-late-arrival.md) 试用期内多次迟到经提醒仍不改正的，可认定为不符合录用条件（2024-12-17；官方发布时未公布案号）
+- [lwkb-204](probation/lwkb-204-js24-probation-oral-dismissal-illegal.md) 试用期内单位主管口头让劳动者不要上班，不构成合法解除（2025-05-13；官方发布时未公布案号）
+- [lwkb-755](probation/lwkb-755-by26-04-probation-performance-target-unlawful-dismissal.md) 试用期内以尚未届满的整月业绩指标为由提前辞退，且不能证明不符合录用条件的，构成违法解除（2026-06-30；官方发布时案号作隐名处理（穗云劳人仲案〔2025〕XXX号））
+- [lwkb-786](probation/lwkb-786-jm24-10-probation-performance-unlawful-dismissal.md) 用人单位不得在试用期内仅凭单方考评结果随意解除劳动合同（2025-05-08；官方发布时未公布案号）
+- [lwkb-845](probation/lwkb-845-bj2025-10-institution-reform-probation.md) 事业单位改革中不得以缺乏证据的“试用期不胜任”草率解除聘用（2025-12-26；官方发布时未公布案号）
+
+## 加班费取证与工时（25）
+
+- [lwkb-002](overtime-pay/lwkb-002-waiver-of-overtime-pay-void.md) 签订“放弃加班费”“奋斗者计划”协议后，仍可依法主张加班费（2021-08-26；官方发布时未公布案号）
+- [lwkb-003](overtime-pay/lwkb-003-overtime-without-approval-form.md) 公司未走加班审批手续，不等于可以不认定加班事实（2021-08-26；官方发布时未公布案号）
+- [lwkb-004](overtime-pay/lwkb-004-inclusive-salary-overtime-shortfall.md) 约定“工资已含加班费”的包薪制，仍须依法足额支付加班费（2021-08-26；官方发布时未公布案号）
+- [lwkb-005](overtime-pay/lwkb-005-unilateral-workload-increase.md) 未经协商大幅增加工作任务构成变相强迫加班，拒绝后被辞可获赔偿（2021-08-26；官方发布时未公布案号）
+- [lwkb-006](overtime-pay/lwkb-006-overtime-burden-of-proof.md) 加班费争议中，单位掌握考勤却不提交的，应承担不利后果（2021-08-26；官方发布时未公布案号）
+- [lwkb-007](overtime-pay/lwkb-007-dispatch-overtime-work-injury-joint-liability.md) 被派遣劳动者超时加班发生工亡，用工单位与劳务派遣单位应连带赔偿（2021-08-26；官方发布时未公布案号）
+- [lwkb-008](overtime-pay/lwkb-008-handbook-cannot-deny-overtime.md) 以规章制度把加班起算点故意推后，不能据此否定已申请的加班事实（2021-08-26；官方发布时未公布案号）
+- [lwkb-009](overtime-pay/lwkb-009-settlement-form-not-true-waiver.md) 离职文件签字“加班费已结清”与事实不符的，仍可请求支付欠付加班费（2021-08-26；官方发布时未公布案号）
+- [lwkb-010](overtime-pay/lwkb-010-overtime-arbitration-limitation.md) 加班费属于劳动报酬，劳动关系终止后一年内申请仲裁一般不超过时效（2021-08-26；官方发布时未公布案号）
+- [lwkb-049](overtime-pay/lwkb-049-wage2024-online-overtime.md) 线上加班费应结合加班频率、时长、工资标准和工作内容等因素认定（2024-01-25；官方发布时未公布案号）
+- [lwkb-087](overtime-pay/lwkb-087-bj21-01-overtime.md) 加班费支付义务不因单位制度规定而免除（2021-11-05；官方发布时未公布案号）
+- [lwkb-099](overtime-pay/lwkb-099-bj22-03-overtime.md) 高级管理人员执行不定时工作制企业无须支付加班费（2022-12-22；官方发布时未公布案号）
+- [lwkb-103](overtime-pay/lwkb-103-bj22-07-labor-case.md) 离职证明存根上的格式条款不能排除劳动者相应权利（2022-12-22；官方发布时未公布案号）
+- [lwkb-109](overtime-pay/lwkb-109-bj23-03-labor-case.md) 劳动合同对工时制度的约定高于规章制度规定（2023-12-29；官方发布时未公布案号）
+- [lwkb-150](overtime-pay/lwkb-150-tj24-04-overtime.md) 劳动者休息日线上工作是否应认定为加班（2024-06-03；官方发布时未公布案号）
+- [lwkb-158](overtime-pay/lwkb-158-sz23-01-part-time.md) 用人单位采用非全日制用工形式规避全日制用工主体责任的不予支持（2024-04-28；苏劳人仲案字〔2023〕第254号）
+- [lwkb-170](overtime-pay/lwkb-170-wx23-03-labor-case.md) 霸道克扣工资坚决赔付补差（2024-04-29；官方发布时未公布案号）
+- [lwkb-254](overtime-pay/lwkb-254-gc23-10-overtime.md) 实行综合工时制，超时加班看过来（2023-04-28；官方发布时未公布案号）
+- [lwkb-207](overtime-pay/lwkb-207-sh26-03-overtime.md) 法定节假日支付提成替代加班工资案（2026-06-11；官方发布时未公布案号）
+- [lwkb-300](overtime-pay/lwkb-300-rmfy-chenmouzhen-unapproved-irregular-hours.md) “上一休一”未向劳动行政部门办理审批的，不能认定为不定时工作制（2025-04-18；（2025）辽11民终123号）
+- [lwkb-318](overtime-pay/lwkb-318-rmfy-limouyan-invisible-overtime.md) 在非工作时间通过微信等社交媒体付出实质性劳动并明显占用休息时间的，应支付加班费，数额可综合酌定（2022-10-17；（2022）京03民终9602号）
+- [lwkb-731](overtime-pay/lwkb-731-gz26-04-refuse-unreasonable-overtime-not-misconduct.md) 劳动者拒绝不具备紧迫性和必要性的继续加班，不构成不服从工作安排，单位据此解除违法（2026-09-11；官方发布时未公布案号）
+- [lwkb-808](overtime-pay/lwkb-808-jm25-02-overtime-approval-not-decisive.md) 用人单位不得以未经内部审批为由否定合理的加班事实（2026-08-12；官方发布时未公布案号）
+- [lwkb-817](overtime-pay/lwkb-817-yhls24-07-overtime-pay-base-supervision.md) 工会劳动法律监督可督促企业依法支付加班工资并规范加班费计算基数（2024-12-27；官方发布时未公布案号）
+- [lwkb-851](overtime-pay/lwkb-851-spc25-yhs-02-delivery-injury-ot.md) 外卖代理商未办工伤、恶劣天气防护和加班报酬的，工会可联合部门督促整改（2025-12-25；官方发布时未公布案号）
+
+## 不签劳动合同的双倍工资（46）
+
+- [lwkb-011](unsigned-contract/lwkb-011-guiding-179-cooperation-as-employment.md) 名为“合作经营”、实为劳动管理的，应当认定存在劳动关系（2022-07-06；（2017）京0108民初45496号；（2018）京01民终5911号；（2019）京民申986号）
+- [lwkb-022](unsigned-contract/lwkb-022-guiding-240-ride-hailing-no-employment.md) 代驾平台必要的运营管理和风控，不等于支配性劳动管理（2024-12-24；（2023）京01民终6036号）
+- [lwkb-041](unsigned-contract/lwkb-041-interp2-mixed-employment.md) 关联企业混同用工时，人民法院可根据劳动者主张并结合案情认定劳动关系（2025-08-01；官方发布时未公布案号）
+- [lwkb-042](unsigned-contract/lwkb-042-interp2-employee-refuses-to-sign-contract.md) 劳动者故意不订立书面劳动合同的，用人单位不支付二倍工资（2025-08-01；官方发布时未公布案号）
+- [lwkb-072](unsigned-contract/lwkb-072-bj2024-refuse-to-sign-for-double-wage.md) 劳动者为索要双倍工资而故意拖延不签劳动合同的，请求不应支持（2024-12-17；官方发布时未公布案号）
+- [lwkb-088](unsigned-contract/lwkb-088-bj21-02-employment-status-anchor.md) 主播等新型用工关系确认劳动关系应审慎（2021-11-05；官方发布时未公布案号）
+- [lwkb-089](unsigned-contract/lwkb-089-bj21-03-labor-case.md) 将员工注册个体工商户规避劳动法不可取（2021-11-05；官方发布时未公布案号）
+- [lwkb-097](unsigned-contract/lwkb-097-bj22-01-labor-case.md) 企业承接平台业务应根据用工事实承担用工主体责任（2022-12-22；官方发布时未公布案号）
+- [lwkb-107](unsigned-contract/lwkb-107-bj23-01-labor-case.md) 与劳动者订立承包合同规避劳动合同法不可取（2023-12-29；官方发布时未公布案号）
+- [lwkb-121](unsigned-contract/lwkb-121-gz23-05-labor-case.md) 常某诉某工贸公司劳动争议纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-127](unsigned-contract/lwkb-127-gz25-01-employment-status.md) 李某与湖北某网络科技公司劳动争议案——新就业形态劳动关系认定应遵循实质性审查标准（2025-04-30；官方发布时未公布案号）
+- [lwkb-128](unsigned-contract/lwkb-128-gz25-02-employment-status.md) 喻某兰与某文化传媒公司劳动争议案——经纪协议具有合作性质的，双方不构成劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-137](unsigned-contract/lwkb-137-yn25-01-double-wage.md) 劳动合同期满用人单位继续用工但未续签的，劳动者可以主张未订立书面劳动合同的二倍工资差额（2025-06-30；官方发布时未公布案号）
+- [lwkb-140](unsigned-contract/lwkb-140-yn25-04-labor-case.md) 在用人单位和劳动者多次签订固定期限劳动合同后，双方继续订立固定期限劳动合同是否合法（2025-06-30；官方发布时未公布案号）
+- [lwkb-149](unsigned-contract/lwkb-149-tj24-03-double-wage.md) 用人单位未与人事行政专员续订书面劳动合同，是否应支付未订立书面劳动合同第二倍工资（2024-06-03；官方发布时未公布案号）
+- [lwkb-152](unsigned-contract/lwkb-152-tj24-06-employment-status-anchor.md) 如何认定网络主播与传媒公司之间是否存在劳动关系（2024-06-03；官方发布时未公布案号）
+- [lwkb-153](unsigned-contract/lwkb-153-tj25-01-employment-status.md) 在快递员与速递公司订立合作协议的情况下，能否认定双方之间存在劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-164](unsigned-contract/lwkb-164-sz23-07-employment-status.md) 月嫂与月子中心不具备从属性特征的不存在劳动关系（2024-04-28；一审：（2023）苏0581民初8194号）
+- [lwkb-168](unsigned-contract/lwkb-168-wx23-01-labor-case.md) 掩耳盗铃称承揽穿透审查还真相（2024-04-29；官方发布时未公布案号）
+- [lwkb-176](unsigned-contract/lwkb-176-wx23-09-double-wage.md) 停工留薪期内没有二倍工资（2024-04-29；官方发布时未公布案号）
+- [lwkb-186](unsigned-contract/lwkb-186-zh24-09-employment-status-anchor.md) 带货主播从事公司业务并接受公司组织管理的，双方成立劳动关系（2025-04-29；官方发布时未公布案号）
+- [lwkb-220](unsigned-contract/lwkb-220-sc24-06-employment-status.md) 内部承包人招用的劳动者与企业是否构成劳动关系（2024-04-30；官方发布时未公布案号）
+- [lwkb-227](unsigned-contract/lwkb-227-hn23-01-labor-case.md) 上班第一天受伤，用工企业仍应当承担赔偿责任（2023-05-05；官方发布时未公布案号）
+- [lwkb-245](unsigned-contract/lwkb-245-gc23-01-employment-status.md) 先就业再毕业，在校大学生可与用人单位建立劳动关系吗？（2023-04-28；官方发布时未公布案号）
+- [lwkb-246](unsigned-contract/lwkb-246-gc23-02-labor-case.md) 诚实信用首当先，事后反悔不支持（2023-04-28；官方发布时未公布案号）
+- [lwkb-248](unsigned-contract/lwkb-248-gc23-04-employment-status.md) 名为劳务合同也可以构成劳动关系（2023-04-28；官方发布时未公布案号）
+- [lwkb-250](unsigned-contract/lwkb-250-gc23-06-labor-case.md) 单位不交社保应赔偿（2023-04-28；官方发布时未公布案号）
+- [lwkb-251](unsigned-contract/lwkb-251-gc23-07-labor-case.md) 人事主管未签订劳动合同，请求双倍赔付不支持（2023-04-28；官方发布时未公布案号）
+- [lwkb-213](unsigned-contract/lwkb-213-sh26-09-employment-status.md) 混同用工确认劳动关系案（2026-06-25；官方发布时未公布案号）
+- [lwkb-257](unsigned-contract/lwkb-257-fj23-03-double-wage.md) 劳动者冒用他人身份订立劳动合同，是否可主张未订立劳动合同第二倍工资？（2023-07-26；官方发布时未公布案号）
+- [lwkb-266](unsigned-contract/lwkb-266-nx24-03-employment-status-affiliation.md) 挂靠物流公司的车辆所有者招用的劳动者与物流公司是否存在劳动关系（2024-02-28；官方发布时未公布案号）
+- [lwkb-269](unsigned-contract/lwkb-269-nx24-06-employment-status.md) 职工能否与两个用人单位同时保持劳动关系（2024-02-28；官方发布时未公布案号）
+- [lwkb-301](unsigned-contract/lwkb-301-rmfy-ranmou-refuse-renewal-double-wage.md) 合同期满后继续工作但拒绝续订书面合同的，不能再主张未签书面合同的二倍工资（2024-11-05；（2024）渝0240民初3949号）
+- [lwkb-314](unsigned-contract/lwkb-314-rmfy-sunmou-veteran-written-contract.md) 未达法定退休年龄且未享受养老保险待遇的自主择业退役军人具有劳动者主体资格，单位不能因身份认知混淆而免除订立书面合同的义务（2023-05-08；（2023）辽02民终2394号）
+- [lwkb-343](unsigned-contract/lwkb-343-xz24-02-undelivered-contract-text-not-auto-double-wage.md) 已经订立书面劳动合同但未将文本交付劳动者的，不宜直接按未订立书面合同支付二倍工资（2024-12-06；官方发布时未公布案号）
+- [lwkb-349](unsigned-contract/lwkb-349-xz24-08-executive-fault-no-double-wage.md) 具有人事管理职责的企业高管对未签订书面劳动合同存在过错的，其双倍工资请求一般不予支持（2024-12-06；官方发布时未公布案号）
+- [lwkb-350](unsigned-contract/lwkb-350-xz24-09-employer-bears-burden-written-contract.md) 劳动者主张未签书面劳动合同二倍工资的，用人单位应对已经订立书面合同承担举证责任（2024-12-06；官方发布时未公布案号）
+- [lwkb-351](unsigned-contract/lwkb-351-xz24-10-expired-contract-continued-work-double-wage.md) 劳动合同期满后继续用工但未续签书面合同的，用人单位仍应支付二倍工资差额（2024-12-06；官方发布时未公布案号）
+- [lwkb-382](unsigned-contract/lwkb-382-sx22-09-double-wage-arbitration-time-bar.md) 未签订书面劳动合同的二倍工资差额，应在仲裁时效内提出，长期不主张可能被驳回（2022-11-16；官方发布时未公布案号）
+- [lwkb-726](unsigned-contract/lwkb-726-lc26-09-employee-deliberately-refuses-contract.md) 用人单位已交付合同并多次催签，劳动者故意拖延不签的，二倍工资请求不应支持（2026-08-27；官方发布时未公布案号）
+- [lwkb-740](unsigned-contract/lwkb-740-sx26-03-court-union-mediation-perform-award.md) 法院联动工会调解，可促成用人单位即时履行已生效仲裁裁决中的工资差额等义务（2026-05-15；官方发布时未公布案号）
+- [lwkb-777](unsigned-contract/lwkb-777-jm24-01-heir-unsigned-contract-double-wage.md) 劳动者死亡后，其继承人可以请求未签订书面劳动合同的二倍工资差额（2025-05-08；官方发布时未公布案号）
+- [lwkb-782](unsigned-contract/lwkb-782-jm24-06-employee-fault-no-double-wage.md) 因劳动者原因未签订书面劳动合同的，不支持二倍工资差额（2025-05-08；官方发布时未公布案号）
+- [lwkb-804](unsigned-contract/lwkb-804-sz25-08-employee-gross-negligence-no-double-wage.md) 因劳动者重大过失导致未签订劳动合同的，无权主张二倍工资（2026-08-14；官方发布时未公布案号）
+- [lwkb-826](unsigned-contract/lwkb-826-gd2025-06-hengqin-actual-employer.md) 跨境多主体用工应结合实际工作地点、内容和服务对象认定用人单位（2025-04-30；官方发布时未公布案号）
+- [lwkb-836](unsigned-contract/lwkb-836-sh260702-observation-period-double-wage.md) “考察期”不能成为劳动合同到期后不续签书面合同的挡箭牌（2026-07-02；官方发布时未公布案号）
+
+## 竞业限制（37）
+
+- [lwkb-016](non-compete/lwkb-016-guiding-184-noncompete-period-suspension-void.md) 约定“仲裁诉讼期间不计入竞业限制期限”的条款无效（2022-07-06；（2017）京0108民初45728号；（2018）京01民终5826号）
+- [lwkb-018](non-compete/lwkb-018-guiding-190-competition-not-just-business-scope.md) 判断竞业限制中的竞争关系，不能只看营业执照经营范围是否重合（2022-12-09；（2021）沪0115民初35993号；（2021）沪01民终12282号）
+- [lwkb-031](non-compete/lwkb-031-spc2024-massage-therapist-not-restricted.md) 竞业限制协议不能限制不负有保密义务的普通劳动者的自主择业权（2024-04-30；官方发布时未公布案号）
+- [lwkb-032](non-compete/lwkb-032-spc2024-spouse-competing-business.md) 劳动者配偶投资经营与原单位有竞争关系的企业，可构成违反竞业限制（2024-04-30；官方发布时未公布案号）
+- [lwkb-039](non-compete/lwkb-039-batch4-security-guard-noncompete-invalid.md) 普通保安难以知悉商业秘密的，竞业限制条款对其不具有约束力（2025-04-16；官方发布时未公布案号）
+- [lwkb-043](non-compete/lwkb-043-interp2-noncompete-scope-match-secrets.md) 竞业限制义务应与劳动者实际知悉的商业秘密范围相适应（2025-08-01；官方发布时未公布案号）
+- [lwkb-044](non-compete/lwkb-044-interp2-in-service-noncompete.md) 劳动者违反在职期间竞业限制约定，应依法承担违约责任（2025-08-01；官方发布时未公布案号）
+- [lwkb-047](non-compete/lwkb-047-ref-chef-noncompete-no-secrets.md) 普通冷菜厨师“无密可保”的，竞业限制协议不具约束力（2025-06-19；（2023）苏0191民初7212号；（2024）苏01民终1476号）
+- [lwkb-054](non-compete/lwkb-054-gd2023-noncompete-breach.md) 负有竞业义务的技术管理人员在限制期内入职竞争单位，应承担违约责任（2023-04-27；官方发布时未公布案号）
+- [lwkb-069](non-compete/lwkb-069-gd2024-release-noncompete-notice.md) 用人单位不需要劳动者履行竞业限制的，应明确告知，否则仍应支付相应补偿（2024-04-30；官方发布时未公布案号）
+- [lwkb-070](non-compete/lwkb-070-gd2024-rsu-not-in-noncompete-base.md) 未特别约定时，限制性股票行权收益不应计入竞业限制补偿计算基数（2024-04-30；官方发布时未公布案号）
+- [lwkb-078](non-compete/lwkb-078-bj2024-fitness-coach-noncompete-abuse.md) 私人健身教练通常不是竞业限制适格主体，用人单位不得滥用竞业条款（2024-12-17；官方发布时未公布案号）
+- [lwkb-082](non-compete/lwkb-082-bj2025-noncompete-reporting-duty.md) 竞业限制报告义务必须合理适度，不能把自拍工牌和高频定位当成违约条件（2025-12-26；官方发布时未公布案号）
+- [lwkb-095](non-compete/lwkb-095-bj21-09-noncompete.md) 发放保密费不等同于已支付竞业限制补偿（2021-11-05；官方发布时未公布案号）
+- [lwkb-104](non-compete/lwkb-104-bj22-08-noncompete.md) 员工提供虚假就业信息违反竞业限制应承担违约责任（2022-12-22；官方发布时未公布案号）
+- [lwkb-111](non-compete/lwkb-111-bj23-05-labor-case.md) 劳动者履行保密义务不必然需要支付保密费用（2023-12-29；官方发布时未公布案号）
+- [lwkb-151](non-compete/lwkb-151-tj24-05-noncompete.md) 如何认定劳动者是否违反竞业限制义务（2024-06-03；官方发布时未公布案号）
+- [lwkb-196](non-compete/lwkb-196-gzc25-09-labor-case.md) 违法分包应承担用工主体责任（2025-04-30；官方发布时未公布案号）
+- [lwkb-197](non-compete/lwkb-197-gzc25-10-noncompete.md) 竞业限制补偿低于法定标准不导致竞业限制协议无效（2025-04-30；官方发布时未公布案号）
+- [lwkb-167](non-compete/lwkb-167-sz23-10-noncompete.md) 全市首份竞业限制行为保全裁定助力科技型企业发展新质生产力（2024-04-28；一审：（2023）苏0506民初6070号）
+- [lwkb-181](non-compete/lwkb-181-zh24-04-noncompete.md) 竞业限制协议约定的违约金与实际损失严重失衡的，应予调整（2025-04-29；官方发布时未公布案号）
+- [lwkb-203](non-compete/lwkb-203-js24-ordinary-employee-noncompete-rejected.md) 对不接触商业秘密的普通员工约定竞业限制，请求支付违约金未获支持（2025-05-13；官方发布时未公布案号）
+- [lwkb-215](non-compete/lwkb-215-sc24-01-illegal-dismissal-dismissal.md) 劳动者违反保密义务被解除劳动合同，是否可以获得赔偿金（2024-04-30；官方发布时未公布案号）
+- [lwkb-216](non-compete/lwkb-216-sc24-02-noncompete-employment-status-dismissal.md) 解除劳动关系协议中未约定竞业限制事项如何处理，是否应视为竞业限制合同一并解除（2024-04-30；官方发布时未公布案号）
+- [lwkb-224](non-compete/lwkb-224-sc24-10-noncompete.md) 可接触到企业具有核心竞争力保密资料的一般技术人员是否属于竞业限制人员（2024-04-30；官方发布时未公布案号）
+- [lwkb-285](non-compete/lwkb-285-hn25-0四-noncompete-severance.md) 用人单位未支付竞业限制经济补偿超三个月的，劳动者无需承担竞业限制违约责任——某热处理公司诉冯某竞业限制纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-292](non-compete/lwkb-292-gsjq25-01-noncompete-severance.md) 竞业限制违约金与经济补偿明显不对等的应予调整——某科技公司诉樊某竞业限制纠纷案（2025-05-15；官方发布时未公布案号）
+- [lwkb-303](non-compete/lwkb-303-rmfy-zhangmoulei-spouse-noncompete.md) 高级管理人员通过配偶投资经营竞争企业的，可构成违反竞业限制，违约金应合理确定（2024-02-04；（2024）京03民终683号）
+- [lwkb-310](non-compete/lwkb-310-rmfy-limou-noncompete-no-confidential-duty.md) 不负有保密义务的劳动者被无差别签订竞业限制协议的，离职后进入竞争单位不必承担高额违约金（2023-12-04；（2023）苏03民终6278号）
+- [lwkb-322](non-compete/lwkb-322-rmfy-hanmoumou-spouse-shareholding-noncompete.md) 审查配偶持股是否构成劳动者违反竞业限制，应综合考虑牵连关系并可在初步证据后适当分配举证责任，违约金过高可调整（2021-01-11；（2020）沪01民终13707号）
+- [lwkb-372](non-compete/lwkb-372-yn26-11-noncompete-invalid-without-secret-access.md) 用人单位不能证明劳动者接触商业秘密的，竞业限制条款对其不发生法律效力（2026-04-27；官方发布时未公布案号）
+- [lwkb-373](non-compete/lwkb-373-yn26-12-breach-of-noncompete-return-and-penalty.md) 负有竞业限制义务的劳动者到竞争单位就业的，应返还补偿并支付违约金（2026-04-27；官方发布时未公布案号）
+- [lwkb-376](non-compete/lwkb-376-sx22-03-noncompete-requires-actual-competition.md) 新单位与原单位经营范围并不相同或类似的，不能仅因同城就认定违反竞业限制（2022-11-16；官方发布时未公布案号）
+- [lwkb-736](non-compete/lwkb-736-gz26-09-noncompete-swipe-card-breach.md) 离职员工在竞业期内频繁刷卡进入竞争公司内部区域且不能合理解释的，应认定违反竞业限制义务（2026-09-11；官方发布时未公布案号）
+- [lwkb-746](non-compete/lwkb-746-sx26-09-improper-noncompete-therapist.md) 普通理疗师未被证明接触商业秘密的，竞业限制条款不发生约束力（2026-05-15；官方发布时未公布案号）
+- [lwkb-795](non-compete/lwkb-795-sz24-09-noncompete-scope-and-competition.md) 竞业限制义务范围应与劳动者接触的商业秘密相适应，不具有竞争关系的不得限制就业（2025-04-30；官方发布时未公布案号）
+- [lwkb-796](non-compete/lwkb-796-sz24-10-noncompete-injunction-defiance-fine.md) 负有竞业限制义务的劳动者拒不履行行为保全裁定的，法院可处以罚款（2025-04-30；官方发布时未公布案号）
+
+## 职场霸凌与职场性骚扰（9）
+
+- [lwkb-013](workplace-bullying/lwkb-013-guiding-181-harassment-manager-dismissal.md) 管理人员纵容职场性骚扰或干扰调查的，单位依法解除一般不构成违法（2022-07-06；请以指导案例181号官方全文为准；本条不编造案号）
+- [lwkb-077](workplace-bullying/lwkb-077-bj2024-workplace-bullying-forced-resignation.md) 遭遇职场霸凌、被取消原岗位并罚抄经书的，可被迫解除并主张经济补偿（2024-12-17；官方发布时未公布案号）
+- [lwkb-105](workplace-bullying/lwkb-105-bj22-09-harassment.md) 用人单位应当积极履行法律义务有效防止职场性骚扰（2022-12-22；官方发布时未公布案号）
+- [lwkb-199](workplace-bullying/lwkb-199-spc-values-workplace-sexual-harassment-lawful-dismissal.md) 劳动者有职场性骚扰行为的，用人单位可依法解除劳动关系（2025-12-16；官方发布时未公布案号）
+- [lwkb-223](workplace-bullying/lwkb-223-sc24-09-dismissal.md) 劳动者存在骚扰女同事的行为，用人单位能否以严重违反单位规章制度为由解除劳动合同（2024-04-30；官方发布时未公布案号）
+- [lwkb-236](workplace-bullying/lwkb-236-hn23-10-labor-case.md) 雇主“巧变”经手人，不能免除工资支付义务（2023-05-05；官方发布时未公布案号）
+- [lwkb-209](workplace-bullying/lwkb-209-sh26-05-harassment-dismissal.md) 性骚扰行为引发的劳动合同解除案（2026-06-11；官方发布时未公布案号）
+- [lwkb-259](workplace-bullying/lwkb-259-fj23-05-harassment-female-worker-dismissal.md) 男职工在工作场所性骚扰女职工，用人单位是否可根据规章制度解除劳动合同？（2023-07-26；官方发布时未公布案号）
+- [lwkb-309](workplace-bullying/lwkb-309-rmfy-huangmou-harassment-lawful-dismissal.md) 利用从属关系对女职工实施性骚扰并严重违反规章制度的，用人单位有权解除且不必支付赔偿金（2023-12-07；（2023）渝0101民初12337号）
+
+## 其他高频劳动争议（576）
+
+- [lwkb-014](other/lwkb-014-guiding-182-bonus-approval-duty.md) 奖金条件已成就，单位无正当理由拒绝审批的，仍应按规定发放（2022-07-06；（2018）苏0104民初6032号；（2018）苏01民终10066号）
+- [lwkb-017](other/lwkb-017-guiding-185-regional-employment-discrimination.md) 仅因地域等与工作内在要求无关的因素拒绝录用，构成就业歧视（2022-07-06；（2019）浙0192民初6405号；（2020）浙01民终736号）
+- [lwkb-019](other/lwkb-019-guiding-237-platform-dominant-control.md) 平台或合作企业对劳动者实施支配性劳动管理的，应当认定劳动关系（2024-12-24；（2021）沪0117民初600号；（2021）沪01民终11591号）
+- [lwkb-020](other/lwkb-020-guiding-238-individual-business-facade.md) 要求骑手注册个体工商户再签协议，仍应依据实际用工认定劳动关系（2024-12-24；（2020）苏0505民初5582号）
+- [lwkb-021](other/lwkb-021-guiding-239-anchor-no-employment.md) 主播对收益有议价权且不受劳动纪律约束的，经纪要求不等于劳动管理（2024-12-24；（2022）京0105民初9090号；（2023）京03民终7051号）
+- [lwkb-023](other/lwkb-023-batch3-truck-driver-employment.md) 网约货车司机受平台派单、监控和奖惩管理的，应认定劳动关系并支付经济补偿（2023-05-26；官方发布时未公布案号）
+- [lwkb-024](other/lwkb-024-batch3-delivery-rider.md) 网约配送员与平台企业之间是否存在劳动关系，应依据劳动管理事实认定（2023-05-26；官方发布时未公布案号）
+- [lwkb-025](other/lwkb-025-batch3-multi-layer-dispatch.md) 外卖平台合作企业通过劳务公司招用配送员时，应认定与谁存在劳动关系（2023-05-26；官方发布时未公布案号）
+- [lwkb-026](other/lwkb-026-batch3-individual-business-agreement.md) 劳动者注册个体工商户后再与平台订立合作协议，仍可能被认定劳动关系（2023-05-26；官方发布时未公布案号）
+- [lwkb-027](other/lwkb-027-batch3-livestream-management.md) 判断网络主播与文化传播公司是否存在劳动关系，关键看是否属于劳动管理（2023-05-26；官方发布时未公布案号）
+- [lwkb-028](other/lwkb-028-batch3-domestic-worker.md) 网约家政服务人员与家政公司是否存在劳动关系，应看是否符合订立劳动合同的情形（2023-05-26；官方发布时未公布案号）
+- [lwkb-029](other/lwkb-029-spc2024-contractor-disguise.md) 用人单位不能通过订立承包合同规避劳动关系（2024-04-30；官方发布时未公布案号）
+- [lwkb-033](other/lwkb-033-spc2024-handover-liability.md) 研发人员辞职后拒不交接工作造成损失的，应承担赔偿责任（2024-04-30；官方发布时未公布案号）
+- [lwkb-034](other/lwkb-034-spc2024-paternity-nursing-leave.md) 男职工在妻子生育后依法享受护理假，假期视为出勤并应照发工资（2024-04-30；官方发布时未公布案号）
+- [lwkb-035](other/lwkb-035-batch4-stop-work-salary-period.md) 工伤职工仅持医院病休建议、不配合鉴定的，不能当然延长停工留薪期（2025-04-16；官方发布时未公布案号）
+- [lwkb-037](other/lwkb-037-batch4-pension-survivors-allowance.md) 用人单位未依法缴纳养老保险，病亡职工遗属可请求补足抚恤金差额（2025-04-16；官方发布时未公布案号）
+- [lwkb-038](other/lwkb-038-batch4-employee-paid-social-insurance.md) 劳动者自行承担了用人单位应缴未缴的社会保险费的，用人单位应予赔偿（2025-04-16；官方发布时未公布案号）
+- [lwkb-040](other/lwkb-040-interp2-subcontract-work-injury.md) 建设工程转包给个人后发生工伤，承包人仍须支付工伤保险待遇（2025-08-01；官方发布时未公布案号）
+- [lwkb-051](other/lwkb-051-wage2026-overage-minimum-wage.md) 超龄劳动者正常提供劳动的，工资不得低于当地最低工资标准（2026-11-27；官方发布时未公布案号）
+- [lwkb-052](other/lwkb-052-wage2026-affiliation-wage-liability.md) 无资质个人挂靠单位招用劳动者欠薪的，被挂靠单位应承担支付责任（2026-11-27；官方发布时未公布案号）
+- [lwkb-053](other/lwkb-053-gd2023-electricity-cost-shift.md) 用人单位不得把办公电费等经营成本转嫁给劳动者并克扣工资（2023-04-27；官方发布时未公布案号）
+- [lwkb-055](other/lwkb-055-gd2023-illegal-penalty-clause.md) 劳动合同约定超出法律规定范围的违约金，应认定无效（2023-04-27；官方发布时未公布案号）
+- [lwkb-057](other/lwkb-057-gd2023-work-injury-and-tort.md) 家属获得交通事故民事赔偿后，仍可向未参保的用人单位主张工伤保险待遇（2023-04-27；官方发布时未公布案号）
+- [lwkb-058](other/lwkb-058-gd2023-trade-secret-theft.md) 隐瞒竞争身份入职并窃取商业秘密的，应承担违约赔偿责任（2023-04-27；官方发布时未公布案号）
+- [lwkb-063](other/lwkb-063-gd2024-gambling-agreement-void.md) 通过对赌协议把经营亏损从工资中扣除的约定无效（2024-04-30；官方发布时未公布案号）
+- [lwkb-064](other/lwkb-064-gd2024-overloading-dismissal.md) 严重超载危及安全生产并违反已告知的规章制度，用人单位可依法解除（2024-04-30；官方发布时未公布案号）
+- [lwkb-065](other/lwkb-065-gd2024-violence-record-school.md) 密切接触未成年人的工作人员有暴力犯罪记录的，单位应当及时解聘（2024-04-30；官方发布时未公布案号）
+- [lwkb-066](other/lwkb-066-gd2024-foreigner-work-permit.md) 劳动合同终止后拒不为外籍劳动者注销工作许可证的，应承担相应责任（2024-04-30；官方发布时未公布案号）
+- [lwkb-068](other/lwkb-068-gd2024-pension-years-agency.md) 对视同缴费年限和养老保险待遇核定有异议，应向社会保险经办机构主张（2024-04-30；官方发布时未公布案号）
+- [lwkb-071](other/lwkb-071-bj2024-domestic-platform-employment.md) 网约家政工接受公司考勤、培训、派单和报酬管理的，应认定存在劳动关系（2024-12-17；官方发布时未公布案号）
+- [lwkb-073](other/lwkb-073-bj2024-wage-objection-period-void.md) 劳动合同约定“发薪后几日内未书面异议即视为结清”的条款应属无效（2024-12-17；官方发布时未公布案号）
+- [lwkb-083](other/lwkb-083-bj2025-intern-with-diploma.md) 大学生实习期间已获得毕业证书的，一般应认定劳动关系（2025-12-26；官方发布时未公布案号）
+- [lwkb-084](other/lwkb-084-bj2025-maternity-allowance-delay.md) 用人单位未及时支付生育津贴的，构成拖欠劳动报酬（2025-12-26；官方发布时未公布案号）
+- [lwkb-085](other/lwkb-085-bj2025-unauthorized-substitute.md) 劳动者私自找人替岗的，用人单位可依法解除劳动合同（2025-12-26；官方发布时未公布案号）
+- [lwkb-086](other/lwkb-086-bj2025-delayed-retirement-policy.md) 用人单位未依法落实国家延迟退休政策的，应承担相应责任（2025-12-26；官方发布时未公布案号）
+- [lwkb-090](other/lwkb-090-bj21-04-labor-case.md) 高级管理人员不得滥用职权损害单位权益（2021-11-05；官方发布时未公布案号）
+- [lwkb-091](other/lwkb-091-bj21-05-labor-case.md) 关联企业的规章制度不当然适用于本企业（2021-11-05；官方发布时未公布案号）
+- [lwkb-093](other/lwkb-093-bj21-07-annual-leave-female-worker-maternity.md) 女职工休产假仍应享有当年度带薪年休假（2021-11-05；官方发布时未公布案号）
+- [lwkb-100](other/lwkb-100-bj22-04-work-injury.md) 订立免责协议不能免除用人单位对工伤职工法定义务（2022-12-22；官方发布时未公布案号）
+- [lwkb-101](other/lwkb-101-bj22-05-annual-leave.md) 用人单位有权自主决定劳动者休福利年休假相关事项（2022-12-22；官方发布时未公布案号）
+- [lwkb-108](other/lwkb-108-bj23-02-labor-case.md) 平台加盟商应根据用工事实承担用工主体责任（2023-12-29；官方发布时未公布案号）
+- [lwkb-110](other/lwkb-110-bj23-04-annual-leave.md) 用人单位不安排职工休年休假应符合法定情形（2023-12-29；官方发布时未公布案号）
+- [lwkb-112](other/lwkb-112-bj23-06-work-injury.md) 工作交接期间劳动者因工负伤应享受工伤待遇（2023-12-29；官方发布时未公布案号）
+- [lwkb-113](other/lwkb-113-bj23-07-female-worker.md) 用人单位不得以任何理由限制女职工的生育权（2023-12-29；官方发布时未公布案号）
+- [lwkb-115](other/lwkb-115-bj23-09-labor-case.md) 离职证明中载明的内容应当符合法律法规规定（2023-12-29；官方发布时未公布案号）
+- [lwkb-117](other/lwkb-117-gz23-01-work-injury.md) 张某诉某运输公司工伤保险待遇纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-119](other/lwkb-119-gz23-03-labor-case.md) 某学院诉李某某人事争议纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-120](other/lwkb-120-gz23-04-labor-case.md) 某电力公司诉杨某某劳动争议纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-123](other/lwkb-123-gz23-07-labor-case.md) 张某某诉某旅游开发公司养老保险待遇纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-124](other/lwkb-124-gz23-08-labor-case.md) 某建设工程公司诉杨某某劳动争议纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-125](other/lwkb-125-gz23-09-labor-case.md) 柏某诉某电缆公司劳动争议纠纷案（2024-07-30；官方发布时未公布案号）
+- [lwkb-131](other/lwkb-131-gz25-05-work-injury.md) 陈某勇与某桥隧劳务公司、某建筑工程公司工伤保险待遇纠纷案——总承包方依法应对农民工工伤保险待遇承担连带赔偿责任（2025-04-30；官方发布时未公布案号）
+- [lwkb-132](other/lwkb-132-gz25-06-labor-case.md) 石某华诉某煤业公司劳动争议案——职业健康检查费用是用人单位应承担的法定义务（2025-04-30；官方发布时未公布案号）
+- [lwkb-135](other/lwkb-135-gz25-09-labor-case.md) 某食品公司诉史某劳动争议案——规章制度未经民主程序不对劳动者产生约束力（2025-04-30；官方发布时未公布案号）
+- [lwkb-141](other/lwkb-141-yn25-05-employment-status-outsourcing.md) 用人单位将业务外包给自然人，该自然人招用的从事外包业务的劳动者与用人单位之间符合劳动关系特征的，应认定存在劳动关系（2025-06-30；官方发布时未公布案号）
+- [lwkb-143](other/lwkb-143-yn25-07-employment-status.md) 新就业形态下用人单位以与劳动者签订《劳务协议》否认双方存在劳动关系的，人民法院不予支持（2025-06-30；官方发布时未公布案号）
+- [lwkb-144](other/lwkb-144-yn25-08-labor-case.md) 事业单位工作人员违反脱产进修协议约定的服务年限而离职，应按协议承担相应的违约责任（2025-06-30；官方发布时未公布案号）
+- [lwkb-145](other/lwkb-145-yn25-09-work-injury.md) 具备用工主体资格的违法转包、分包单位应依法承担用人单位的工伤保险责任（2025-06-30；官方发布时未公布案号）
+- [lwkb-146](other/lwkb-146-yn25-10-work-injury-affiliation.md) 个人挂靠其他单位对外经营，其聘用的人员因工伤亡的，被挂靠单位应承担工伤保险责任；聘用人员通过第三人获得侵权赔偿，不免除被挂靠单位的工伤保险责任（2025-06-30；官方发布时未公布案号）
+- [lwkb-147](other/lwkb-147-tj24-01-annual-leave.md) 用人单位新入职员工是否享受当年度的带薪年休假（2024-06-03；官方发布时未公布案号）
+- [lwkb-148](other/lwkb-148-tj24-02-employment-status.md) 确认劳动关系案件的仲裁时效应当如何认定（2024-06-03；官方发布时未公布案号）
+- [lwkb-155](other/lwkb-155-tj25-03-anchor.md) 如何认定带货主播与直播单位之间的法律关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-188](other/lwkb-188-gzc25-01-labor-case.md) 人民法庭融入基层社会治理体系靠前化解劳动纠纷（2025-04-30；官方发布时未公布案号）
+- [lwkb-189](other/lwkb-189-gzc25-02-employment-status.md) 新业态用工中“合作”名义难掩劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-190](other/lwkb-190-gzc25-03-employment-status.md) 网约维修工的劳动关系认定（2025-04-30；官方发布时未公布案号）
+- [lwkb-159](other/lwkb-159-sz23-02-offer.md) 录用通知书关于劳动报酬的约定具有劳动合同效力（2024-04-28；苏劳人仲案字〔2023〕第200号）
+- [lwkb-166](other/lwkb-166-sz23-09-labor-case.md) 高科技人才享有政策补贴不影响其按约向用人单位主张人才奖励（2024-04-28；一审：（2022）苏0583民初4704号）
+- [lwkb-169](other/lwkb-169-wx23-02-labor-case.md) 外派员工不管回程企业被判承担责任（2024-04-29；官方发布时未公布案号）
+- [lwkb-171](other/lwkb-171-wx23-04-labor-case.md) 网约司机接私活中饱私囊不可取（2024-04-29；官方发布时未公布案号）
+- [lwkb-173](other/lwkb-173-wx23-06-work-injury.md) 工伤病情急危重法院酌延治疗期（2024-04-29；官方发布时未公布案号）
+- [lwkb-177](other/lwkb-177-wx23-10-labor-case.md) 虚假仲裁要不得险触刑罚高压线（2024-04-29；官方发布时未公布案号）
+- [lwkb-178](other/lwkb-178-zh24-01-employment-status-outsourcing.md) 用人单位不能以签订外包合作协议等方式，否认与外卖配送员的劳动关系（2025-04-29；官方发布时未公布案号）
+- [lwkb-184](other/lwkb-184-zh24-07-work-injury.md) 超过法定退休年龄的劳动者受工伤，可享受相应工伤保险待遇（2025-04-29；官方发布时未公布案号）
+- [lwkb-198](other/lwkb-198-spc-values-cancel-offer-culpa-in-contrahendo.md) 用人单位发录用通知后无故取消录用导致劳动者失业的，应当承担赔偿责任（2025-12-16；官方发布时未公布案号）
+- [lwkb-201](other/lwkb-201-js24-group-wage-arrears-mediation.md) 135名工人追索劳动报酬，调裁诉一体化机制促成工资到位（2025-05-13；官方发布时未公布案号）
+- [lwkb-219](other/lwkb-219-sc24-05-labor-case.md) 陪产护理假“缩水”，劳动者能否主张赔偿（2024-04-30；官方发布时未公布案号）
+- [lwkb-221](other/lwkb-221-sc24-07-employment-status-outsourcing.md) 用人单位不当利用业务外包规避法律责任的，是否认定用人单位与劳动者直接建立劳动关系（2024-04-30；官方发布时未公布案号）
+- [lwkb-222](other/lwkb-222-sc24-08-dismissal.md) 劳动者滥用单方解除权未履行工作交接义务给用人单位造成损失的，是否应当承担赔偿责任（2024-04-30；官方发布时未公布案号）
+- [lwkb-225](other/lwkb-225-sc24-11-labor-case.md) 股权激励收益是否属于劳动报酬应考量“股份”的来源、核算基础等因素综合认定（2024-04-30；官方发布时未公布案号）
+- [lwkb-229](other/lwkb-229-hn23-03-anchor.md) 网络主播与签约公司之间应据实认定法律关系（2023-05-05；官方发布时未公布案号）
+- [lwkb-230](other/lwkb-230-hn23-04-labor-case.md) 施工单位以“带人租赁”方式从他人处承租建筑施工设备的，应对他人招用的劳动者承担用工主体责任（2023-05-05；官方发布时未公布案号）
+- [lwkb-231](other/lwkb-231-hn23-05-labor-case.md) 多元解纷机制将数十载纠纷化解在诉讼前（2023-05-05；官方发布时未公布案号）
+- [lwkb-233](other/lwkb-233-hn23-07-labor-case.md) “月嫂”与家政公司共同侵权，应按各自过错大小承担责任（2023-05-05；官方发布时未公布案号）
+- [lwkb-235](other/lwkb-235-hn23-09-labor-case.md) 用人单位要求员工返还超领工资待遇的，应按劳动（人事）争议案件处理（2023-05-05；官方发布时未公布案号）
+- [lwkb-238](other/lwkb-238-ha26-02-annual-leave.md) 计算未休年休假工资应当考虑准许跨年休假的情形（2026-05-20；官方发布时未公布案号）
+- [lwkb-239](other/lwkb-239-ha26-03-work-injury.md) 劳动者未经工伤认定不可直接请求用人单位承担工伤保险待遇赔偿责任（2026-05-20；官方发布时未公布案号）
+- [lwkb-240](other/lwkb-240-ha26-04-work-injury.md) 团体意外险保险金不能抵扣用人单位应当承担的工伤保险待遇赔偿（2026-05-20；官方发布时未公布案号）
+- [lwkb-241](other/lwkb-241-ha26-05-work-injury.md) 违法分包情形下应由用工单位承担工伤保险责任（2026-05-20；官方发布时未公布案号）
+- [lwkb-244](other/lwkb-244-ha26-08-labor-case.md) 事业单位在编职工违反服务期约定应承担违约责任（2026-05-20；官方发布时未公布案号）
+- [lwkb-252](other/lwkb-252-gc23-08-labor-case.md) 员工患病未续假，违反劳动纪律被解雇（2023-04-28；官方发布时未公布案号）
+- [lwkb-210](other/lwkb-210-sh26-06-dispatch.md) 用人单位异地派遣违规参保承担社保拒付责任案（2026-06-18；官方发布时未公布案号）
+- [lwkb-214](other/lwkb-214-sh26-10-rider.md) 外卖骑手不构成“支配性劳动管理”案（2026-06-25；官方发布时未公布案号）
+- [lwkb-255](other/lwkb-255-fj23-01-employment-status.md) 平台企业、平台用工合作企业与配送员之间的劳动关系如何认定？（2023-07-26；官方发布时未公布案号）
+- [lwkb-256](other/lwkb-256-fj23-02-employment-status.md) “租借资质”未驻场履职的，能否构成劳动关系？（2023-07-26；官方发布时未公布案号）
+- [lwkb-258](other/lwkb-258-fj23-04-labor-case.md) 混同用工的关联企业应否承担用工连带责任？（2023-07-26；官方发布时未公布案号）
+- [lwkb-261](other/lwkb-261-fj23-07-employment-status-rider.md) 外卖骑手被要求注册为个体工商户，其劳动关系如何认定？（2023-07-26；官方发布时未公布案号）
+- [lwkb-265](other/lwkb-265-nx24-02-employment-status.md) 外卖配送员与外卖平台或外卖业务运营方是否存在劳动关系（2024-02-28；官方发布时未公布案号）
+- [lwkb-267](other/lwkb-267-nx24-04-employment-status-outsourcing.md) 业务外包到期不及时实施用工管理劳动关系该如何归属（2024-02-28；官方发布时未公布案号）
+- [lwkb-268](other/lwkb-268-nx24-05-labor-case.md) 未签订服务期协议或约定不明是否要支付服务期违约金（2024-02-28；官方发布时未公布案号）
+- [lwkb-272](other/lwkb-272-jl24-01-employment-status.md) 餐饮公司依托互联网平台管理送餐员的劳动关系认定（2024-12-26；松原市劳动人事争议仲裁委员会松劳人仲（2023）第428号）
+- [lwkb-276](other/lwkb-276-jl24-05-labor-case.md) 混同用工情况下认定用人单位的依据（2024-12-26；吉林省德惠市人民法院（2022）吉0183民初2097号）
+- [lwkb-277](other/lwkb-277-jl24-06-work-injury.md) 工伤保险待遇中“本人工资”的认定依据（2024-12-26；吉林省磐石市人民法院（2024）吉0284民初44号）
+- [lwkb-278](other/lwkb-278-jl24-07-labor-case.md) 用人单位调整工作地点的合法性判断（2024-12-26；吉林省通化市中级人民法院（2023）吉05民终1033号）
+- [lwkb-279](other/lwkb-279-jl24-08-dismissal.md) 用人单位解除劳动合同事由的合法性审查（2024-12-26；吉林省东辽县人民法院（2021）吉0422民初137号）
+- [lwkb-280](other/lwkb-280-jl24-09-labor-case.md) “长期两不找”情形下用人单位义务的认定（2024-12-26；吉林省延吉市人民法院（2024）吉2401民初5931号）
+- [lwkb-281](other/lwkb-281-jl24-10-labor-case.md) 人民法院对终局仲裁裁决的审查判断（2024-12-26；吉林省抚松县人民法院（2024）吉0621民初285号）
+- [lwkb-282](other/lwkb-282-hn25-0一-work-injury.md) 工伤职工与用人单位签订的赔偿协议显失公平，劳动者可请求依法撤销——石某某诉某建筑公司工伤保险待遇纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-283](other/lwkb-283-hn25-0二-labor-case.md) 生育保险基金支付的生育津贴高于本人工资的，用人单位不得截留——姚某与某地产公司生育保险待遇纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-284](other/lwkb-284-hn25-0三-employment-status.md) 违法分包的用人单位与劳动者虽不存在劳动关系，劳动者仍可向用人单位主张用工主体责任——张某某与某建设公司劳动争议纠纷案（2025-12-10；官方发布时未公布案号）
+- [lwkb-287](other/lwkb-287-ahjcy25-0一-labor-case.md) 李某拒不支付劳动报酬案（2025-06-20；官方发布时未公布案号）
+- [lwkb-288](other/lwkb-288-ahjcy25-0二-labor-case.md) 周某某诉某市人力资源和社会保障局撤销特殊工种提前退休事项答复行政诉讼监督案（2025-06-20；官方发布时未公布案号）
+- [lwkb-289](other/lwkb-289-ahjcy25-0三-labor-case.md) 铜陵市义安区人民检察院督促整治就业性别歧视行政公益诉讼案（2025-06-20；官方发布时未公布案号）
+- [lwkb-290](other/lwkb-290-ahjcy25-0四-labor-case.md) 某建筑劳务有限公司拖欠农民工工资案（2025-06-20；官方发布时未公布案号）
+- [lwkb-302](other/lwkb-302-rmfy-limoubing-handover-duty.md) 研发人员单方解除劳动合同应依法提前通知并办理交接，拒不交接造成损失的应予赔偿（2024-01-01；（2023）渝05民终8769号）
+- [lwkb-304](other/lwkb-304-rmfy-guomou-group-wage-mediation.md) 群体性欠薪纠纷可通过示范诉讼等工作机制促进实质化解（2024-01-31；（2024）苏0192民初165号）
+- [lwkb-305](other/lwkb-305-rmfy-zhaomou-retrial-full-review.md) 劳动争议再审应对案件全面审查，不能只审申诉请求而忽视未申诉一方的抗辩（2024-01-10；（2023）黑民再648号）
+- [lwkb-307](other/lwkb-307-rmfy-jingmouxia-maternity-allowance.md) 产假视为提供正常劳动，生育津贴高于本人工资的用人单位应全额发放，超出法定产假期间按规则支付工资（2023-06-26；（2023）晋0108民初1052号）
+- [lwkb-308](other/lwkb-308-rmfy-mamou-rules-democratic-procedure.md) 未经民主程序制定、仅经工会事后同意的规章制度，不能作为用工管理依据（2023-06-28；（2023）津01民终4642号）
+- [lwkb-311](other/lwkb-311-rmfy-cuimouping-internal-contract-employment.md) 不能仅因签订内部承包合同就否认劳动关系，应依合同内容和实际履行审查从属性（2023-03-22；（2023）皖18民终526号）
+- [lwkb-312](other/lwkb-312-rmfy-feimou-fake-employment-social-insurance.md) 未建立真实劳动关系而以欺诈、伪造材料等手段骗取社会保险待遇的，应予否定评价（2023-06-09；（2022）苏0105民初20778号）
+- [lwkb-313](other/lwkb-313-rmfy-xuemoujing-illegal-subcontract-injury.md) 实际施工人招用的劳动者请求与发包人确认劳动关系的一般不予支持，但特定情形下发包人仍可能承担工伤保险责任（2023-11-13；（2023）兵民申938号）
+- [lwkb-316](other/lwkb-316-rmfy-limoushan-paternity-leave-pay.md) 地方性法规规定的男职工陪产护理假期间视为出勤，用人单位应当照发工资（2022-06-16；（2022）苏0581民初4587号）
+- [lwkb-319](other/lwkb-319-rmfy-limou-athlete-wage-jurisdiction.md) 运动员追索劳动报酬纠纷属于人民法院民事案件受案范围，持工资欠条起诉且不涉及其他劳动争议的可不经仲裁前置（2022-02-21；（2021）内01民终6248号）
+- [lwkb-320](other/lwkb-320-rmfy-hemou-platform-employment-status.md) 平台用工是否构成劳动关系，应审查指挥管理监督权和从属性等核心特征，注册个体户等外观不影响认定（2022-08-31；（2022）粤01民终6300号）
+- [lwkb-323](other/lwkb-323-rmfy-niumoumou-employer-inquiry-scope.md) 用人单位知情权限于与劳动合同直接相关的基本情况，与岗位和工作能力不直接相关的信息除外（2021-09-14；（2021）沪01民终6197号）
+- [lwkb-328](other/lwkb-328-rmfy-chenmoumou-flexible-employment-status.md) 新就业形态下约定更加灵活，并不当然否定劳动关系，具备组织、业务和经济从属性的应予确认（2021-03-12；（2021）吉04民终63号）
+- [lwkb-329](other/lwkb-329-rmfy-chenmou-seafarer-affiliation.md) 船舶挂靠不能当然认定船员与被挂靠公司存在劳动合同或事实劳动关系，须审查凭证、从属性和报酬来源（2021-03-19；（2021）粤72民初55号）
+- [lwkb-330](other/lwkb-330-rmfy-zhengmou-university-penalty-clause.md) 事业单位与实行聘用制的工作人员可以在聘用合同中约定违约金条款（2022-07-29；（2022）闽民再248号）
+- [lwkb-331](other/lwkb-331-rmfy-zhangmou-reputation-termination-notice.md) 因解除通知中的不良职业评价侵害名誉并妨碍再就业的，可按名誉权纠纷起诉并依法认定侵权（2022-05-31；（2022）鲁14民终1126号）
+- [lwkb-332](other/lwkb-332-sd25-01-illegal-subcontract-employer-responsibility.md) 具备合法经营资格的承包人把业务再分包给无资质个人的，应承担用工主体责任（2026-05-14；官方发布时未公布案号）
+- [lwkb-333](other/lwkb-333-sd25-02-wage-payer-change-not-transfer-relationship.md) 不能只凭工资改由另一家公司发放，就认定劳动关系已经转移（2026-05-14；官方发布时未公布案号）
+- [lwkb-334](other/lwkb-334-sd25-03-unfair-work-injury-settlement-revoked.md) 工伤认定前达成的赔偿协议与法定标准差距悬殊构成显失公平的，可以依法撤销并补足差额（2026-05-14；官方发布时未公布案号）
+- [lwkb-338](other/lwkb-338-sd25-07-platform-rider-no-labor-relationship.md) 新就业形态劳动关系认定应坚持事实优先，以是否存在支配性劳动管理为标准（2026-05-14；官方发布时未公布案号）
+- [lwkb-342](other/lwkb-342-xz24-01-service-contract-name-labor-relationship.md) 劳动关系是否成立看用工事实，不能只看合同名称写成了劳务合同（2024-12-06；官方发布时未公布案号）
+- [lwkb-344](other/lwkb-344-xz24-03-work-injury-nursing-fee-without-nursing-dependence.md) 劳动能力鉴定结论为无护理依赖的，停工留薪期内实际发生的护理费仍可能依法支持（2024-12-06；官方发布时未公布案号）
+- [lwkb-364](other/lwkb-364-yn26-03-residents-committee-labor-relationship.md) 基层群众性自治组织聘用人员符合从属性特征的，应认定存在劳动关系（2026-04-27；官方发布时未公布案号）
+- [lwkb-366](other/lwkb-366-yn26-05-work-injury-settlement-top-up.md) 工伤赔偿协议数额明显低于法定标准的，劳动者可以要求用人单位补足差额（2026-04-27；官方发布时未公布案号）
+- [lwkb-367](other/lwkb-367-yn26-06-injury-decision-not-proof-of-relationship.md) 工伤认定决定书载明的用人单位，并不当然等于劳动关系上的用人单位（2026-04-27；官方发布时未公布案号）
+- [lwkb-371](other/lwkb-371-yn26-10-short-stay-bad-faith-claims-rejected.md) 短期内频繁入职却未实际提供劳动，以不规范用工为由主张高额赔偿的，不应支持（2026-04-27；官方发布时未公布案号）
+- [lwkb-352](other/lwkb-352-js25-01-group-wage-arrears-staged-resolution.md) 群体性欠薪可分类分阶段化解，优先兑付工资并对经济补偿促成分期履行（2026-04-30；官方发布时未公布案号）
+- [lwkb-353](other/lwkb-353-js25-02-overage-worker-mediation.md) 招用超过法定退休年龄的劳动者，仍应保障其劳动报酬等基本权益（2026-04-30；官方发布时未公布案号）
+- [lwkb-354](other/lwkb-354-js25-03-mixed-employment-associated-companies.md) 关联企业混同用工的，可由具备履行能力的企业承担并兑现劳动报酬（2026-04-30；官方发布时未公布案号）
+- [lwkb-355](other/lwkb-355-js25-04-property-preservation-wage-claims.md) 裁审协同及时财产保全，有助于把拖欠的工资兑现到位（2026-04-30；官方发布时未公布案号）
+- [lwkb-374](other/lwkb-374-sx22-01-over-retirement-age-no-labor-relationship.md) 超过法定退休年龄后入职的，当时有效规定下一般不认定成立劳动关系（2022-11-16；官方发布时未公布案号）
+- [lwkb-375](other/lwkb-375-sx22-02-forced-individual-business-still-labor-relationship.md) 被迫注册个体工商户的外卖骑手，仍可根据用工管理事实认定劳动关系（2022-11-16；官方发布时未公布案号）
+- [lwkb-377](other/lwkb-377-sx22-04-supermarket-promoter-no-store-relationship.md) 品牌方派驻超市的促销员，不能仅因穿着超市工服就认定与超市存在劳动关系（2022-11-16；官方发布时未公布案号）
+- [lwkb-379](other/lwkb-379-sx22-06-performance-unqualified-training-lawful.md) 经民主程序制定并公示的考核制度，用人单位可对年度考核不合格的员工安排待岗培训（2022-11-16；官方发布时未公布案号）
+- [lwkb-381](other/lwkb-381-sx22-08-vehicle-affiliation-work-injury-liability.md) 个人车辆挂靠单位经营的，驾驶员与被挂靠单位一般不成立劳动关系，但被挂靠单位应承担工伤保险责任（2022-11-16；官方发布时未公布案号）
+- [lwkb-358](other/lwkb-358-spc26-wage-lei-refusal-to-pay-wages-crime.md) 拖欠农民工工资后逃匿，构成拒不支付劳动报酬罪的，依法惩治并责令继续支付（2026-11-27；官方发布时未公布案号）
+- [lwkb-359](other/lwkb-359-spc26-wage-zhu-paid-before-judgment-probation.md) 一审宣判前足额支付拖欠劳动报酬的，对拒不支付劳动报酬罪可以从轻处罚（2026-11-27；官方发布时未公布案号）
+- [lwkb-360](other/lwkb-360-spc26-wage-migrant-priority-in-subrogation-suit.md) 建设工程价款代位权纠纷中，农民工可以参加诉讼且工资优先于普通债权受偿（2026-11-27；官方发布时未公布案号）
+- [lwkb-384](other/lwkb-384-dyjf-186-002-mediation.md) 新就业形态企业转制引发网约车司机劳动争议的，可分情形调解，避免因举证困难使权利落空（2024-12-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-186-002））
+- [lwkb-385](other/lwkb-385-dyjf-139-011-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某、赵某等38人与某纺织公司劳务合同纠纷）（2024-12-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-139-011））
+- [lwkb-386](other/lwkb-386-dyjf-139-018-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某等10人与某石材公司劳务合同纠纷）（2024-12-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-139-018））
+- [lwkb-387](other/lwkb-387-dyjf-139-019-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（34名农民工和某劳务派遣公司劳务合同纠纷）（2024-12-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-139-019））
+- [lwkb-388](other/lwkb-388-dyjf-139-033-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（陆某等65人与彭某等劳务合同）（2024-12-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-139-033））
+- [lwkb-389](other/lwkb-389-dyjf-186-031-wage-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（何某等128名劳动者与某公司追索劳动报酬纠纷）（2024-12-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-186-031））
+- [lwkb-390](other/lwkb-390-dyjf-186-032-mediation.md) 厂区整体搬迁引发群体性劳动争议时，可通过两级法院示范调解分类化解（2024-12-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-186-032））
+- [lwkb-391](other/lwkb-391-dyjf-490-014-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（45名员工与某物业公司追索劳动报酬纠纷）（2024-12-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-490-014））
+- [lwkb-392](other/lwkb-392-dyjf-139-047-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（某电子厂工人与赵某劳务合同纠纷）（2024-12-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-139-047））
+- [lwkb-394](other/lwkb-394-dyjf-186-044-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（郭某等劳动者与某科技公司劳动合同）（2024-12-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2024-161-1-186-044））
+- [lwkb-396](other/lwkb-396-dyjf-139-003-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（刘某等17人与某保洁公司劳务合同纠纷）（2025-01-02（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-003））
+- [lwkb-397](other/lwkb-397-dyjf-139-004-wage-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（陈某等105名职工与某纺织公司追索劳动报酬纠纷）（2025-01-02（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-004））
+- [lwkb-398](other/lwkb-398-dyjf-186-013-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（198名工人与某家具公司劳动合同纠纷）（2025-01-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-013））
+- [lwkb-400](other/lwkb-400-dyjf-139-050-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等16人与某建设公司等劳务合同纠纷）（2025-01-07（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-050））
+- [lwkb-401](other/lwkb-401-dyjf-186-001-mediation.md) 涉及数百上千名劳动者的集体劳动争议，可由人社部门先行收案并做深源头调解（2025-01-07（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-356-1-186-001））
+- [lwkb-402](other/lwkb-402-dyjf-187-001-social-insurance-mediation.md) 农电体制改革遗留的养老保险待遇争议，可通过法院、工会与人社“总对总”对接促成调解协议实际履行（2025-01-07（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-711-1-187-001））
+- [lwkb-403](other/lwkb-403-dyjf-490-057-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（刘某等103名劳动者与甲酒店管理公司群体性劳资纠纷）（2025-01-08（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-057））
+- [lwkb-404](other/lwkb-404-dyjf-139-067-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（李某等66名农民工与某劳务公司劳务合同纠纷）（2025-01-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-067））
+- [lwkb-405](other/lwkb-405-dyjf-139-077-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（张某等23名农民工与高某、某园林公司劳务合同纠纷）（2025-01-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-077））
+- [lwkb-406](other/lwkb-406-dyjf-186-066-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（65名劳动者与某设备公司追索劳动报酬纠纷）（2025-01-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-066））
+- [lwkb-407](other/lwkb-407-dyjf-186-069-mediation.md) 企业关停引发的群体性劳资纠纷，涉案人数多、矛盾大、情况复杂，法院及时发现纠纷苗头后，提早介入（58名员工与某服饰公司劳动争议）（2025-01-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-069））
+- [lwkb-408](other/lwkb-408-dyjf-490-078-mediation.md) 出口型中小企业受冲击引发劳动争议时，可通过法院与工会联动优先调解（2025-01-10（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-078））
+- [lwkb-409](other/lwkb-409-dyjf-139-088-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（巫某与潘某、某建筑公司等劳务合同纠纷）（2025-01-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-088））
+- [lwkb-410](other/lwkb-410-dyjf-139-092-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等32人与某娱乐公司劳务合同纠纷）（2025-01-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-092））
+- [lwkb-411](other/lwkb-411-dyjf-139-101-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（肖某等六人与某生物科技公司、赵某劳务合同纠纷）（2025-01-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-101））
+- [lwkb-412](other/lwkb-412-dyjf-139-105-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（何某与杨某劳务合同纠纷）（2025-01-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-105））
+- [lwkb-413](other/lwkb-413-dyjf-139-115-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（付某等49名农民工与某建筑公司劳务合同纠纷）（2025-01-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-115））
+- [lwkb-414](other/lwkb-414-dyjf-186-112-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（蔡某等19名员工与某劳务派遣单位、 某管理中心追索劳动报酬纠纷）（2025-01-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-112））
+- [lwkb-415](other/lwkb-415-dyjf-187-113-social-insurance-mediation.md) 社会保险待遇争议中，可通过法院等化解单位组织的多元调解处理（邓某与某单位养老保险待遇纠纷）（2025-01-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-187-113））
+- [lwkb-416](other/lwkb-416-dyjf-490-117-mediation.md) 企业体制改革后未依法及时缴纳养老保险引发的群体性纠纷，法律关系复杂、涉及人数众多、时间跨度长（658名员工与某电力维修公司劳动争议纠纷）（2025-01-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-117））
+- [lwkb-417](other/lwkb-417-dyjf-139-137-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（李某等17人与段某、张某劳务合同纠纷）（2025-01-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-137））
+- [lwkb-418](other/lwkb-418-dyjf-490-130-mediation.md) 养老服务机构经营困难但仍对欠薪数额无争议的，可通过调解促成尽快兑付，避免一裁或一判加重困局（2025-01-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-130））
+- [lwkb-419](other/lwkb-419-dyjf-139-146-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（80余名农民工与李某等人劳务合同纠纷）（2025-01-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-146））
+- [lwkb-420](other/lwkb-420-dyjf-139-147-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（彭某等15人与某物业公司劳务合同纠纷）（2025-01-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-147））
+- [lwkb-421](other/lwkb-421-dyjf-490-002-mediation.md) 台湾青年在大陆从事直播带货发生劳动争议的，可通过台办等参与的多元调解妥善处理（2025-01-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-231-1-490-002））
+- [lwkb-422](other/lwkb-422-dyjf-139-156-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（8名劳动者与余某劳务合同纠纷）（2025-02-05（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-156））
+- [lwkb-423](other/lwkb-423-dyjf-139-160-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（余某等14名农民工被拖欠劳务报酬纠纷）（2025-02-10（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-160））
+- [lwkb-424](other/lwkb-424-dyjf-186-162-wage-mediation.md) 销售公司拖欠劳动报酬的，可通过调解追索工资，并督促企业整改合同和竞业约定不规范等问题（2025-02-10（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-162））
+- [lwkb-425](other/lwkb-425-dyjf-186-002-mediation-2.md) 集体讨薪可依托综治中心“调援裁诉”一站式机制，把调解、援助、仲裁和诉讼衔接起来（2025-02-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-356-1-186-002））
+- [lwkb-426](other/lwkb-426-dyjf-490-167-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可通过“总对总”在线诉调对接调解化解（莫某家属与某学校工伤保险待遇纠纷）（2025-03-05（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-167））
+- [lwkb-427](other/lwkb-427-dyjf-139-170-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（高某等54人与某陶瓷公司劳务合同纠纷）（2025-03-06（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-170））
+- [lwkb-428](other/lwkb-428-dyjf-139-183-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（田某与某金属密封公司劳务合同纠纷）（2025-03-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-183））
+- [lwkb-429](other/lwkb-429-dyjf-186-182-mediation.md) 企业经营困难拖欠员工工资引发的集体劳动纠纷，涉及人数多、涉及金额较大、诉讼请求繁杂、法律关系较为复杂时（某实业公司与43名员工劳动合同纠纷）（2025-03-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-182））
+- [lwkb-430](other/lwkb-430-dyjf-139-188-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（陈某等48名村民与奚某劳务合同纠纷）（2025-03-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-188））
+- [lwkb-431](other/lwkb-431-dyjf-186-187-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（10名合同制教师与某职业技术学校、某技师学校追索劳动报酬纠纷）（2025-03-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-187））
+- [lwkb-432](other/lwkb-432-dyjf-139-192-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（苏某等与顾某、某建筑工程公司劳务合同纠纷）（2025-03-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-192））
+- [lwkb-433](other/lwkb-433-dyjf-186-197-mediation.md) 机械、科技企业拖欠工资并可能涉及经济补偿的，可通过调解降低劳动者拿不到钱的风险（2025-03-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-197））
+- [lwkb-434](other/lwkb-434-dyjf-139-202-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（30余名农民工与徐某、付某劳务合同纠纷）（2025-03-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-202））
+- [lwkb-435](other/lwkb-435-dyjf-139-208-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（周某等123名农民工与某建设公司劳务合同纠纷）（2025-03-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-208））
+- [lwkb-436](other/lwkb-436-dyjf-186-210-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（十余名员工与某设备公司追索劳动报酬纠纷）（2025-03-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-210））
+- [lwkb-437](other/lwkb-437-dyjf-139-214-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某等23人与刘某、某建筑公司劳务合同纠纷）（2025-03-28（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-214））
+- [lwkb-438](other/lwkb-438-dyjf-139-215-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（高某等27人与某劳务公司劳务合同纠纷）（2025-03-28（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-215））
+- [lwkb-439](other/lwkb-439-dyjf-490-219-mediation.md) 电力企业改制后遗留的企业职工确认劳动关系及补交养老保险纠纷，涉及面广且人数较多，处理不当，易激化矛盾时（周某等9名职工与某电力公司劳动争议）（2025-04-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-219））
+- [lwkb-440](other/lwkb-440-dyjf-490-220-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可通过法院等化解单位组织的多元调解处理（李某与某建筑公司劳动争议）（2025-04-11（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-220））
+- [lwkb-441](other/lwkb-441-dyjf-139-234-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（陈某、赵某等23人与仇某、路某等6人劳务合同纠纷）（2025-05-08（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-234））
+- [lwkb-442](other/lwkb-442-dyjf-139-235-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（吴某与某实业公司劳务合同纠纷）（2025-05-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-235））
+- [lwkb-443](other/lwkb-443-dyjf-186-262-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（付某等人与李某、某家政公司追索劳动报酬纠纷）（2025-05-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-262））
+- [lwkb-444](other/lwkb-444-dyjf-490-278-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（215名劳动者与某家具公司劳动争议纠纷）（2025-05-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-278））
+- [lwkb-445](other/lwkb-445-dyjf-139-282-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（冯某等14名农民工与未某、某建筑公司等劳务合同纠纷）（2025-05-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-282））
+- [lwkb-446](other/lwkb-446-dyjf-490-281-mediation.md) 企业因货款被拖欠、调整经营方向而与劳动者发生争议的，可通过法院与工会联合调处（2025-05-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-281））
+- [lwkb-447](other/lwkb-447-dyjf-139-287-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某与李某劳务合同纠纷）（2025-06-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-287））
+- [lwkb-448](other/lwkb-448-dyjf-186-292-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（徐某等9名教师与某幼儿园追索劳动报酬纠纷）（2025-06-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-292））
+- [lwkb-449](other/lwkb-449-dyjf-139-295-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（吴某等9人与某建筑劳务公司劳务合同纠纷）（2025-06-04（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-295））
+- [lwkb-450](other/lwkb-450-dyjf-187-310-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可依托综治中心统筹各部门调解（莫某与某机械厂工伤保险待遇纠纷）（2025-06-05（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-187-310））
+- [lwkb-451](other/lwkb-451-dyjf-186-004-mediation.md) 涉残疾人劳动纠纷中，可通过“总对总”在线诉调对接调解化解（王某甲、王某乙与某公司劳动合同纠纷）（2025-06-05（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-762-1-186-004））
+- [lwkb-452](other/lwkb-452-dyjf-186-312-mediation.md) 医疗连锁企业大规模劳动合同纠纷还可能影响患者就医的，可依托综治中心和“总对总”机制跨部门调解（2025-06-06（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-312））
+- [lwkb-453](other/lwkb-453-dyjf-139-315-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（梁某等22人与周某劳务合同纠纷）（2025-06-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-315））
+- [lwkb-454](other/lwkb-454-dyjf-490-316-mediation.md) 集体讨薪纠纷，涉及劳动者众多且部分当事人期望值偏高，若不及时妥善化解，易激化矛盾（117名劳动者与某食品公司劳动争议）（2025-06-10（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-316））
+- [lwkb-455](other/lwkb-455-dyjf-139-323-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过示范判决或示范调解带动批量化解（马某等700多名农民工与某房地产公司等劳务合同纠纷）（2025-06-11（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-323））
+- [lwkb-456](other/lwkb-456-dyjf-186-333-mediation.md) 餐饮企业因股东内斗无人出面、员工又可能不当维权时，社区、仲裁、法院和劳动监察可提前介入调解（2025-06-11（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-333））
+- [lwkb-457](other/lwkb-457-dyjf-186-346-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（张某等13人与某科技公司劳动合同纠纷）（2025-06-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-346））
+- [lwkb-458](other/lwkb-458-dyjf-139-351-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（付某等5人与郭某劳务合同纠纷）（2025-06-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-351））
+- [lwkb-459](other/lwkb-459-dyjf-139-354-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（杨某等20名农民工与某工程公司劳务合同纠纷）（2025-06-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-354））
+- [lwkb-460](other/lwkb-460-dyjf-139-360-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（李某等12名农民工与某建筑工程公司、王某、某化工公司劳务合同纠纷）（2025-06-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-360））
+- [lwkb-461](other/lwkb-461-dyjf-139-366-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（吕某等21人与某制造公司劳务合同纠纷）（2025-06-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-366））
+- [lwkb-462](other/lwkb-462-dyjf-139-371-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（李某等29名农民工与丁某劳务合同纠纷）（2025-06-23（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-371））
+- [lwkb-463](other/lwkb-463-dyjf-139-373-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（330余名农民工与某集团公司、某劳务公司劳务合同纠纷）（2025-06-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-373））
+- [lwkb-464](other/lwkb-464-dyjf-139-385-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（556名农民工与某建设公司、某开发公司劳务合同纠纷）（2025-07-04（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-385））
+- [lwkb-465](other/lwkb-465-dyjf-186-389-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（王某等71人与某五金公司追索劳动报酬纠纷）（2025-07-07（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-389））
+- [lwkb-466](other/lwkb-466-dyjf-186-395-mediation.md) 幼儿园经营亏损导致拖欠工资的，可通过法院与工会联动调解，兼顾职工生活和企业继续办学（2025-07-08（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-395））
+- [lwkb-467](other/lwkb-467-dyjf-139-408-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（代某等32人与某通信公司、某实业公司劳务合同纠纷）（2025-07-14（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-408））
+- [lwkb-468](other/lwkb-468-dyjf-186-409-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（孙某等6人与某科技公司追索劳动报酬纠纷）（2025-07-14（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-409））
+- [lwkb-469](other/lwkb-469-dyjf-186-412-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可依托一站式解纷平台多方联动调解（卢某与某制造公司、某人力资源公司工伤保险待遇纠纷）（2025-07-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-412））
+- [lwkb-470](other/lwkb-470-dyjf-139-427-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（26名村民与某居委会劳务合同纠纷）（2025-07-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-427））
+- [lwkb-471](other/lwkb-471-dyjf-186-428-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（50余名劳动者与某纺织公司劳动合同纠纷）（2025-07-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-428））
+- [lwkb-472](other/lwkb-472-dyjf-186-433-mediation.md) 拖欠劳动者工资、社保引发的系列劳动合同纠纷，呈现出人数众多、金额巨大、影响广泛等特点（方某等162人与某酒店公司劳动合同纠纷）（2025-07-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-433））
+- [lwkb-473](other/lwkb-473-dyjf-139-440-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（曲某与刘某劳务合同纠纷）（2025-07-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-440））
+- [lwkb-475](other/lwkb-475-dyjf-186-442-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（陈某等与某服饰公司追索报酬纠纷）（2025-07-23（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-442））
+- [lwkb-476](other/lwkb-476-dyjf-139-462-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（陈某等253名农民工与某房地产公司劳务合同纠纷）（2025-07-28（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-462））
+- [lwkb-477](other/lwkb-477-dyjf-139-466-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（成某等19人与某商砼管桩公司、卢某劳务合同纠纷）（2025-07-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-466））
+- [lwkb-478](other/lwkb-478-dyjf-139-475-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（郑某等381人与某仪表公司、某建设公司劳务合同纠纷）（2025-07-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-475））
+- [lwkb-479](other/lwkb-479-dyjf-139-482-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（林某等34名农民工与刘某、某建设公司劳务合同纠纷）（2025-08-01（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-482））
+- [lwkb-481](other/lwkb-481-dyjf-139-486-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（杨某等104名农民工与某设备公司、某科技公司劳务合同纠纷）（2025-08-11（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-486））
+- [lwkb-482](other/lwkb-482-dyjf-139-489-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（刘某与李某劳务合同纠纷）（2025-08-12（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-489））
+- [lwkb-483](other/lwkb-483-dyjf-139-497-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（王某等8名劳动者与某物业公司劳务合同纠纷）（2025-08-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-497））
+- [lwkb-484](other/lwkb-484-dyjf-139-499-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（王某等50余名工人与崔某、李某劳务合同纠纷）（2025-08-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-499））
+- [lwkb-485](other/lwkb-485-dyjf-139-507-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（周某、宋某与王某劳务合同纠纷）（2025-08-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-507））
+- [lwkb-486](other/lwkb-486-dyjf-139-516-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（庄某等95名农民工与王某劳务合同纠纷）（2025-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-516））
+- [lwkb-487](other/lwkb-487-dyjf-139-518-wage-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（百余名农民工与唐某追索劳动报酬纠纷）（2025-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-518））
+- [lwkb-488](other/lwkb-488-dyjf-490-519-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（27名劳动者与某饭店劳动争议纠纷）（2025-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-519））
+- [lwkb-489](other/lwkb-489-dyjf-139-522-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（70余名环卫工人与某劳务公司、徐某劳务合同纠纷）（2025-08-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-522））
+- [lwkb-490](other/lwkb-490-dyjf-139-539-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（于某等四人与尤某劳务合同纠纷）（2025-08-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-539））
+- [lwkb-491](other/lwkb-491-dyjf-186-540-mediation.md) 拖欠多名员工工资引发的追索劳动报酬纠纷，涉及劳动者人数众多、涉案金额较大，如不能妥善化解（曹某等103人与某公司劳动争议纠纷）（2025-08-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-540））
+- [lwkb-492](other/lwkb-492-dyjf-139-572-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（王某等5人与某村民委员会劳务合同纠纷）（2025-09-01（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-572））
+- [lwkb-493](other/lwkb-493-dyjf-187-570-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可依托综治中心统筹各部门调解（吕某甲等五人与某信息技术公司工伤保险待遇纠纷）（2025-09-01（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-187-570））
+- [lwkb-494](other/lwkb-494-dyjf-139-585-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（谷某与某村民委员会劳务合同纠纷）（2025-09-02（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-585））
+- [lwkb-496](other/lwkb-496-dyjf-139-591-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（94名员工与某机械公司劳务合同纠纷）（2025-09-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-591））
+- [lwkb-497](other/lwkb-497-dyjf-490-588-mediation.md) 劳动合同纠纷，涉及劳动者众多、对立情绪较大，如不能妥善化解，不利于维护和谐劳动关系时（王某等64名劳动者与某电子厂劳动合同纠纷）（2025-09-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-588））
+- [lwkb-499](other/lwkb-499-dyjf-186-610-wage-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（91名快递员与某实业公司、某供应链公司追索劳动报酬纠纷）（2025-09-12（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-610））
+- [lwkb-500](other/lwkb-500-dyjf-139-618-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（37名农民工与杜某、某工程公司劳务合同纠纷）（2025-09-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-618））
+- [lwkb-502](other/lwkb-502-dyjf-139-652-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（吴某、张某与某建筑公司劳务合同纠纷）（2025-09-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-652））
+- [lwkb-503](other/lwkb-503-dyjf-139-662-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等16人与某建筑劳务公司劳务合同纠纷）（2025-10-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-662））
+- [lwkb-504](other/lwkb-504-dyjf-186-670-mediation.md) 用工企业因长期拖欠职工工资引发的劳动纠纷，该类纠纷往往因经营者一方陷入经营困境（18名员工与某医疗器械公司劳动争议）（2025-10-11（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-670））
+- [lwkb-505](other/lwkb-505-dyjf-139-684-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（柯某等14人与曾某、韩某、某建筑公司追索劳务报酬纠纷）（2025-10-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-684））
+- [lwkb-506](other/lwkb-506-dyjf-490-683-mediation.md) 酒店面临破产风险时的集体欠薪，可通过仲裁与法院裁调审衔接做示范调解，尽量避免破产拖空工资（2025-10-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-683））
+- [lwkb-507](other/lwkb-507-dyjf-139-688-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（赵某等8人与李某劳务合同纠纷）（2025-10-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-688））
+- [lwkb-508](other/lwkb-508-dyjf-139-697-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（邱某等17名农民工与叶某劳务合同纠纷）（2025-10-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-697））
+- [lwkb-509](other/lwkb-509-dyjf-139-700-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等203名农民工与某劳务公司、某建设公司、某科技公司、某置业公司劳务合同纠纷）（2025-10-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-700））
+- [lwkb-510](other/lwkb-510-dyjf-139-701-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（贺某等39名农户与某农业公司劳务合同纠纷）（2025-10-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-701））
+- [lwkb-511](other/lwkb-511-dyjf-139-715-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（赵某等18人与某公司、魏某劳务合同纠纷）（2025-10-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-715））
+- [lwkb-512](other/lwkb-512-dyjf-139-720-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（陈某等4人与邓某劳务合同纠纷）（2025-10-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-720））
+- [lwkb-513](other/lwkb-513-dyjf-186-728-mediation.md) 用人单位停产后产生的劳动争议，做好及时妥善化解工作，关系劳动者切身利益和企业用工稳定（汪某等11人与某特钢公司劳动争议）（2025-10-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-728））
+- [lwkb-514](other/lwkb-514-dyjf-490-732-mediation.md) 企业转型升级过程中因产线调整引发的劳动争议，该系列纠纷涉及人数多、覆盖面广，不仅关系劳动者切身利益（84名劳动者与某科技公司劳动争议纠纷）（2025-10-28（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-732））
+- [lwkb-515](other/lwkb-515-dyjf-186-741-wage-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（江某等55人与某服装制造公司追索劳动报酬纠纷）（2025-10-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-741））
+- [lwkb-517](other/lwkb-517-dyjf-139-752-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（陈某等177人与某置业公司、某建设公司劳务合同纠纷）（2025-10-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-752））
+- [lwkb-518](other/lwkb-518-dyjf-187-749-social-insurance-mediation.md) 社会保险待遇争议中，可通过法院等化解单位组织的多元调解处理（王某等职工与某公交公司社会保险待遇纠纷）（2025-10-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-187-749））
+- [lwkb-519](other/lwkb-519-dyjf-186-765-mediation.md) 企业拖欠劳动报酬引发的批量性劳动争议，事实相对清楚（毛某等34名工人与某制鞋厂劳动合同纠纷）（2025-11-04（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-765））
+- [lwkb-520](other/lwkb-520-dyjf-139-767-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（寇某等15名班组长、某建设工程公司与某建工集团公司、某置业公司劳务合同纠纷）（2025-11-05（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-767））
+- [lwkb-521](other/lwkb-521-dyjf-139-773-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（222名农民工与某建工公司、某房地产开发公司追索劳务报酬纠纷）（2025-11-07（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-773））
+- [lwkb-522](other/lwkb-522-dyjf-186-780-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（徐某等66名工人与某鞋厂追索劳动报酬纠纷）（2025-11-07（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-780））
+- [lwkb-523](other/lwkb-523-dyjf-186-788-mediation.md) 拖欠工资引发的劳动争议，涉案劳动者为退役军人时，可通过“总对总”在线诉调对接调解化解（许某与某交易中心劳动纠纷）（2025-11-12（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-788））
+- [lwkb-524](other/lwkb-524-dyjf-139-806-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（秦某等8名农民工与某建筑公司追索劳务报酬纠纷）（2025-11-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-806））
+- [lwkb-525](other/lwkb-525-dyjf-187-813-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可通过法院等化解单位组织的多元调解处理（刘某与某建设公司、某劳务公司工伤保险待遇纠纷）（2025-11-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-187-813））
+- [lwkb-526](other/lwkb-526-dyjf-139-830-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（拉某与汪某劳务合同纠纷）（2025-11-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-830））
+- [lwkb-527](other/lwkb-527-dyjf-139-833-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（11名农民工与某酒店、某建设工程公司、包某、刘某乙劳务合同纠纷）（2025-11-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-833））
+- [lwkb-528](other/lwkb-528-dyjf-139-836-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等14名农民工与某建筑工程公司劳务合同纠纷）（2025-11-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-836））
+- [lwkb-529](other/lwkb-529-dyjf-490-879-wage-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（43名工人与某公司追索劳动报酬纠纷）（2025-12-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-879））
+- [lwkb-530](other/lwkb-530-dyjf-186-885-mediation.md) 企业因经营不善拖欠员工劳动报酬引发的劳动合同纠纷，涉及员工较多，关乎劳动者合法权益保障和企业经营困境时（张某等54名员工与某设备公司劳动合同纠纷）（2025-12-04（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-885））
+- [lwkb-531](other/lwkb-531-dyjf-139-897-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（刘某等3人与范某甲劳务合同纠纷）（2025-12-05（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-897））
+- [lwkb-533](other/lwkb-533-dyjf-139-904-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（赵某等51名务工人员与葛某劳务合同纠纷）（2025-12-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-904））
+- [lwkb-534](other/lwkb-534-dyjf-139-908-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（伍某等103名村民与某家庭农场经营者程某劳务合同纠纷）（2025-12-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-908））
+- [lwkb-535](other/lwkb-535-dyjf-139-912-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（某建设公司与某劳务公司劳务合同纠纷）（2025-12-12（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-912））
+- [lwkb-536](other/lwkb-536-dyjf-139-917-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（程某等8人与周某劳务合同纠纷）（2025-12-12（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-917））
+- [lwkb-537](other/lwkb-537-dyjf-186-938-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（40余名职工与某木业公司劳动合同纠纷）（2025-12-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-938））
+- [lwkb-538](other/lwkb-538-dyjf-139-954-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（赵某等6人与孙某追索劳务报酬纠纷）（2025-12-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-954））
+- [lwkb-539](other/lwkb-539-dyjf-139-957-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（胡某等12人与张某劳务合同纠纷）（2025-12-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-957））
+- [lwkb-540](other/lwkb-540-dyjf-490-948-mediation.md) 社保欠缴问题引发的劳动争议纠纷中，可依托一站式解纷平台多方联动调解（吴某与某汽运公司劳动争议纠纷）（2025-12-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-948））
+- [lwkb-541](other/lwkb-541-dyjf-139-964-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等13人与袁某劳务合同纠纷）（2025-12-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-964））
+- [lwkb-542](other/lwkb-542-dyjf-139-966-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（李某等18名农户与某木业公司劳务合同纠纷）（2025-12-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-966））
+- [lwkb-543](other/lwkb-543-dyjf-139-967-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（李某等15人与孟某劳务合同纠纷）（2025-12-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-967））
+- [lwkb-544](other/lwkb-544-dyjf-490-960-mediation.md) 外籍教师劳动争议若已衍生出系列关联纠纷，应一揽子调解，避免矛盾升级影响来华工作生活（2025-12-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-960））
+- [lwkb-545](other/lwkb-545-dyjf-139-980-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（宋某等11人与某空调公司劳务合同纠纷）（2025-12-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-980））
+- [lwkb-546](other/lwkb-546-dyjf-186-979-wage-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（肖某等44人与某私立医院追索劳动报酬纠纷）（2025-12-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-186-979））
+- [lwkb-547](other/lwkb-547-dyjf-490-983-mediation.md) 企业经营不善引发的批量劳动纠纷，具有涉及人数多、争议事项交织、矛盾易激化等特征时（王某等人与某新能源公司劳动争议纠纷）（2025-12-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-983））
+- [lwkb-548](other/lwkb-548-dyjf-139-1017-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（黄某等95人与某建设公司等劳务合同纠纷）（2025-12-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-1017））
+- [lwkb-549](other/lwkb-549-dyjf-490-1014-work-injury-mediation.md) 因工伤事故发生劳动关系确认争议的，可通过调解先把法律关系和后续赔偿路径理清（2025-12-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-1014））
+- [lwkb-550](other/lwkb-550-dyjf-139-1031-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（肖某等94名农民工与某劳务公司劳务合同纠纷）（2025-12-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-1031））
+- [lwkb-551](other/lwkb-551-dyjf-139-1032-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（程某与韩某、霍某劳务合同纠纷）（2025-12-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-139-1032））
+- [lwkb-552](other/lwkb-552-dyjf-490-1050-mediation.md) 关联企业混同用工导致举证困难的系列劳资纠纷，可通过法院与仲裁在仲裁前联合调解（2025-12-31（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2025-161-1-490-1050））
+- [lwkb-553](other/lwkb-553-dyjf-139-003-service-pay-mediation-2.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（杨某等214名村民与某农业公司劳务合同纠纷）（2026-01-06（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-003））
+- [lwkb-554](other/lwkb-554-dyjf-139-019-service-pay-mediation-2.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（殷某与某娱乐店劳务合同纠纷）（2026-01-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-019））
+- [lwkb-555](other/lwkb-555-dyjf-490-020-mediation.md) 企业职工集中主张一次性养老补助而单位又经营困难的，可通过调解处理政策性待遇争议，避免连锁诉讼（2026-01-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-020））
+- [lwkb-557](other/lwkb-557-dyjf-139-032-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（徐某等32名职工与某保洁公司劳务合同纠纷）（2026-01-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-032））
+- [lwkb-558](other/lwkb-558-dyjf-139-035-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某等109人与某建设工程公司劳务合同纠纷）（2026-01-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-035））
+- [lwkb-559](other/lwkb-559-dyjf-139-039-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（赵某等20人与某公司劳务合同纠纷）（2026-01-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-039））
+- [lwkb-561](other/lwkb-561-dyjf-139-063-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（郭某等14名农民工与王某劳务合同纠纷）（2026-02-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-063））
+- [lwkb-562](other/lwkb-562-dyjf-139-070-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（李某等16名村民与某农业开发公司劳务合同纠纷）（2026-02-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-070））
+- [lwkb-563](other/lwkb-563-dyjf-139-077-service-pay-mediation-2.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（郑某等191人与某林业公司劳务合同纠纷）（2026-02-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-077））
+- [lwkb-564](other/lwkb-564-dyjf-490-085-wage-mediation.md) 追索劳动报酬或欠薪争议中，可依托综治中心统筹各部门调解（朱某等11名劳动者与任某等追索劳动报酬纠纷）（2026-02-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-085））
+- [lwkb-565](other/lwkb-565-dyjf-139-091-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（韦某等14人与马某劳务合同纠纷）（2026-02-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-091））
+- [lwkb-566](other/lwkb-566-dyjf-490-093-mediation.md) 变更用工地点引发的劳动争议案件，案件经过仲裁双方均不服分别提起诉讼（某建设公司与钟某劳动争议）（2026-02-28（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-093））
+- [lwkb-567](other/lwkb-567-dyjf-490-094-mediation.md) 拖欠劳动者劳动报酬、未及时缴纳社保引发的劳动争议，具有涉及劳动者多，叠加企业经营困境等因素（24名劳动者与某食品公司劳动争议）（2026-02-28（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-094））
+- [lwkb-568](other/lwkb-568-dyjf-139-103-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（刘某等11人与某生物科技公司劳务合同纠纷）（2026-03-02（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-103））
+- [lwkb-569](other/lwkb-569-dyjf-139-116-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（魏某等17名农民工与李某、某纺织公司追索劳务报酬纠纷）（2026-03-04（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-116））
+- [lwkb-570](other/lwkb-570-dyjf-139-125-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（刘某与杨某劳务合同纠纷）（2026-03-08（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-125））
+- [lwkb-571](other/lwkb-571-dyjf-139-134-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（阿古某等与成某劳务合同纠纷）（2026-03-11（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-134））
+- [lwkb-572](other/lwkb-572-dyjf-139-138-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（杨某与某电信公司、某电子公司、赵某劳务合同纠纷）（2026-03-12（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-138））
+- [lwkb-573](other/lwkb-573-dyjf-490-146-service-pay-mediation.md) 公司拖欠员工劳动报酬引发的系列劳动争议纠纷，涉及劳动者人数众多、时间跨度较长时（15名员工与某建筑劳务公司劳动争议纠纷）（2026-03-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-146））
+- [lwkb-574](other/lwkb-574-dyjf-139-148-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（黄某与周某劳务合同纠纷）（2026-03-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-148））
+- [lwkb-575](other/lwkb-575-dyjf-139-149-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（张某与陈某劳务合同纠纷）（2026-03-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-149））
+- [lwkb-576](other/lwkb-576-dyjf-490-154-mediation.md) 追索劳动报酬或欠薪争议中，可依托一站式解纷平台多方联动调解（34名劳动者与某酒店劳动争议纠纷）（2026-03-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-154））
+- [lwkb-577](other/lwkb-577-dyjf-139-158-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（徐某等42人与陈某、张某、某养殖公司劳务合同纠纷）（2026-03-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-158））
+- [lwkb-578](other/lwkb-578-dyjf-139-167-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（刘某等26名农民工与某劳务公司等追索劳务报酬纠纷）（2026-03-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-167））
+- [lwkb-579](other/lwkb-579-dyjf-490-160-mediation.md) 涉及退伍军人因岗位调整引发的劳动争议中，可通过法院等化解单位组织的多元调解处理（王某与某人力公司劳动争议纠纷）（2026-03-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-160））
+- [lwkb-580](other/lwkb-580-dyjf-007-213-work-injury-mediation.md) 工伤保险资格认定行政争议与民事赔偿交叉时，可通过法院与仲裁联动实现撤诉并调解赔偿（2026-04-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-007-213））
+- [lwkb-581](other/lwkb-581-dyjf-139-235-service-pay-mediation-2.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（侯某等31名保洁员与某工程公司劳务合同纠纷）（2026-04-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-235））
+- [lwkb-582](other/lwkb-582-dyjf-139-241-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（姜某等18人与某工程公司劳务合同纠纷）（2026-04-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-241））
+- [lwkb-584](other/lwkb-584-dyjf-490-229-mediation.md) 劳动者在公司转型调整过程中“被优化”引发的劳动争议中，可通过法院等化解单位组织的多元调解处理（张某、刘某等15人与某医用产品生产公司劳动争议）（2026-04-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-229））
+- [lwkb-586](other/lwkb-586-dyjf-139-261-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（熊某与李某劳务合同纠纷）（2026-04-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-261））
+- [lwkb-587](other/lwkb-587-dyjf-186-259-mediation.md) 货车平台公司拖欠司机劳动报酬引发的劳动合同纠纷中，可依托综治中心统筹各部门调解（牟某等24人与某物流公司劳动合同纠纷）（2026-04-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-259））
+- [lwkb-589](other/lwkb-589-dyjf-490-264-mediation.md) 用人单位未缴纳社保引发的劳动争议，涉及劳动者养老核心权益，且存在同类潜在纠纷中（杨某等3人与某医院劳动争议）（2026-04-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-264））
+- [lwkb-590](other/lwkb-590-dyjf-139-273-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（蹇某等36名农民工与某公司劳务合同纠纷）（2026-05-06（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-273））
+- [lwkb-591](other/lwkb-591-dyjf-139-338-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（邓某等14名农民工与周某劳务报酬纠纷）（2026-05-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-338））
+- [lwkb-592](other/lwkb-592-dyjf-139-339-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（和某、蔡某与某农场劳务合同纠纷）（2026-05-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-339））
+- [lwkb-593](other/lwkb-593-dyjf-139-351-service-pay-mediation-2.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（张某等18名农民工与某饭店劳务合同纠纷）（2026-06-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-351））
+- [lwkb-594](other/lwkb-594-dyjf-139-358-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（张某等36名农民工与某建筑公司、某劳务公司劳务合同纠纷）（2026-06-04（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-358））
+- [lwkb-595](other/lwkb-595-dyjf-490-363-mediation.md) 大规模欠薪时，可通过法院、工会、人社、司法行政和检察联动固定财产并核清经济补偿后兑付（2026-06-05（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-363））
+- [lwkb-596](other/lwkb-596-dyjf-139-386-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等129名村民与某村村委会劳务合同纠纷）（2026-06-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-386））
+- [lwkb-597](other/lwkb-597-dyjf-139-400-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某等27名劳务人员与某木业公司劳务合同纠纷）（2026-06-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-400））
+- [lwkb-598](other/lwkb-598-dyjf-139-402-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（万某等14人与高某劳务合同纠纷）（2026-06-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-402））
+- [lwkb-599](other/lwkb-599-dyjf-139-404-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（叶某等111名务工人员与某建设公司劳务合同纠纷）（2026-06-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-404））
+- [lwkb-600](other/lwkb-600-dyjf-490-394-mediation.md) 新就业形态劳动争议，涉及网约配送劳动群体，人数较多时，可通过示范判决或示范调解带动批量化解（钟某等200名劳动者与某网络科技公司、某人力资源公司劳动争议纠纷）（2026-06-15（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-394））
+- [lwkb-601](other/lwkb-601-dyjf-139-418-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（龚某等130名农民工与某农业科技公司、某建筑劳务公司、艾某、陈某等劳务合同纠纷）（2026-06-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-418））
+- [lwkb-602](other/lwkb-602-dyjf-139-443-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（李某与朱某劳务合同纠纷）（2026-06-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-443））
+- [lwkb-603](other/lwkb-603-dyjf-176-440-trade-secret-mediation.md) 商业秘密纠纷与劳动仲裁交织时，应先固定秘密范围，再争取一揽子调解，避免只处理其中一面（2026-06-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-176-440））
+- [lwkb-604](other/lwkb-604-dyjf-186-432-mediation.md) 用人单位拖欠劳动者工资引发的劳动争议，涉及人数多、金额大，处理结果既关系劳动者切身利益和企业生存发展（李某等230人与某汽车织物公司劳动合同纠纷）（2026-06-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-432））
+- [lwkb-605](other/lwkb-605-dyjf-115-470-mediation.md) 建设工程劳务分包导致农民工讨薪时，可突破“先结清工程款再发工资”的思路，促成垫资直达农民工账户（2026-06-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-115-470））
+- [lwkb-606](other/lwkb-606-dyjf-139-468-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（沈某等30名农民工与某建筑劳务公司劳务合同纠纷）（2026-06-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-468））
+- [lwkb-607](other/lwkb-607-dyjf-186-463-mediation.md) 企业转制后工人不愿解除合同的，可通过调解促成重新订立合同，而不必一判了之（2026-06-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-463））
+- [lwkb-608](other/lwkb-608-dyjf-139-477-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某与某饭店劳务合同纠纷）（2026-06-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-477））
+- [lwkb-609](other/lwkb-609-dyjf-139-483-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（田某与刘某劳务合同纠纷）（2026-06-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-483））
+- [lwkb-610](other/lwkb-610-dyjf-139-504-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（李某等83人与某公司劳务合同纠纷）（2026-07-06（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-504））
+- [lwkb-611](other/lwkb-611-dyjf-139-513-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（杨某等18人与某文化公司劳务合同纠纷）（2026-07-07（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-513））
+- [lwkb-612](other/lwkb-612-dyjf-139-522-service-pay-mediation-2.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（邓某等7名农民工与孟某劳务合同纠纷）（2026-07-07（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-522））
+- [lwkb-613](other/lwkb-613-dyjf-139-530-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（张某等10人与某装饰公司、冉某劳务合同纠纷）（2026-07-08（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-530））
+- [lwkb-614](other/lwkb-614-dyjf-139-535-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（刘某等6人与某电子商务公司劳务合同纠纷）（2026-07-14（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-535））
+- [lwkb-615](other/lwkb-615-dyjf-139-553-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（李某等30人与某生物科技公司劳务合同纠纷）（2026-07-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-553））
+- [lwkb-616](other/lwkb-616-dyjf-490-554-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可通过法院等化解单位组织的多元调解处理（某快递公司与田某劳动争议纠纷）（2026-07-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-554））
+- [lwkb-617](other/lwkb-617-dyjf-186-563-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（赵某与某食品公司追索劳动报酬纠纷）（2026-07-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-563））
+- [lwkb-618](other/lwkb-618-dyjf-139-574-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（陈某等7人与刘某劳务合同纠纷）（2026-07-22（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-574））
+- [lwkb-619](other/lwkb-619-dyjf-139-592-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（薛某等50人与某设备公司劳务合同纠纷）（2026-07-23（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-592））
+- [lwkb-620](other/lwkb-620-dyjf-139-594-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（姜某等12人与某装饰工程公司劳务合同纠纷）（2026-07-23（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-594））
+- [lwkb-621](other/lwkb-621-dyjf-139-611-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（殷某等43名外省务工者与蒋某劳务合同纠纷）（2026-07-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-611））
+- [lwkb-622](other/lwkb-622-dyjf-139-612-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（向某与某建设工程公司、辛某劳务合同纠纷）（2026-07-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-612））
+- [lwkb-623](other/lwkb-623-dyjf-139-613-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（商某等22人与某建筑工程公司劳务合同纠纷）（2026-07-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-613））
+- [lwkb-624](other/lwkb-624-dyjf-490-619-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过“总对总”在线诉调对接调解化解（陈某等3人与某服装店追索劳动报酬纠纷）（2026-07-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-619））
+- [lwkb-625](other/lwkb-625-dyjf-139-625-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（吉某等30名农民工与赵某劳务合同纠纷）（2026-07-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-625））
+- [lwkb-626](other/lwkb-626-dyjf-139-632-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（叶某等14人与夏某劳务合同纠纷）（2026-07-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-632））
+- [lwkb-627](other/lwkb-627-dyjf-139-634-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（李某、陈某等86人与某专业合作社租赁、劳务合同纠纷）（2026-07-31（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-634））
+- [lwkb-628](other/lwkb-628-dyjf-186-637-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过“总对总”在线诉调对接调解化解（高某等65位劳动者与某智能家居公司追索劳动报酬纠纷）（2026-08-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-637））
+- [lwkb-629](other/lwkb-629-dyjf-139-644-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某与何某劳务合同纠纷）（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-644））
+- [lwkb-630](other/lwkb-630-dyjf-139-651-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（杨某等758人与某房地产开发公司劳务合同纠纷）（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-651））
+- [lwkb-631](other/lwkb-631-dyjf-139-653-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（张某等94人与某建筑公司劳务合同纠纷）（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-653））
+- [lwkb-632](other/lwkb-632-dyjf-139-659-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（郑某等101人与邵某等3人、某工程公司、某开发公司劳务合同纠纷）（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-659））
+- [lwkb-633](other/lwkb-633-dyjf-139-668-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（于某与15名农民工劳务合同纠纷）（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-668））
+- [lwkb-634](other/lwkb-634-dyjf-139-671-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（吴某与李某追索劳务报酬纠纷）（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-671））
+- [lwkb-635](other/lwkb-635-dyjf-186-666-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可依托综治中心统筹各部门调解（谭某与某新材料公司劳动合同纠纷）（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-666））
+- [lwkb-636](other/lwkb-636-dyjf-187-657-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可通过法院等化解单位组织的多元调解处理（豆某与某人力资源公司、某酒厂工伤保险待遇纠纷）（2026-08-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-187-657））
+- [lwkb-638](other/lwkb-638-dyjf-139-677-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（孙某等129名员工与某科技公司追索劳务报酬纠纷）（2026-08-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-677））
+- [lwkb-639](other/lwkb-639-dyjf-139-685-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（28名农民工与赵某、某工程公司、某销售公司劳务合同纠纷）（2026-08-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-685））
+- [lwkb-640](other/lwkb-640-dyjf-186-676-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（62名劳动者与某电子公司劳动合同纠纷）（2026-08-19（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-676））
+- [lwkb-641](other/lwkb-641-dyjf-139-702-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（吴某等263人与某房地产开发公司、某建筑劳务公司劳务合同纠纷）（2026-08-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-702））
+- [lwkb-642](other/lwkb-642-dyjf-139-707-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（顾某等52人与陈某、某置业公司等劳务合同纠纷）（2026-08-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-707））
+- [lwkb-643](other/lwkb-643-dyjf-139-709-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（李某与孙某劳务合同纠纷）（2026-08-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-709））
+- [lwkb-644](other/lwkb-644-dyjf-139-710-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（朱某等7人与汪某、某建筑公司、某建设公司劳务合同纠纷）（2026-08-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-710））
+- [lwkb-645](other/lwkb-645-dyjf-139-711-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某等21名务工人员与某建筑公司劳务合同纠纷）（2026-08-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-711））
+- [lwkb-646](other/lwkb-646-dyjf-139-719-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某与巩某劳务合同纠纷）（2026-08-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-719））
+- [lwkb-647](other/lwkb-647-dyjf-139-737-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（刘某等10名农民工与某建筑公司劳务合同纠纷）（2026-08-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-737））
+- [lwkb-648](other/lwkb-648-dyjf-490-735-mediation.md) 公司经营滑坡导致拖欠劳动者工资引发的劳动争议，涉及劳动者人数多，且直接关系劳动者切身利益及家庭生计（钟某等25名劳动者与某五金模具公司劳动争议）（2026-08-21（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-735））
+- [lwkb-649](other/lwkb-649-dyjf-139-756-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（陈某等87名司机与某公司劳务合同纠纷）（2026-08-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-756））
+- [lwkb-651](other/lwkb-651-dyjf-490-769-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可依托综治中心统筹各部门调解（李某与某公司劳动争议）（2026-08-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-769））
+- [lwkb-652](other/lwkb-652-dyjf-139-788-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（马某等15人与某商务服务公司、某物业公司劳务合同纠纷）（2026-08-25（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-788））
+- [lwkb-654](other/lwkb-654-dyjf-139-799-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（李某等13人与某鞋业公司及其股东劳务合同纠纷）（2026-08-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-799））
+- [lwkb-655](other/lwkb-655-dyjf-139-800-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过示范判决或示范调解带动批量化解（丁某等13人与某建设公司、某建筑劳务公司、胡某劳务合同纠纷）（2026-08-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-800））
+- [lwkb-656](other/lwkb-656-dyjf-139-801-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（周某等12人与颜某、龙某劳务合同纠纷）（2026-08-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-801））
+- [lwkb-657](other/lwkb-657-dyjf-139-811-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（梁某等3人与周某劳务合同纠纷）（2026-08-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-811））
+- [lwkb-658](other/lwkb-658-dyjf-139-819-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（牟某等35名农民工与徐某劳务合同纠纷）（2026-08-31（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-819））
+- [lwkb-659](other/lwkb-659-dyjf-186-829-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过“总对总”在线诉调对接调解化解（路某等25人与某服饰公司、马某追索劳动报酬纠纷）（2026-08-31（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-829））
+- [lwkb-660](other/lwkb-660-dyjf-490-834-mediation.md) 涉及待岗工资、社保补缴、退休办理等多重诉求交织的复合型劳动争议中，可依托综治中心统筹各部门调解（戴某与某设备公司劳动争议）（2026-09-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-834））
+- [lwkb-661](other/lwkb-661-dyjf-186-851-mediation.md) 企业未依法给予劳动者解除合同补偿、年休假工资、社保补缴等复合诉求的劳动争议，劳动者解纷意愿迫切（谢某与某公司劳动合同纠纷）（2026-09-14（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-851））
+- [lwkb-662](other/lwkb-662-dyjf-139-870-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等69名农民工与郭某劳务合同纠纷）（2026-09-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-870））
+- [lwkb-664](other/lwkb-664-dyjf-139-893-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（肖某等6人与某建筑工程公司劳务报酬纠纷）（2026-09-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-893））
+- [lwkb-665](other/lwkb-665-dyjf-139-931-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等11名农民工与宋某劳务合同纠纷）（2026-09-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-931））
+- [lwkb-666](other/lwkb-666-dyjf-186-932-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过“总对总”在线诉调对接调解化解（庞某、蒋某等37名工人与某煤业公司追索劳动报酬纠纷）（2026-09-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-932））
+- [lwkb-667](other/lwkb-667-dyjf-490-925-wage-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（80多名农民工与某房地产开发公司、某建筑公司追索劳动报酬纠纷）（2026-09-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-925））
+- [lwkb-668](other/lwkb-668-dyjf-186-001-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（陈某等169名工人与某电路公司劳动合同及劳务合同纠纷）（2026-09-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-2-186-001））
+- [lwkb-669](other/lwkb-669-dyjf-139-952-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（刘某等8人与某建筑公司劳务合同纠纷）（2026-09-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-952））
+- [lwkb-670](other/lwkb-670-dyjf-186-951-mediation.md) 企业资金链断裂导致不能履行劳动合同引发的集体劳动合同纠纷（88名劳动者与某装修公司劳动争议）（2026-09-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-951））
+- [lwkb-671](other/lwkb-671-dyjf-187-940-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可依托一站式解纷平台多方联动调解（王某与某建筑公司工伤保险待遇纠纷）（2026-09-29（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-187-940））
+- [lwkb-672](other/lwkb-672-dyjf-139-957-service-pay-mediation-2.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（农某等人与韦某劳务合同纠纷）（2026-09-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-957））
+- [lwkb-673](other/lwkb-673-dyjf-139-958-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（张某等15人与某建筑公司劳务合同纠纷）（2026-09-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-958））
+- [lwkb-674](other/lwkb-674-dyjf-139-966-service-pay-mediation-2.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（刘某等12名员工与某餐饮公司劳务合同纠纷）（2026-09-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-966））
+- [lwkb-675](other/lwkb-675-dyjf-139-970-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（黄某等67人与某劳务公司劳务合同纠纷）（2026-09-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-970））
+- [lwkb-676](other/lwkb-676-dyjf-186-976-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过“总对总”在线诉调对接调解化解（冉某等22人与某电子商务公司追索劳动报酬纠纷）（2026-09-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-976））
+- [lwkb-677](other/lwkb-677-dyjf-186-978-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（阿某等人与某保安服务公司追索劳动报酬纠纷）（2026-09-30（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-978））
+- [lwkb-678](other/lwkb-678-dyjf-139-981-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（许某等5人与熊某、胡某劳务合同纠纷）（2026-10-01（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-981））
+- [lwkb-679](other/lwkb-679-dyjf-139-988-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过示范判决或示范调解带动批量化解（董某等50名村民与某村委会劳务合同纠纷）（2026-10-01（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-988））
+- [lwkb-680](other/lwkb-680-dyjf-139-989-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（徐某等8人与李某劳务合同纠纷）（2026-10-01（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-989））
+- [lwkb-681](other/lwkb-681-dyjf-490-986-mediation.md) 追索劳动报酬或欠薪争议中，可通过示范判决或示范调解带动批量化解（王某等78名劳动者与某纸业公司劳动争议）（2026-10-01（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-986））
+- [lwkb-682](other/lwkb-682-dyjf-139-996-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（罗某等55人与某建设公司劳务合同纠纷）（2026-10-12（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-996））
+- [lwkb-683](other/lwkb-683-dyjf-139-998-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（陈某等13人与某建设公司劳务合同纠纷）（2026-10-12（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-998））
+- [lwkb-684](other/lwkb-684-dyjf-139-1020-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过示范判决或示范调解带动批量化解（张某等10名农民工与某家庭农场劳务合同纠纷）（2026-10-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1020））
+- [lwkb-685](other/lwkb-685-dyjf-139-1030-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（汪某等5人与某体育公司劳务合同纠纷）（2026-10-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1030））
+- [lwkb-686](other/lwkb-686-dyjf-490-1008-work-injury-mediation.md) 用人单位未缴社保时发生工伤的，工伤保险待遇争议可通过调解及时保障救治和补偿（2026-10-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1008））
+- [lwkb-687](other/lwkb-687-dyjf-490-1022-mediation.md) 用人单位未能按照规定为职工缴纳社保引发的劳动争议，事关教职工退休养老待遇保障（潘某等10人与某学校劳动争议纠纷）（2026-10-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1022））
+- [lwkb-689](other/lwkb-689-dyjf-490-1040-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（严某等43人与某家居公司追索劳动报酬纠纷）（2026-10-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1040））
+- [lwkb-690](other/lwkb-690-dyjf-139-1048-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（万某等13人与某建设公司劳务合同纠纷）（2026-10-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1048））
+- [lwkb-691](other/lwkb-691-dyjf-139-1054-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过示范判决或示范调解带动批量化解（任某等16人与某物业公司劳务合同纠纷）（2026-10-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1054））
+- [lwkb-692](other/lwkb-692-dyjf-187-1045-work-injury-mediation.md) 工伤保险待遇或工伤相关争议中，可通过法院等化解单位组织的多元调解处理（某建筑公司与邓某工伤保险待遇纠纷）（2026-10-26（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-187-1045））
+- [lwkb-694](other/lwkb-694-dyjf-139-1059-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（赵某等17人与曹某劳务合同纠纷）（2026-10-27（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1059））
+- [lwkb-695](other/lwkb-695-dyjf-139-1075-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（王某等40余名农民工与某建筑公司劳务合同纠纷）（2026-10-28（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1075））
+- [lwkb-696](other/lwkb-696-dyjf-139-1096-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（杨某等10人与某物业公司劳务合同纠纷）（2026-11-03（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1096））
+- [lwkb-697](other/lwkb-697-dyjf-139-1109-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（邓某等8名农民工与雷某、段某劳务合同纠纷）（2026-11-09（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1109））
+- [lwkb-698](other/lwkb-698-dyjf-139-1124-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（某劳务公司与40名农民工、某工程技术公司劳务合同纠纷）（2026-11-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1124））
+- [lwkb-699](other/lwkb-699-dyjf-139-1143-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（刘某与某酒店劳务合同纠纷）（2026-11-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1143））
+- [lwkb-700](other/lwkb-700-dyjf-186-1123-mediation.md) 追索劳动报酬或欠薪争议中，可依托一站式解纷平台多方联动调解（曾某等19名员工与某实业公司劳动合同纠纷）（2026-11-13（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-186-1123））
+- [lwkb-701](other/lwkb-701-dyjf-139-1145-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（黄某等13人与某清洁服务公司劳务合同纠纷）（2026-11-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1145））
+- [lwkb-702](other/lwkb-702-dyjf-139-1146-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（张某等26名农民工与某建设公司劳务合同纠纷）（2026-11-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1146））
+- [lwkb-703](other/lwkb-703-dyjf-139-1150-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（陈某与某环境科技公司超龄劳动者劳务合同纠纷）（2026-11-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1150））
+- [lwkb-704](other/lwkb-704-dyjf-139-1151-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托一站式解纷平台多方联动调解（彭某等54人与某工程公司、某半导体公司劳务合同纠纷）（2026-11-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1151））
+- [lwkb-705](other/lwkb-705-dyjf-139-1152-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（罗某等8名农民工与某建业公司劳务合同纠纷）（2026-11-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1152））
+- [lwkb-706](other/lwkb-706-dyjf-139-1161-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（刘某与某花椒专业合作社劳务合同纠纷）（2026-11-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1161））
+- [lwkb-707](other/lwkb-707-dyjf-490-1144-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（李某等人与某公司劳动争议）（2026-11-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1144））
+- [lwkb-708](other/lwkb-708-dyjf-490-1159-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过示范判决或示范调解带动批量化解（罗某等26人与甲陶瓷公司追索劳动报酬纠纷）（2026-11-16（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1159））
+- [lwkb-709](other/lwkb-709-dyjf-139-1164-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过“总对总”在线诉调对接调解化解（邱某与冉某劳务合同纠纷）（2026-11-17（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1164））
+- [lwkb-710](other/lwkb-710-dyjf-139-1176-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（吴某、熊某与某商贸公司劳务合同纠纷）（2026-11-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1176））
+- [lwkb-711](other/lwkb-711-dyjf-490-1173-wage-mediation.md) 追索劳动报酬或欠薪争议中，可通过法院等化解单位组织的多元调解处理（叶某、陈某等8人与某家具公司追索劳动报酬纠纷）（2026-11-18（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1173））
+- [lwkb-713](other/lwkb-713-dyjf-137-1201-service-pay-mediation.md) 校外托管机构闭店既有退费争议又有拖欠员工劳务报酬的，可通过一揽子调解同时保护消费者和劳动者（2026-11-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-137-1201））
+- [lwkb-714](other/lwkb-714-dyjf-139-1195-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（周某等8人与某装饰装修公司劳务合同纠纷）（2026-11-20（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1195））
+- [lwkb-715](other/lwkb-715-dyjf-139-1210-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可通过法院等化解单位组织的多元调解处理（王某等3人与某城建公司劳务合同纠纷）（2026-11-23（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1210））
+- [lwkb-716](other/lwkb-716-dyjf-139-1216-service-pay-mediation.md) 拖欠劳务报酬或农民工欠薪时，可依托综治中心统筹各部门调解（姚某等14人与采某、孔某劳务合同纠纷）（2026-11-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-139-1216））
+- [lwkb-717](other/lwkb-717-dyjf-490-1215-wage-mediation.md) 公司经营困难欠薪时，可通过最高法与人社部、全总“总对总”在线诉调对接，在护企与保工资之间促成兑现（2026-11-24（多元解纷案例库入库日期）；官方发布时未公布法院案号（多元解纷案例库仅载明入库编号 D2026-161-1-490-1215））
+- [lwkb-718](other/lwkb-718-lc26-01-training-service-period-penalty.md) 违反规培协议服务期约定离职的，应支付违约金，但培训期间的基本工资和社保费用不应返还（2026-08-27；官方发布时未公布案号）
+- [lwkb-719](other/lwkb-719-lc26-02-unfair-work-injury-settlement-revoked.md) 工伤私了协议赔偿明显过低构成显失公平的，依法可以撤销并补足法定待遇（2026-08-27；官方发布时未公布案号）
+- [lwkb-720](other/lwkb-720-lc26-03-dispatch-work-injury-liability.md) 劳务派遣单位与用工单位内部约定排除工伤责任的，不能对抗受伤劳动者（2026-08-27；官方发布时未公布法院案号；工伤认定文书为东人社工认字〔2024〕62号）
+- [lwkb-721](other/lwkb-721-lc26-04-rural-pension-not-bar-employee-pension-loss.md) 劳动者自行参加农村养老保险，不免除用人单位未缴职工养老保险造成的待遇损失赔偿责任（2026-08-27；官方发布时未公布案号）
+- [lwkb-722](other/lwkb-722-lc26-05-temp-worker-label-cannot-deny-labor-relation.md) 劳动法施行后，用人单位不得以临时工、农民合同工等旧审批制度否定事实劳动关系（2026-08-27；官方发布时未公布案号）
+- [lwkb-723](other/lwkb-723-lc26-06-hospital-caregiver-no-labor-relation.md) 由护士长按病人护理费发报酬的护工，与医院之间并不当然成立劳动关系（2026-08-27；官方发布时未公布案号）
+- [lwkb-724](other/lwkb-724-lc26-07-delivery-rider-labor-relation.md) 平台商贸公司对骑手进行全方位劳动管理的，应当确认劳动关系（2026-08-27；官方发布时未公布案号）
+- [lwkb-727](other/lwkb-727-lc26-10-employer-fine-clause-invalid.md) 规章制度设定罚款条款缺乏法律依据的，对职工的罚款应予返还（2026-08-27；官方发布时未公布案号）
+- [lwkb-728](other/lwkb-728-gz26-01-streamer-agency-contract-labor-relation.md) 网络主播签订经纪合同但接受支配性劳动管理的，应当认定劳动关系（2026-09-11；官方发布时未公布案号）
+- [lwkb-732](other/lwkb-732-gz26-05-conceal-spouse-relation-lawful-dismissal.md) 劳动者知悉并承诺遵守规章制度，却隐瞒应报备的配偶同职关系的，单位据此解除合法（2026-09-11；官方发布时未公布案号）
+- [lwkb-733](other/lwkb-733-gz26-06-teacher-corporal-punishment-lawful-dismissal.md) 幼师体罚幼儿严重违反法律和规章制度的，幼儿园解除劳动合同无需支付赔偿金（2026-09-11；官方发布时未公布案号）
+- [lwkb-735](other/lwkb-735-gz26-08-overage-worker-work-injury.md) 超龄劳动者被依法认定工伤的，用人单位不能以仅成立劳务关系为由拒绝参照工伤保险待遇支付（2026-09-11；官方发布时未公布案号）
+- [lwkb-737](other/lwkb-737-gz26-10-model-mediation-wage-arrears.md) 涉众型欠薪纠纷可通过示范调解机制一揽子实质化解（2026-09-11；官方发布时未公布案号）
+- [lwkb-738](other/lwkb-738-sx26-01-union-hotline-migrant-wages.md) 工会依托12351热线介入协调，可助力农民工追回被拖欠工资（2026-05-15；官方发布时未公布案号）
+- [lwkb-741](other/lwkb-741-sx26-04-unused-annual-leave-pay.md) 用人单位未安排年休假，不能以劳动者未主动申请为由拒绝支付应休未休年休假工资（2026-05-15；官方发布时未公布案号）
+- [lwkb-742](other/lwkb-742-sx26-05-fake-cooperation-delivery-rider.md) 外卖骑手签订合作协议但接受排班、考勤和业务考核的，应认定存在劳动关系（2026-05-15；官方发布时未公布案号）
+- [lwkb-745](other/lwkb-745-sx26-08-fake-labor-relation-work-injury-insurance-void.md) 通过虚构劳动关系委托代缴工伤保险的合同无效，双方对无法享受待遇的后果按过错担责（2026-05-15；官方发布时未公布案号）
+- [lwkb-747](other/lwkb-747-sax24-01-heir-may-claim-work-injury-benefits.md) 劳动者因工致残后死亡的，其继承人有权就应享工伤保险待遇申请劳动仲裁（2025-01-10；官方发布时未公布案号）
+- [lwkb-749](other/lwkb-749-sax24-03-onboarding-training-no-penalty.md) 入职常规职业培训不得约定服务期和违约金（2025-01-10；官方发布时未公布案号）
+- [lwkb-751](other/lwkb-751-sax24-05-courier-contract-in-substance-labor-relation.md) 快递员签订名为承揽合同的协议，仍应结合用工管理事实审查是否存在劳动关系（2025-01-10；官方发布时未公布案号）
+- [lwkb-752](other/lwkb-752-by26-01-arbitration-claim-scope-separate-case.md) 劳动者当庭增加的超仲裁请求部分应另案处理，不能在本案一并裁决（2026-06-30；官方发布时案号作隐名处理（穗云劳人仲案〔2024〕XXX号））
+- [lwkb-753](other/lwkb-753-by26-02-contract-title-not-decisive.md) 合同性质不能单凭合同名称认定，名为合作合同但仅提供劳动的可按劳动合同处理（2026-06-30；官方发布时案号作隐名处理（穗云劳人仲案〔2024〕XXX号））
+- [lwkb-756](other/lwkb-756-by26-05-livestreamer-labor-management.md) 新业态劳动者被单位直接管理的，不能仅以《劳务协议》否定劳动关系（2026-06-30；官方发布时案号作隐名处理（穗云劳人仲案〔2024〕XXX号））
+- [lwkb-757](other/lwkb-757-by26-06-wage-payment-burden-and-work-injury.md) 用人单位对工资支付承担举证责任，未参保发生工伤的应按法定项目支付工伤保险待遇（2026-06-30；官方发布时案号作隐名处理（穗云劳人仲案〔2025〕XXX号））
+- [lwkb-758](other/lwkb-758-spp24-01-xie-refusal-to-pay-wages-crime.md) 包工头收取全部工程款后逃匿拒付农民工工资的，应依法追究刑事责任并可促成总承包方先行垫付（2024-04-30；官方发布时未公布案号）
+- [lwkb-759](other/lwkb-759-spp24-02-li-company-deregistered-refusal-to-pay.md) 企业恶意注销后股东仍拒付欠薪的，可依法追究刑事责任，退赃并认罪认罚的可依法从宽（2024-04-30；官方发布时未公布案号）
+- [lwkb-760](other/lwkb-760-spp24-03-theft-triggered-by-wage-arrears.md) 因欠薪实施盗窃的农民工可依法从宽处理，同时应督促工地及时发放包括未涉案工人在内的欠薪（2024-04-30；官方发布时未公布案号）
+- [lwkb-761](other/lwkb-761-spp24-04-work-injury-settlement-protest.md) 工伤补偿协议签订时尚未认定工伤和评残，且数额明显低于法定标准的，劳动者可请求补足差额（2024-04-30；官方发布时未公布案号）
+- [lwkb-762](other/lwkb-762-spp24-05-175-sanitation-workers-supported-litigation.md) 检察机关支持起诉并固定欠薪证据，可帮助大批农民工追回劳动报酬（2024-04-30；官方发布时未公布案号）
+- [lwkb-763](other/lwkb-763-spp24-06-heatstroke-occupational-disease-work-injury.md) 高温作业后发生热射病死亡的，在取得职业病诊断证明后应依法认定工伤（2024-04-30；官方发布时未公布案号）
+- [lwkb-764](other/lwkb-764-spp24-07-work-injury-advance-payment-enforcement.md) 未参保工伤职工符合条件的，社会保险经办机构应依法履行先行支付职责（2024-04-30；官方发布时未公布案号）
+- [lwkb-765](other/lwkb-765-spp-union24-01-shanghai-catering-deregistered.md) 餐饮公司注销后欠薪未执行的，检察机关可一体履职追回全部欠薪并督促重新作出行政处理（2024-05-11；官方发布时未公布案号）
+- [lwkb-766](other/lwkb-766-spp-union24-02-anhui-non-litigation-enforcement.md) 法院对准予强制执行的欠薪案件应当自行立案执行，不能要求人社部门二次申请（2024-05-11；官方发布时未公布案号）
+- [lwkb-767](other/lwkb-767-spp-union24-03-henan-add-shareholders-as-executees.md) 欠薪企业违法注销导致行政处罚无法执行的，可以申请变更股东为被执行人（2024-05-11；官方发布时未公布案号）
+- [lwkb-768](other/lwkb-768-spp-union24-04-hunan-education-company-deregistered.md) 教育培训机构为逃避支付劳动报酬恶意注销的，可变更原股东为被执行人并恢复执行（2024-05-11；官方发布时未公布案号）
+- [lwkb-769](other/lwkb-769-dp26-03-general-contractor-first-pay-migrant-wages.md) 分包单位拖欠农民工工资的，施工总承包单位应先行清偿再依法追偿（2026-06-04；官方发布时未公布案号）
+- [lwkb-771](other/lwkb-771-dp26-05-unsigned-contract-labor-relation-evidence.md) 未订立书面劳动合同的，可依据股东安排工作、代发工资和考勤记录认定劳动关系（2026-09-15；官方发布时未公布案号）
+- [lwkb-772](other/lwkb-772-spc25-wagecrime-01-ren-escape-pay.md) 以逃匿方法逃避支付农民工工资，经责令仍不支付的，构成拒不支付劳动报酬罪（2025-01-22；官方发布时未公布案号）
+- [lwkb-773](other/lwkb-773-spc25-wagecrime-02-company-unit-crime.md) 单位以逃匿方法拒不支付劳动报酬的，可对单位判处罚金并对负责人定罪处刑（2025-01-22；官方发布时未公布案号）
+- [lwkb-774](other/lwkb-774-spc25-wagecrime-03-deng-refuse-execution.md) 转移公司资金逃避执行劳动报酬判决的，可构成拒不执行判决、裁定罪并从重处罚（2025-01-22；官方发布时未公布案号）
+- [lwkb-775](other/lwkb-775-spc25-wagecrime-04-weng-leniency.md) 欠薪人数和数额相对较少且公诉前付清的，可依法免予刑事处罚（2025-01-22；官方发布时未公布案号）
+- [lwkb-776](other/lwkb-776-spc25-wagecrime-05-tourism-company.md) 审理期间足额支付所欠劳动报酬的，可在依法定罪的同时适用缓刑并促进企业恢复经营（2025-01-22；官方发布时未公布案号）
+- [lwkb-778](other/lwkb-778-jm24-02-cannot-waive-social-insurance.md) 用人单位不得通过协商方式免除为劳动者参加社会保险的法定义务（2025-05-08；官方发布时未公布案号）
+- [lwkb-781](other/lwkb-781-jm24-05-disability-employment-allowance-before-retirement.md) 工伤职工在解除劳动关系时尚未达到法定退休年龄的，可获得一次性伤残就业补助金（2025-05-08；官方发布时未公布案号）
+- [lwkb-784](other/lwkb-784-jm24-08-underpaid-work-injury-insurance.md) 用人单位未足额缴纳工伤保险费的，应支付工伤保险待遇差额（2025-05-08；官方发布时未公布案号）
+- [lwkb-785](other/lwkb-785-jm24-09-unfair-work-injury-settlement-revoked.md) 工伤认定和劳动能力鉴定作出前签订且数额明显偏低的工伤赔偿协议，应予撤销（2025-05-08；官方发布时未公布案号）
+- [lwkb-787](other/lwkb-787-sz24-01-coupon-cannot-replace-wage.md) 用人单位“以券抵薪”无效，工龄补贴等工资应当以货币形式支付（2025-04-30；官方发布时未公布案号）
+- [lwkb-788](other/lwkb-788-sz24-02-yuan-refusal-to-pay-wages-crime.md) 以逃匿方式逃避支付劳动报酬，经责令仍拒不支付的，构成拒不支付劳动报酬罪（2025-04-30；官方发布时未公布案号）
+- [lwkb-789](other/lwkb-789-sz24-03-team-building-cannot-offset-annual-leave.md) 用人单位未经劳动者同意，不得以团建活动冲抵年休假（2025-04-30；官方发布时未公布案号）
+- [lwkb-791](other/lwkb-791-sz24-05-occupational-injury-and-labor-relation-choice.md) 新就业形态人员已被确认职业伤害的，若存在支配性劳动管理，仍可确认劳动关系并选择救济途径（2025-04-30；官方发布时未公布案号）
+- [lwkb-792](other/lwkb-792-sz24-06-late-work-injury-application-medical-gap.md) 用人单位未在法定期限申报工伤，应负担因此造成的医疗费差额（2025-04-30；官方发布时未公布案号）
+- [lwkb-794](other/lwkb-794-sz24-08-secret-photography-serious-misconduct.md) 违反规章制度拍摄存储公司商业秘密，属于严重违纪，用人单位可以解除劳动合同（2025-04-30；官方发布时未公布案号）
+- [lwkb-797](other/lwkb-797-sz25-01-fake-labor-relation-for-insurance.md) 为补缴社会保险虚构劳动关系的，依法不应予以确认（2026-08-14；官方发布时未公布案号）
+- [lwkb-798](other/lwkb-798-sz25-02-limitation-defense-must-be-raised-in-arbitration.md) 仲裁时效抗辩应当在仲裁阶段提出，诉讼阶段再提的，法院不予采纳（2026-08-14；官方发布时未公布案号）
+- [lwkb-799](other/lwkb-799-sz25-03-annual-salary-cannot-exclude-annual-leave.md) 员工手册规定年薪制员工不享受年休假的，应认定无效（2026-08-14；官方发布时未公布案号）
+- [lwkb-800](other/lwkb-800-sz25-04-breastfeeding-leave-paid-as-normal-work.md) 女职工哺乳假期间应视同提供劳动并支付工资，不得按比例降薪（2026-08-14；官方发布时未公布案号）
+- [lwkb-801](other/lwkb-801-sz25-05-stop-work-pay-after-retirement-age.md) 劳动者在停工留薪期内达到法定退休年龄的，仍有权主张该期间工资（2026-08-14；官方发布时未公布案号）
+- [lwkb-803](other/lwkb-803-sz25-07-special-benefit-repayment-invalid-penalty.md) 用人单位有权请求返还未履行服务年限对应的特殊待遇，但额外违约金约定无效（2026-08-14；官方发布时未公布案号）
+- [lwkb-805](other/lwkb-805-sz25-09-talent-subsidy-belongs-to-individual.md) 人才补贴资助对象为个人的，用人单位收到后负有向劳动者转交的义务（2026-08-14；官方发布时未公布案号）
+- [lwkb-807](other/lwkb-807-jm25-01-bad-faith-serial-claims-rejected.md) 劳动者“职业碰瓷”式短期入职并批量主张赔偿的，依法不应得到支持（2026-08-12；官方发布时未公布案号）
+- [lwkb-809](other/lwkb-809-dp26-02-annual-leave-pay-base-and-personal-leave.md) 未休年休假工资不得以事假抵扣，计算基数应为剔除加班工资后的月平均工资（2026-04-29；官方发布时未公布案号）
+- [lwkb-810](other/lwkb-810-dp25-02-risk-deposit-illegal.md) 用人单位不得向劳动者收取风险抵押金，离职时应予退还（2025-10-27；官方发布时未公布案号）
+- [lwkb-811](other/lwkb-811-yhls24-01-sanitation-workers-supported-litigation.md) 检法联动支持起诉，可帮助环卫工人确认劳动关系并落实社会保险待遇（2024-12-27；官方发布时未公布案号）
+- [lwkb-812](other/lwkb-812-yhls24-02-disability-allowance-enforcement.md) 法院与工会协同，可督促用人单位持续履行定期支付伤残津贴的义务（2024-12-27；官方发布时未公布案号）
+- [lwkb-814](other/lwkb-814-yhls24-04-radiology-occupational-health-supervision.md) 检察机关可会同工会督促规范小微放射诊疗机构的职业病防治（2024-12-27；官方发布时未公布案号）
+- [lwkb-815](other/lwkb-815-yhls24-05-12368-migrant-cross-region.md) 引入法院12368热线，可助力工会化解农民工异地维权困难（2024-12-27；官方发布时未公布案号）
+- [lwkb-816](other/lwkb-816-yhls24-06-steel-company-social-insurance.md) “一函两书”与司法建议联动，可推动企业系统整改社会保险违法用工问题（2024-12-27；官方发布时未公布案号）
+- [lwkb-818](other/lwkb-818-yhls24-08-auto-repair-occupational-protection.md) 检察公益诉讼与工会监督可督促汽修企业落实职业病防护用品和防治责任（2024-12-27；官方发布时未公布案号）
+- [lwkb-819](other/lwkb-819-yhls24-09-high-temperature-allowance.md) 检察机关可会同工会督促用人单位依法发放高温天气津贴（2024-12-27；官方发布时未公布案号）
+- [lwkb-820](other/lwkb-820-yhls24-10-courier-work-injury-insurance.md) 工会与检察机关协同，可推动基层快递网点依法参加工伤保险（2024-12-27；官方发布时未公布案号）
+- [lwkb-821](other/lwkb-821-gd2025-01-courier-contract-labor.md) 平台服务商与骑手签承揽协议的，仍可据实认定劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-822](other/lwkb-822-gd2025-02-streamer-control-labor.md) 对网络主播工作内容、方式、时间地点实施较强控制管理的，应认定劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-823](other/lwkb-823-gd2025-03-rideshare-autonomy-no-labor.md) 平台服务商与自主运营网约车驾驶员之间，可不构成劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-824](other/lwkb-824-gd2025-04-info-platform-no-labor.md) 仅提供信息匹配、无实质用工管理的平台与接单员，不构成劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-828](other/lwkb-828-gd2025-08-courier-mediation-confirm.md) 新业态纠纷经人民调解达成协议的，可向法院申请司法确认（2025-04-30；官方发布时未公布案号）
+- [lwkb-829](other/lwkb-829-sh260402-annual-leave-floor.md) 企业规章制度规定的年休假天数不得低于法定标准（2026-04-02；官方发布时未公布案号）
+- [lwkb-832](other/lwkb-832-sh260423-frequent-late-dismissal.md) 多次迟到构成严重违纪且制度合法公示的，用人单位可依法解除（2026-04-23；官方发布时未公布案号）
+- [lwkb-837](other/lwkb-837-sh260709-shared-employment-no-labor.md) 共享用工临时派至借入单位的，一般不与借入单位成立劳动关系（2026-07-09；官方发布时未公布案号）
+- [lwkb-838](other/lwkb-838-sh260430-er01-fake-recruit-fraud.md) 以虚假高薪招聘诱签租车合同并扣保证金的，涉嫌合同诈骗（2026-04-30；官方发布时未公布案号）
+- [lwkb-839](other/lwkb-839-sh260430-er02-unlicensed-job-agency.md) 未取得人力资源服务许可证从事职业中介的，依法关闭并处罚（2026-04-30；官方发布时未公布案号）
+- [lwkb-840](other/lwkb-840-sh260430-er03-unlicensed-dispatch.md) 未经许可经营劳务派遣业务的，应责令停止并处罚款（2026-04-30；官方发布时未公布案号）
+- [lwkb-841](other/lwkb-841-sh260507-er04-illegal-recruit-info-wage-hours.md) 招聘信息标注低于最低工资或超长月工时的，应责令改正（2026-05-07；官方发布时未公布案号）
+- [lwkb-842](other/lwkb-842-sh260507-er05-fake-direct-hire-lease.md) 以直招司机为名实为车辆租赁的，构成发布不真实招聘信息（2026-05-07；官方发布时未公布案号）
+- [lwkb-843](other/lwkb-843-sh260507-er06-service-ledger.md) 人力资源服务机构未建立保存服务台账的，应责令改正（2026-05-07；官方发布时未公布案号）
+- [lwkb-844](other/lwkb-844-bj2025-09-foreign-jv-mediation.md) 涉外企业经营困境引发群体性绩效争议，多元调解可助力纾困解纷（2025-12-26；官方发布时未公布案号）
+- [lwkb-846](other/lwkb-846-bj2026-wagecrime-01-shan-escape.md) 欠薪后逃匿拒不支付劳动报酬的，依法追究刑事责任（2026-01-22；官方发布时未公布案号）
+- [lwkb-847](other/lwkb-847-bj2026-wagecrime-02-mu-contractor.md) 挂靠承包后挪用工程款欠薪的，应准确认定欠薪主体并追究刑事责任（2026-01-22；官方发布时未公布案号）
+- [lwkb-848](other/lwkb-848-bj2026-wagecrime-03-peng-nolle-prosequi.md) 起诉前全额支付劳动报酬并获谅解、认罪认罚的，可依法不起诉（2026-01-22；官方发布时未公布案号）
+- [lwkb-849](other/lwkb-849-bj2026-wagecrime-04-chen-no-case.md) 刑事调查阶段主动全额支付农民工工资并获谅解的，可不立案（2026-01-22；官方发布时未公布案号）
+- [lwkb-850](other/lwkb-850-spc25-yhs-01-fake-outsourcing-dispatch.md) 以合作外包为名行劳务派遣之实的，用工单位应与用人单位共同支付欠付工资（2025-12-25；官方发布时未公布案号）
+- [lwkb-852](other/lwkb-852-spc25-yhs-03-courier-algorithm.md) 快递平台算法罚则过重、抽成不透明的，检察建议与工会提示函可推动行业整改（2025-12-25；官方发布时未公布案号）
+- [lwkb-853](other/lwkb-853-spc25-yhs-04-lead-social-insurance.md) 涉铅企业未为符合条件劳动者参保的，检察公益诉讼可督促人社部门落实应保尽保（2025-12-25；官方发布时未公布案号）
+- [lwkb-854](other/lwkb-854-spc25-yhs-05-overage-work-injury.md) 超龄劳动者被认定工伤后，可通过支持起诉和“一函两书”落实工伤保险待遇（2025-12-25；官方发布时未公布案号）
+- [lwkb-855](other/lwkb-855-spc25-yhs-06-promissory-wage-rules.md) 企业期票兑付规则克扣劳动报酬的，司法建议与工会意见书可推动废止违法制度（2025-12-25；官方发布时未公布案号）
+- [lwkb-856](other/lwkb-856-spc25-yhs-07-merger-work-injury.md) 用人单位被吸收合并后，承继单位仍应支付工伤保险待遇（2025-12-25；官方发布时未公布案号）
+- [lwkb-857](other/lwkb-857-spc25-yhs-08-contractor-wage-crime.md) 包工头挪用工程款欠薪后投案并全额退赔的，可依法不起诉，总承包方可先行代偿（2025-12-25；官方发布时未公布案号）
+- [lwkb-858](other/lwkb-858-spc25-yhs-09-shareholder-capital.md) 公司欠薪无力支付的，可督促未实缴股东提前缴纳出资用于清偿农民工工资（2025-12-25；官方发布时未公布案号）
+- [lwkb-859](other/lwkb-859-spc25-yhs-10-social-insurance-arrears.md) 企业长期欠缴社保费的，可通过“工会+法院+检察+N”机制推动补缴和垫付救助（2025-12-25；官方发布时未公布案号）
+- [lwkb-860](other/lwkb-860-spc24-wage-01-rideshare-mediation-union.md) 网约车平台欠薪纠纷可通过调解兑现，并以司法建议和“一函两书”促进行业规范（2024-12-23；官方发布时未公布案号）
+- [lwkb-861](other/lwkb-861-spc24-wage-02-overseas-labor.md) 海外项目承包方自行招用并管理劳动者的，应认定劳动关系并支付拖欠工资（2024-12-23；官方发布时未公布案号）
+- [lwkb-862](other/lwkb-862-spc24-wage-03-anticipatory-breach.md) 约定分期支付欠薪后未付首期并否认付款约定的，劳动者可请求支付全部欠付工资（2024-12-23；官方发布时未公布案号）
+- [lwkb-863](other/lwkb-863-spc24-wage-04-advance-execution.md) 上游拖欠运费导致司机无法获酬的，法院可裁定先予执行以提前救济欠薪（2024-12-23；官方发布时未公布案号）
+- [lwkb-864](other/lwkb-864-spc24-wage-05-additional-execution.md) 群体讨薪执行中可依法追加被执行人，推动欠薪兑现（2024-12-23；官方发布时未公布案号）
+- [lwkb-865](other/lwkb-865-spc24-wage-06-consumption-restriction.md) 依法限制实际控制人高消费，可推动餐饮企业欠薪纠纷实质化解（2024-12-23；官方发布时未公布案号）
+- [lwkb-866](other/lwkb-866-spc24-wage-07-live-seizure.md) 对仍有经营能力的小微企业，可通过“活封”和执行和解以经营收益支付欠薪（2024-12-23；官方发布时未公布案号）
+- [lwkb-867](other/lwkb-867-spc24-wage-08-asset-maximization.md) 查封财产可通过引入承租经营和拍卖变现，最大限度兑付群体工资（2024-12-23；官方发布时未公布案号）
+- [lwkb-868](other/lwkb-868-spc24-wage-09-bankruptcy-priority.md) 小微企业资不抵债时，可通过执破融合优先保障全体劳动者工资债权（2024-12-23；官方发布时未公布案号）
+- [lwkb-869](other/lwkb-869-spc26-service-01-wei-hospital.md) 事业单位工作人员脱产攻读研究生违反服务期约定的，应依法承担违约责任（2026-07-29；官方发布时未公布案号）
+- [lwkb-870](other/lwkb-870-spc26-service-02-yang-college.md) 脱产读博期间仍为单位提供劳动的，可酌减违反服务期约定的违约责任；新用人单位可能连带赔偿（2026-07-29；官方发布时未公布案号）
+- [lwkb-871](other/lwkb-871-zj25-illegal-01-zhongyi-wagecrime.md) 拖欠多名劳动者报酬后逃匿失联的，可构成拒不支付劳动报酬罪（2025-06-19；官方发布时未公布案号）
+- [lwkb-872](other/lwkb-872-zj25-illegal-02-kaimo-blacklist.md) 经责令仍不及时足额支付劳动报酬的，可并处罚款并列入欠薪失信联合惩戒名单（2025-06-19；官方发布时未公布案号）
+- [lwkb-873](other/lwkb-873-zj25-illegal-03-huang-wagecrime.md) 无证工厂经营者逃匿欠薪后归案并在起诉前付清工资的，仍构成犯罪但可适用缓刑（2025-06-19；官方发布时未公布案号）
+- [lwkb-874](other/lwkb-874-ln25-associated-employers-joint-pay.md) 关联企业交替用工拖欠工资的，相关企业应连带承担支付责任（2025-12-12；官方发布时未公布案号）

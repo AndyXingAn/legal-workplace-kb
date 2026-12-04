@@ -12824,5 +12824,457 @@
     "source_url": "https://rsj.beijing.gov.cn/xxgk/tzgg/202601/t20260122_4456493.html",
     "theme": "other",
     "source_type": "北京市高院、市检察院、市公安局、市人社局联合发布的拒不支付劳动报酬犯罪典型案例"
+  },
+  {
+    "id": "lwkb-850",
+    "title": "以合作外包为名行劳务派遣之实的，用工单位应与用人单位共同支付欠付工资",
+    "tags": [
+      "假外包真派遣",
+      "灵活用工",
+      "一函两书",
+      "欠薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "北京市第三中级人民法院；北京市总工会及有关区总工会依协作机制发送提示函",
+    "path": "cases/other/lwkb-850-spc25-yhs-01-fake-outsourcing-dispatch.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-851",
+    "title": "外卖代理商未办工伤、恶劣天气防护和加班报酬的，工会可联合部门督促整改",
+    "tags": [
+      "新业态",
+      "工伤保险",
+      "加班费",
+      "一函两书"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "齐齐哈尔市铁锋区总工会联合区检察院、区人力资源和社会保障局监督整改（官方未公布具体仲裁或审判机关）",
+    "path": "cases/overtime-pay/lwkb-851-spc25-yhs-02-delivery-injury-ot.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "overtime-pay",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-852",
+    "title": "快递平台算法罚则过重、抽成不透明的，检察建议与工会提示函可推动行业整改",
+    "tags": [
+      "新业态",
+      "算法",
+      "快递",
+      "检察建议",
+      "一函两书"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "上海市青浦区人民检察院制发检察建议，区总工会发送提示函，区人力资源和社会保障局依法监管",
+    "path": "cases/other/lwkb-852-spc25-yhs-03-courier-algorithm.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-853",
+    "title": "涉铅企业未为符合条件劳动者参保的，检察公益诉讼可督促人社部门落实应保尽保",
+    "tags": [
+      "职业病",
+      "社会保险",
+      "工伤保险",
+      "一函两书",
+      "公益诉讼"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "江苏省高邮市人民检察院（行政公益诉讼检察建议）；高邮市人力资源和社会保障局落实整改",
+    "path": "cases/other/lwkb-853-spc25-yhs-04-lead-social-insurance.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-854",
+    "title": "超龄劳动者被认定工伤后，可通过支持起诉和“一函两书”落实工伤保险待遇",
+    "tags": [
+      "超龄劳动者",
+      "工伤保险待遇",
+      "支持起诉",
+      "一函两书"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "桐庐县人民法院；桐庐县人民检察院支持起诉；桐庐县总工会发送提示函和意见书",
+    "path": "cases/other/lwkb-854-spc25-yhs-05-overage-work-injury.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-855",
+    "title": "企业期票兑付规则克扣劳动报酬的，司法建议与工会意见书可推动废止违法制度",
+    "tags": [
+      "劳动报酬",
+      "规章制度",
+      "期票",
+      "一函两书"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "山东省济南市中级人民法院；济南市总工会发送《工会劳动法律监督意见书》",
+    "path": "cases/other/lwkb-855-spc25-yhs-06-promissory-wage-rules.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-856",
+    "title": "用人单位被吸收合并后，承继单位仍应支付工伤保险待遇",
+    "tags": [
+      "工伤保险待遇",
+      "公司合并",
+      "一函两书",
+      "调解"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "重庆市石柱土家族自治县人民法院；纠纷经综治中心联合工会调解",
+    "path": "cases/other/lwkb-856-spc25-yhs-07-merger-work-injury.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-857",
+    "title": "包工头挪用工程款欠薪后投案并全额退赔的，可依法不起诉，总承包方可先行代偿",
+    "tags": [
+      "拒不支付劳动报酬",
+      "农民工欠薪",
+      "不起诉",
+      "一函两书"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "四川省广安市广安区人民检察院（不起诉）；广安区总工会、区人力资源和社会保障局协同",
+    "path": "cases/other/lwkb-857-spc25-yhs-08-contractor-wage-crime.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-858",
+    "title": "公司欠薪无力支付的，可督促未实缴股东提前缴纳出资用于清偿农民工工资",
+    "tags": [
+      "农民工欠薪",
+      "股东出资",
+      "强制执行",
+      "一函两书"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "贵州省纳雍县人民法院（强制执行后裁定终结）；纳雍县人民检察院、县总工会、县人社局协同",
+    "path": "cases/other/lwkb-858-spc25-yhs-09-shareholder-capital.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-859",
+    "title": "企业长期欠缴社保费的，可通过“工会+法院+检察+N”机制推动补缴和垫付救助",
+    "tags": [
+      "社会保险",
+      "欠缴社保",
+      "一函两书",
+      "多元治理"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "曲靖市总工会牵头，会同曲靖市人民法院、曲靖市人民检察院等单位协同处置",
+    "path": "cases/other/lwkb-859-spc25-yhs-10-social-insurance-arrears.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/484861.html",
+    "theme": "other",
+    "source_type": "最高人民法院、全国总工会、最高人民检察院联合发布的劳动法律监督“一函两书”典型案例"
+  },
+  {
+    "id": "lwkb-860",
+    "title": "网约车平台欠薪纠纷可通过调解兑现，并以司法建议和“一函两书”促进行业规范",
+    "tags": [
+      "新业态",
+      "网约车",
+      "欠薪",
+      "一函两书",
+      "调解"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "审理法院（官方发布时未公布具体法院名称）；区总工会发送提示函",
+    "path": "cases/other/lwkb-860-spc24-wage-01-rideshare-mediation-union.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-861",
+    "title": "海外项目承包方自行招用并管理劳动者的，应认定劳动关系并支付拖欠工资",
+    "tags": [
+      "海外务工",
+      "确认劳动关系",
+      "欠薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "审理法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-861-spc24-wage-02-overseas-labor.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-862",
+    "title": "约定分期支付欠薪后未付首期并否认付款约定的，劳动者可请求支付全部欠付工资",
+    "tags": [
+      "欠薪",
+      "分期付款",
+      "预期违约"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "审理法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-862-spc24-wage-03-anticipatory-breach.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-863",
+    "title": "上游拖欠运费导致司机无法获酬的，法院可裁定先予执行以提前救济欠薪",
+    "tags": [
+      "欠薪",
+      "先予执行",
+      "货车司机"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "审理法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-863-spc24-wage-04-advance-execution.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-864",
+    "title": "群体讨薪执行中可依法追加被执行人，推动欠薪兑现",
+    "tags": [
+      "欠薪",
+      "执行",
+      "追加被执行人"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "执行法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-864-spc24-wage-05-additional-execution.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-865",
+    "title": "依法限制实际控制人高消费，可推动餐饮企业欠薪纠纷实质化解",
+    "tags": [
+      "欠薪",
+      "执行",
+      "限制高消费"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "执行法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-865-spc24-wage-06-consumption-restriction.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-866",
+    "title": "对仍有经营能力的小微企业，可通过“活封”和执行和解以经营收益支付欠薪",
+    "tags": [
+      "欠薪",
+      "执行和解",
+      "小微企业"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "执行法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-866-spc24-wage-07-live-seizure.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-867",
+    "title": "查封财产可通过引入承租经营和拍卖变现，最大限度兑付群体工资",
+    "tags": [
+      "欠薪",
+      "财产保全",
+      "执行",
+      "再就业"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "执行法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-867-spc24-wage-08-asset-maximization.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-868",
+    "title": "小微企业资不抵债时，可通过执破融合优先保障全体劳动者工资债权",
+    "tags": [
+      "欠薪",
+      "执行转破产",
+      "工资优先"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-23",
+    "court": "执行法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-868-spc24-wage-09-bankruptcy-priority.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/450661.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的涉欠薪纠纷典型案例"
+  },
+  {
+    "id": "lwkb-869",
+    "title": "事业单位工作人员脱产攻读研究生违反服务期约定的，应依法承担违约责任",
+    "tags": [
+      "事业单位",
+      "服务期",
+      "学历教育",
+      "违约金"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-07-29",
+    "court": "审理法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-869-spc26-service-01-wei-hospital.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/507291.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的事业单位工作人员违反服务期约定纠纷典型案例"
+  },
+  {
+    "id": "lwkb-870",
+    "title": "脱产读博期间仍为单位提供劳动的，可酌减违反服务期约定的违约责任；新用人单位可能连带赔偿",
+    "tags": [
+      "事业单位",
+      "服务期",
+      "学历教育",
+      "连带责任"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-07-29",
+    "court": "审理法院（官方发布时未公布具体法院名称）",
+    "path": "cases/other/lwkb-870-spc26-service-02-yang-college.md",
+    "source_url": "https://www.court.gov.cn/zixun/xiangqing/507291.html",
+    "theme": "other",
+    "source_type": "最高人民法院发布的事业单位工作人员违反服务期约定纠纷典型案例"
+  },
+  {
+    "id": "lwkb-871",
+    "title": "拖欠多名劳动者报酬后逃匿失联的，可构成拒不支付劳动报酬罪",
+    "tags": [
+      "拒不支付劳动报酬",
+      "逃匿",
+      "欠薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-06-19",
+    "court": "杭州市临平区人民法院；杭州市临平区人力社保局移送公安机关",
+    "path": "cases/other/lwkb-871-zj25-illegal-01-zhongyi-wagecrime.md",
+    "source_url": "https://rlsbt.zj.gov.cn/art/2025/6/19/art_1229116948_58941755.html",
+    "theme": "other",
+    "source_type": "浙江省人力资源和社会保障厅公布的重大劳动保障违法行为典型案例"
+  },
+  {
+    "id": "lwkb-872",
+    "title": "经责令仍不及时足额支付劳动报酬的，可并处罚款并列入欠薪失信联合惩戒名单",
+    "tags": [
+      "欠薪",
+      "行政处罚",
+      "失信惩戒"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-06-19",
+    "court": "江山市人力资源和社会保障局（行政处罚及列入失信名单）",
+    "path": "cases/other/lwkb-872-zj25-illegal-02-kaimo-blacklist.md",
+    "source_url": "https://rlsbt.zj.gov.cn/art/2025/6/19/art_1229116948_58941755.html",
+    "theme": "other",
+    "source_type": "浙江省人力资源和社会保障厅公布的重大劳动保障违法行为典型案例"
+  },
+  {
+    "id": "lwkb-873",
+    "title": "无证工厂经营者逃匿欠薪后归案并在起诉前付清工资的，仍构成犯罪但可适用缓刑",
+    "tags": [
+      "拒不支付劳动报酬",
+      "逃匿",
+      "缓刑"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-06-19",
+    "court": "湖州市吴兴区人民法院；湖州市吴兴区人力社保局移送公安机关",
+    "path": "cases/other/lwkb-873-zj25-illegal-03-huang-wagecrime.md",
+    "source_url": "https://rlsbt.zj.gov.cn/art/2025/6/19/art_1229116948_58941755.html",
+    "theme": "other",
+    "source_type": "浙江省人力资源和社会保障厅公布的重大劳动保障违法行为典型案例"
+  },
+  {
+    "id": "lwkb-874",
+    "title": "关联企业交替用工拖欠工资的，相关企业应连带承担支付责任",
+    "tags": [
+      "关联企业",
+      "交替用工",
+      "欠薪",
+      "连带责任"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-12",
+    "court": "辽宁省相关劳动人事争议仲裁委员会（官方页面未公布具体机构名称）",
+    "path": "cases/other/lwkb-874-ln25-associated-employers-joint-pay.md",
+    "source_url": "https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/2025121209535014908/index.shtml",
+    "theme": "other",
+    "source_type": "辽宁省人力资源和社会保障厅公布的劳动人事争议典型案例"
+  },
+  {
+    "id": "lwkb-875",
+    "title": "违法解除后单位单方支付赔偿金的，不能据此拒绝劳动者要求继续履行劳动合同",
+    "tags": [
+      "违法解除",
+      "继续履行",
+      "赔偿金",
+      "2N"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-01-13",
+    "court": "辽宁省相关劳动人事争议仲裁委员会（官方页面未公布具体机构名称）",
+    "path": "cases/forced-resignation/lwkb-875-ln26-reinstate-after-illegal-dismissal.md",
+    "source_url": "https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/2026011313595235313/index.shtml",
+    "theme": "forced-resignation",
+    "source_type": "辽宁省人力资源和社会保障厅公布的劳动人事争议典型案例"
+  },
+  {
+    "id": "lwkb-876",
+    "title": "网约货车司机签订车辆管理协议但接受平台派单、考勤和奖惩的，应认定劳动关系",
+    "tags": [
+      "新业态",
+      "网约货车",
+      "确认劳动关系",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-10-22",
+    "court": "辽宁省相关劳动人事争议仲裁委员会（官方页面未公布具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-876-ln25-freight-platform-labor.md",
+    "source_url": "https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/2025102215353010176/index.shtml",
+    "theme": "layoff-compensation",
+    "source_type": "辽宁省人力资源和社会保障厅公布的劳动人事争议典型案例"
   }
 ]
