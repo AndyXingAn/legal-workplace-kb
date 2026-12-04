@@ -7,7 +7,7 @@ import re
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path("/workspace/legal-workplace-kb/tools")))
 from ingest_round2 import (  # noqa: E402
     DATA,
     extract_issue,

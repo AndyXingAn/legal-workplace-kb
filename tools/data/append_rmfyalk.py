@@ -3,7 +3,7 @@
 import json, sys, os
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent / "rmfyalk-labor.jsonl"
+OUT = Path("/workspace/legal-workplace-kb/tools/data/rmfyalk-labor.jsonl")
 KEYS = [
     "title", "court", "case_no", "date", "year", "source_url", "case_type",
     "cause", "keywords", "summary", "issues", "holding", "statutes",
