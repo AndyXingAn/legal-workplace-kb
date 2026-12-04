@@ -1,10 +1,10 @@
 # 案例总目录
 
-本库共收录 **876** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
+本库共收录 **892** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
 
 > 这是普法科普与内容生产用知识库，不是法律意见；覆盖并非全部五年案例。
 
-## 裁员赔偿与经济补偿（149）
+## 裁员赔偿与经济补偿（152）
 
 - [lwkb-012](layoff-compensation/lwkb-012-guiding-180-dismissal-notice-grounds.md) 判断违法解除，以解除通知载明的理由为准，单位不能事后补理由（2022-07-06；（2018）苏0724民初2732号；（2019）苏07民终658号）
 - [lwkb-015](layoff-compensation/lwkb-015-guiding-183-year-end-bonus-after-dismissal.md) 非因劳动者单方过失或主动辞职而离职，符合条件的仍可主张年终奖（2022-07-06；（2018）沪0101民初10726号；（2018）沪02民终11292号）
@@ -155,6 +155,9 @@
 - [lwkb-831](layoff-compensation/lwkb-831-sh260416-medical-subsidy-termination.md) 医疗期满且大部分丧失劳动能力、合同期满终止的，应支付医疗补助费（2026-04-16；官方发布时未公布案号）
 - [lwkb-833](layoff-compensation/lwkb-833-sh260514-paycut-open-ended-renewal.md) 符合订立无固定期限条件时降薪逼拒续订的，构成违法终止（2026-05-14；官方发布时未公布案号）
 - [lwkb-876](layoff-compensation/lwkb-876-ln25-freight-platform-labor.md) 网约货车司机签订车辆管理协议但接受平台派单、考勤和奖惩的，应认定劳动关系（2025-10-22；官方发布时未公布案号）
+- [lwkb-880](layoff-compensation/lwkb-880-wh25-04-age-threshold-dismissal.md) 用人单位不能以不符合场地年龄限制为由解除尚未达退休年龄的劳动合同（2025-04-30；官方发布时未公布案号）
+- [lwkb-883](layoff-compensation/lwkb-883-wh25-07-resign-notice-early-accept.md) 劳动者已提前三十日书面辞职的，用人单位可以在预告期内经其无异议后提前解除（2025-04-30；官方发布时未公布案号）
+- [lwkb-884](layoff-compensation/lwkb-884-wh25-08-absenteeism-flexible-attendance.md) 长期不执行打卡却持续安排工作并支付绩效的，不能事后以旷工为由解除（2025-04-30；官方发布时未公布案号）
 
 ## 变相逼退 / 恶意调岗（27）
 
@@ -196,7 +199,7 @@
 - [lwkb-786](probation/lwkb-786-jm24-10-probation-performance-unlawful-dismissal.md) 用人单位不得在试用期内仅凭单方考评结果随意解除劳动合同（2025-05-08；官方发布时未公布案号）
 - [lwkb-845](probation/lwkb-845-bj2025-10-institution-reform-probation.md) 事业单位改革中不得以缺乏证据的“试用期不胜任”草率解除聘用（2025-12-26；官方发布时未公布案号）
 
-## 加班费取证与工时（25）
+## 加班费取证与工时（26）
 
 - [lwkb-002](overtime-pay/lwkb-002-waiver-of-overtime-pay-void.md) 签订“放弃加班费”“奋斗者计划”协议后，仍可依法主张加班费（2021-08-26；官方发布时未公布案号）
 - [lwkb-003](overtime-pay/lwkb-003-overtime-without-approval-form.md) 公司未走加班审批手续，不等于可以不认定加班事实（2021-08-26；官方发布时未公布案号）
@@ -223,8 +226,9 @@
 - [lwkb-808](overtime-pay/lwkb-808-jm25-02-overtime-approval-not-decisive.md) 用人单位不得以未经内部审批为由否定合理的加班事实（2026-08-12；官方发布时未公布案号）
 - [lwkb-817](overtime-pay/lwkb-817-yhls24-07-overtime-pay-base-supervision.md) 工会劳动法律监督可督促企业依法支付加班工资并规范加班费计算基数（2024-12-27；官方发布时未公布案号）
 - [lwkb-851](overtime-pay/lwkb-851-spc25-yhs-02-delivery-injury-ot.md) 外卖代理商未办工伤、恶劣天气防护和加班报酬的，工会可联合部门督促整改（2025-12-25；官方发布时未公布案号）
+- [lwkb-887](overtime-pay/lwkb-887-ln22-unapproved-irregular-hours.md) 未经人社部门审批，仅在劳动合同中约定不定时工作制的，不能免除休息日加班工资（2022-07-22；官方发布时未公布案号）
 
-## 不签劳动合同的双倍工资（46）
+## 不签劳动合同的双倍工资（47）
 
 - [lwkb-011](unsigned-contract/lwkb-011-guiding-179-cooperation-as-employment.md) 名为“合作经营”、实为劳动管理的，应当认定存在劳动关系（2022-07-06；（2017）京0108民初45496号；（2018）京01民终5911号；（2019）京民申986号）
 - [lwkb-022](unsigned-contract/lwkb-022-guiding-240-ride-hailing-no-employment.md) 代驾平台必要的运营管理和风控，不等于支配性劳动管理（2024-12-24；（2023）京01民终6036号）
@@ -272,8 +276,9 @@
 - [lwkb-804](unsigned-contract/lwkb-804-sz25-08-employee-gross-negligence-no-double-wage.md) 因劳动者重大过失导致未签订劳动合同的，无权主张二倍工资（2026-08-14；官方发布时未公布案号）
 - [lwkb-826](unsigned-contract/lwkb-826-gd2025-06-hengqin-actual-employer.md) 跨境多主体用工应结合实际工作地点、内容和服务对象认定用人单位（2025-04-30；官方发布时未公布案号）
 - [lwkb-836](unsigned-contract/lwkb-836-sh260702-observation-period-double-wage.md) “考察期”不能成为劳动合同到期后不续签书面合同的挡箭牌（2026-07-02；官方发布时未公布案号）
+- [lwkb-889](unsigned-contract/lwkb-889-ln22-deemed-open-ended-no-double-wage.md) 用工满一年已视为订立无固定期限劳动合同的，不能再主张此后未签书面合同的二倍工资（2022-06-29；官方发布时未公布案号）
 
-## 竞业限制（37）
+## 竞业限制（39）
 
 - [lwkb-016](non-compete/lwkb-016-guiding-184-noncompete-period-suspension-void.md) 约定“仲裁诉讼期间不计入竞业限制期限”的条款无效（2022-07-06；（2017）京0108民初45728号；（2018）京01民终5826号）
 - [lwkb-018](non-compete/lwkb-018-guiding-190-competition-not-just-business-scope.md) 判断竞业限制中的竞争关系，不能只看营业执照经营范围是否重合（2022-12-09；（2021）沪0115民初35993号；（2021）沪01民终12282号）
@@ -312,6 +317,8 @@
 - [lwkb-746](non-compete/lwkb-746-sx26-09-improper-noncompete-therapist.md) 普通理疗师未被证明接触商业秘密的，竞业限制条款不发生约束力（2026-05-15；官方发布时未公布案号）
 - [lwkb-795](non-compete/lwkb-795-sz24-09-noncompete-scope-and-competition.md) 竞业限制义务范围应与劳动者接触的商业秘密相适应，不具有竞争关系的不得限制就业（2025-04-30；官方发布时未公布案号）
 - [lwkb-796](non-compete/lwkb-796-sz24-10-noncompete-injunction-defiance-fine.md) 负有竞业限制义务的劳动者拒不履行行为保全裁定的，法院可处以罚款（2025-04-30；官方发布时未公布案号）
+- [lwkb-879](non-compete/lwkb-879-wh25-03-noncompete-damages-range.md) 违反竞业限制的，应停止违约并返还已付补偿，违约金可在约定幅度内酌定（2025-04-30；官方发布时未公布案号）
+- [lwkb-888](non-compete/lwkb-888-ln22-noncompete-unpaid-compensation.md) 用人单位因自身原因超过三个月未支付竞业限制经济补偿的，劳动者此后无需承担违约责任（2022-07-15；官方发布时未公布案号）
 
 ## 职场霸凌与职场性骚扰（9）
 
@@ -325,7 +332,7 @@
 - [lwkb-259](workplace-bullying/lwkb-259-fj23-05-harassment-female-worker-dismissal.md) 男职工在工作场所性骚扰女职工，用人单位是否可根据规章制度解除劳动合同？（2023-07-26；官方发布时未公布案号）
 - [lwkb-309](workplace-bullying/lwkb-309-rmfy-huangmou-harassment-lawful-dismissal.md) 利用从属关系对女职工实施性骚扰并严重违反规章制度的，用人单位有权解除且不必支付赔偿金（2023-12-07；（2023）渝0101民初12337号）
 
-## 其他高频劳动争议（576）
+## 其他高频劳动争议（585）
 
 - [lwkb-014](other/lwkb-014-guiding-182-bonus-approval-duty.md) 奖金条件已成就，单位无正当理由拒绝审批的，仍应按规定发放（2022-07-06；（2018）苏0104民初6032号；（2018）苏01民终10066号）
 - [lwkb-017](other/lwkb-017-guiding-185-regional-employment-discrimination.md) 仅因地域等与工作内在要求无关的因素拒绝录用，构成就业歧视（2022-07-06；（2019）浙0192民初6405号；（2020）浙01民终736号）
@@ -903,3 +910,12 @@
 - [lwkb-872](other/lwkb-872-zj25-illegal-02-kaimo-blacklist.md) 经责令仍不及时足额支付劳动报酬的，可并处罚款并列入欠薪失信联合惩戒名单（2025-06-19；官方发布时未公布案号）
 - [lwkb-873](other/lwkb-873-zj25-illegal-03-huang-wagecrime.md) 无证工厂经营者逃匿欠薪后归案并在起诉前付清工资的，仍构成犯罪但可适用缓刑（2025-06-19；官方发布时未公布案号）
 - [lwkb-874](other/lwkb-874-ln25-associated-employers-joint-pay.md) 关联企业交替用工拖欠工资的，相关企业应连带承担支付责任（2025-12-12；官方发布时未公布案号）
+- [lwkb-877](other/lwkb-877-wh25-01-social-insurance-civil-scope.md) 请求用人单位补缴社会保险费，一般不属于人民法院民事案件受案范围（2025-04-30；官方发布时未公布案号）
+- [lwkb-878](other/lwkb-878-wh25-02-construction-subordination.md) 建设领域仅凭农民工工资专户领薪，不能直接认定与施工单位存在劳动关系（2025-04-30；官方发布时未公布案号）
+- [lwkb-881](other/lwkb-881-wh25-05-fake-outsourcing-dispatch.md) 未解除劳动合同即轮流外包、派遣发薪且无人缴社保的，原用人单位仍应担责（2025-04-30；官方发布时未公布案号）
+- [lwkb-882](other/lwkb-882-wh25-06-late-early-not-annual-leave.md) 迟到早退未扣工资，不能直接用来抵扣劳动者应休未休的年休假（2025-04-30；官方发布时未公布案号）
+- [lwkb-885](other/lwkb-885-wh25-09-part-time-work-injury.md) 非全日制用工因工负伤的，用人单位未参保仍应支付工伤保险待遇（2025-04-30；官方发布时未公布案号）
+- [lwkb-886](other/lwkb-886-ln22-offpost-entrepreneur-dismissal.md) 事业单位科研人员离岗创业期间受开除处分的，原单位应当解除聘用合同（2022-08-26；官方发布时未公布案号）
+- [lwkb-890](other/lwkb-890-ln22-fake-diploma-invalid-contract.md) 应聘时提供与岗位直接相关的虚假学历的，劳动合同无效，用人单位可依法解除（2022-06-29；官方发布时未公布案号）
+- [lwkb-891](other/lwkb-891-ln22-eleme-team-rider-labor.md) 使用平台团队版、接受站点排班派单和扣款管理的外卖骑手，应认定存在劳动关系（2022-06-07；官方发布时未公布案号）
+- [lwkb-892](other/lwkb-892-ln22-courier-third-party-app-labor.md) 通过第三方平台结算报酬的快递员，仍应依用工事实认定与实际用工站点存在劳动关系（2022-05-26；官方发布时未公布案号）
