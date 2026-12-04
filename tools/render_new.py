@@ -29,7 +29,7 @@ THEME_CN = {
     "other": "其他高频劳动争议",
 }
 
-VERIFY_DATE = "2026-12-03（美国东部时间）"
+VERIFY_DATE = "2026-12-04（美国东部时间）"
 
 
 def md_list(items):
