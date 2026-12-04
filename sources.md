@@ -259,6 +259,29 @@
 - 辽宁厅典型案例栏目中部分篇目标题类似国家层面已公布专集，本批仅收入已打开且与已库明显不同案的 3 则；其余待逐篇打开比对后再决定。
 
 
+### 2.16 第十二批扩收（2026-12-04，lwkb-877 至 lwkb-892，共 16 条）
+
+本批在不改写 lwkb-001 至 lwkb-876 的前提下，从可打开的官方全文新增 16 条。结构化数据见 `tools/data/38-round12.json`，采集说明见 `tools/data/build_38.py`，原文摘录见 `tools/data/raw-round12/`。
+
+本批新增来源：
+
+- 威海市中级人民法院、威海市人力资源和社会保障局联合发布劳动争议典型案例 9 则全文，山东法院网威海中院频道 2025-04-30：https://www.sdcourt.gov.cn/whzy/xwzx52/xwzx521/38790768/index.html （lwkb-877 至 lwkb-885）。该页完整展示案例一至案例九，未见案例十全文，未补写。
+- 辽宁省人力资源和社会保障厅调解仲裁典型案例栏目，经与已入库国家及地方专集逐篇比对后新收 7 则全文：（1）离岗创业期间开除处分（2022-08-26）https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/A27F23E96CFA4B1FA2E7AA8BAF6354D6/index.shtml ；（2）自行约定不定时工作制未经审批（2022-07-22）https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/9BAFB01526E54E4CBB50CB44D94DA422/index.shtml ；（3）未支付竞业限制经济补偿（2022-07-15）https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/2EC292C63B3F45188D8F6B296524184F/index.shtml ；（4）视为订立无固定期限劳动合同后的二倍工资（2022-06-29）https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/472D84E51E74483B92339D27EEB7A44B/index.shtml ；（5）提供虚假学历证书（2022-06-29）https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/757E6281ADC04A6B92AA6A8D01976BB9/index.shtml ；（6）外卖送餐员从属性审查（2022-06-07）https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/82446ED900F349C7AE5F39C58F0D3A13/index.shtml ；（7）快递小哥与实际用工站点劳动关系（2022-05-26）https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/7E0378597F96466EAE6AC7731D318761/index.shtml （lwkb-886 至 lwkb-892）。栏目目录见 https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/index.shtml ，第 2 页见 https://rst.ln.gov.cn/rst/ztzl/lnsldrszydjzc/dxal/b3560da2-2.shtml 。
+
+本批跳过 / 未入库：
+
+- 辽宁厅栏目中与人社部、最高人民法院联合发布典型案例事实明显同一的篇目全部跳过，包括网约货车司机、众包骑手、劳务公司招用配送员、注册个体工商户后再签合作协议、网络主播、网约家政、怀孕调岗降薪、停工留薪期延长、自行承担社保费、病亡遗属抚恤金、主体不适格竞业限制、放弃加班费协议、未走加班审批、名为合作经营等，对应已入库 lwkb-002、lwkb-003、lwkb-011、lwkb-023 至 lwkb-028、lwkb-035 至 lwkb-039 等；关联企业交替用工、违法解除后请求继续履行、网约货车司机辽宁厅转载页已在第十一批入库为 lwkb-874 至 lwkb-876。
+- 河南郑州人社网 2026-05-20 转载的河南省高院、省人社厅《关于印发劳动人事争议典型案例的通知》https://zzrs.zhengzhou.gov.cn/jdal/10059149.jhtml 及济源中院转载页，已入库为 lwkb-237 至 lwkb-244，跳过。
+- 枣庄市人社局转载的山东省 2025 年度劳动人事争议十大典型案例 http://zzhrss.zaozhuang.gov.cn/ztzl/djzc/alzd/202605/t20260514_2283376.html 已入库为 lwkb-332 起对应专集，跳过。省法院、省人社厅 2026-04-29 新闻发布会页面仍无十则全文。
+- 山西高院、省人社厅、省总工会 2026 年九则（运城长安网转载）已入库为 lwkb-738 至 lwkb-746。
+- 天津 2026 年 10 件：中国就业网仍为综述；https://hrss.tj.gov.cn/ 本轮未能打开可核验的通知或附件 PDF。
+- 甘肃十大 https://www.chinagscourt.gov.cn/Show/98661 仍主要是标题+要旨，除已入樊某案（lwkb-292）外其余九则仍缺基本案情。
+- 深圳大鹏新区 2026 年第 7 期（总第 9 期）详情页本轮 curl / Python requests 仍无法稳定打开。
+- 浙江高院劳动人事争议典型案例专集、安徽裁审专集、西安中院、东营区法院、福建人社旧专集、长沙岳麓、广州番禺/荔湾/增城、湖北高院官网 hbfy.gov.cn“十大”原页、荆门各则正文、江门 2025 其余 8 则、北京“怀孕女职工调岗外地”正文页，本轮仍失败或无案情全文。
+- 成都中院与市人社局 2025 年新就业形态十大：目前仅见四川长安网等政法网转载，本轮未打开成都中院或成都市人社局官网全文页，未入库。
+- 威海专集未见案例十全文，未补写。
+
+
 ## 3. 后续补充方法（建议的下一批）
 
 1. **继续在已登录的人民法院案例库中按案由系统检索**，补收近五年劳动合同、竞业限制、社会保险、工伤待遇、追索劳动报酬等参考案例，并与已有案号、指导性案例去重。劳动争议单项案由的近五年公开篇目不足以填满与 1000 条的差距，需要扩大案由范围，但仍不得编造。

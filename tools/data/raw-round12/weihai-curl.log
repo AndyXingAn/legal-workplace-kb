@@ -1,0 +1,20 @@
+* Host www.sdcourt.gov.cn:80 was resolved.
+* IPv6: (none)
+* IPv4: 198.18.0.1
+*   Trying 198.18.0.1:80...
+* Connected to www.sdcourt.gov.cn (198.18.0.1) port 80
+* using HTTP/1.x
+> GET /whzy/xwzx52/xwzx521/38790768/index.html HTTP/1.1
+> Host: www.sdcourt.gov.cn
+> User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+> Accept: */*
+> 
+* Request completely sent off
+< HTTP/1.1 500 Internal Server Error
+< Server: Pingora
+< Date: Fri, 04 Dec 2026 06:41:07 GMT
+< Content-Length: 0
+< Cache-Control: private, no-store
+< Connection: close
+< 
+* shutting down connection #0
