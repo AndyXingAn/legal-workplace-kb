@@ -333,6 +333,35 @@
 - 青岛 2018 末位淘汰旧案超出近五年发布窗口，未收。
 
 
+### 2.19 第十五批扩收（2026-12-05，lwkb-922 至 lwkb-932，共 11 条）
+
+本批在不改写 lwkb-001 至 lwkb-921 的前提下新增 11 条。结构化数据见 `tools/data/41-round15.json`（及 `41b-round15.json`），原文见 `tools/data/raw-round15/`。
+
+本批新增来源：
+
+- 江苏法院网（江苏省高级人民法院主办）刊载的地方法院劳动争议典型裁判案例 10 则：
+  - https://www.jsfy.gov.cn/article/106727.html （lwkb-922，在校生劳动关系/二倍工资）
+  - https://www.jsfy.gov.cn/article/108176.html （lwkb-923，续签同薪单休）
+  - https://www.jsfy.gov.cn/article/107374.html （lwkb-924，恶意擅自加班）
+  - https://www.jsfy.gov.cn/article/106170.html （lwkb-925，远程客服加班）
+  - https://www.jsfy.gov.cn/article/107587.html （lwkb-926，涨薪续签僵局二倍工资）
+  - https://www.jsfy.gov.cn/article/102649.html （lwkb-927，哺乳期辞退）
+  - https://www.jsfy.gov.cn/article/107431.html （lwkb-928，竞业限制补偿）
+  - https://www.jsfy.gov.cn/article/98512.html （lwkb-929，职场性骚扰）
+  - https://www.jsfy.gov.cn/article/97700.html （lwkb-930，职场性骚扰）
+  - https://www.jsfy.gov.cn/article/104082.html （lwkb-931，试用期考核解除）
+- 上海市人社局官网维权栏目 PDF 1 则：https://rsj.sh.gov.cn/dzb/rsj/2026-01-22/pdf/02.pdf （lwkb-932，第三方项目结束与客观情况重大变化）
+
+本批跳过 / 未入库：
+
+- 江苏法院网“抓阄解除”案（https://www.jsfy.gov.cn/article/106276.html）与已入库人民法院案例库要旨条 lwkb-298 事实类型高度同构，为避免明显同案冲数，跳过。
+- 苏州 2025 年度十大（苏州中院页）已在 lwkb-797 至 lwkb-806，整批跳过。
+- 沈阳市人社局转载的劳动人事争议典型案例 1–5 则为国家人社部/最高法第四批专集翻印，已在库，跳过。
+- 大鹏第 7 期（总第 9 期）目录可见（2026-11-25），详情 post URL 仍未定位；直连仍 TLS/500 失败。
+- 天津 2026“十件”在 hrss.tj.gov.cn 仍未找到对应通知/PDF；仅见已入库的 2025-04-30 五则及行政执法指导案例页（本轮 403）。
+- 甘肃其余 9 则、浙江高院劳动专集、安徽裁审、西安、东营、福建人社、长沙岳麓、广州番禺/荔湾/增城、江门 2025 其余 8 则、荆门逐案全文、湖北高院十大原页、成都新就业形态官方原页，本轮仍打不开或缺逐案全文。
+
+
 ## 3. 后续补充方法（建议的下一批）
 
 1. **继续在已登录的人民法院案例库中按案由系统检索**，补收近五年劳动合同、竞业限制、社会保险、工伤待遇、追索劳动报酬等参考案例，并与已有案号、指导性案例去重。劳动争议单项案由的近五年公开篇目不足以填满与 1000 条的差距，需要扩大案由范围，但仍不得编造。
