@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="initial-scale=0.7,width=device-width,user-scalable=no">
+    <link rel="icon" href="../../resources/images/favicon.png" type="image/png">
+
+    <title>人力资源社会保障</title>
+
+    <link rel="stylesheet" href="../../resources/css/all.css">
+    <link rel="stylesheet" href="../../resources/css/iconfont.css" type="text/css">
+    <link rel="stylesheet" href="../../resources/css/common.css" type="text/css">
+    <!--引入滚动条插件css-->
+    <link rel="stylesheet" href="../../resources/css/jquery.mCustomScrollbar.css">
+    <!--引入日历插件css-->
+    <link rel="stylesheet" href="../../resources/css/jedate.css" type="text/css">
+    <!--轮播图-->
+    <link rel="stylesheet" href="../../resources/css/superSlide.css" type="text/css">
+    <link rel="stylesheet" href="../../resources/css/swiper-bundle.min.css">
+    <!--style-->
+    <link rel="stylesheet" href="../../resources/css/style.css" type="text/css">
+    <script type="text/javascript" src="../../resources/js/jweixin-1.2.0.js" charset="utf-8"></script>
+    <style type="text/css">
+        .up_news {
+            padding: 5px 15px;
+            background: #474747;
+            font-size: 18px;
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            cursor: pointer;
+        }
+
+        .next_news {
+            padding: 5px 15px;
+            background: #474747;
+            font-size: 18px;
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            cursor: pointer;
+        }
+
+        .up_news:hover {
+            text-decoration: none;
+            color: #fff
+        }
+
+        .next_news:hover {
+            text-decoration: none;
+            color: #fff
+        }
+
+        .back_index {
+            padding: 5px 15px;
+            background: #474747;
+            font-size: 18px;
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            cursor: pointer;
+        }
+
+        .back_index:hover {
+            text-decoration: none;
+            color: #fff
+        }
+
+        .dialog_header1 {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            left: 0;
+            top: 0;
+            display: none;
+            z-index: -1;
+        }
+
+        .dialog_inner1 {
+            width: 357px;
+            height: 360px;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: #fff;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .close_dialog1 {
+            width: 264px;
+            height: 50px;
+            font-size: 20px;
+            color: #fff;
+            line-height: 50px;
+            background-color: #1B5FA6;
+            border-radius: 25px;
+            display: inline-block;
+            margin-top: 40px;
+            cursor: pointer;
+        }
+
+        .article-cont p img {
+            max-width: 100%;
+        }
+
+        .hotspot {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            z-index: 100;
+            text-decoration: none;
+        }
+        .hotspot:hover {
+            opacity: 0.3;
+            background: rgba(0, 128, 255, 0.3);
+        }
+
+        @media screen and (max-width:767px) {
+            .container-left .main .toolbar {
+                right: revert-layer;
+                z-index: 999 !important;
+            }
+
+            .container-left .main .toolbar .date .hover-list {
+                left: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 是否有上/下一期 -->
+    <input type="" name="" value="1" hidden="" class="havpre">
+    <input type="" name="" value="1" hidden="" class="havnext">
+    <!-- 是否有上/下一版 -->
+    <input type="" name="" value="1" hidden="" class="havpre1">
+    <input type="" name="" value="1" hidden="" class="havnext1">
+
+    <div class="container">
+        <div class="dialog_header1">
+            <div class="dialog_inner1">
+                <p style="color: #141414;font-size: 24px;margin-top: 50px;">这已经是最后一期了哦！</p>
+                <img src="../../resources/images/gt.png" style="width: 168px;margin-top: 40px;">
+                <span class="close_dialog1">我知道了</span>
+            </div>
+        </div>
+
+        <div class="container-left">
+
+            <div style="position: absolute;left: 54.15%;top: 50px;width: 400px;display: inline-block;z-index: 10">
+                <span style="display: inline-block; margin-right: 20px"">
+                    <a href=" ../../index.html" class="back_index">首页</a>
+                </span>
+                <span style="display: inline-block;">
+                    <a class="up_news">上一期</a>
+                </span>
+                <span style="display: inline-block;margin-top: 20px;margin-left: 20px">
+                    <a class="next_news">下一期</a>
+                </span>
+            </div>
+            <div class="triangle-part"></div>
+            <!--左边主体-->
+            <div class="main-box">
+                <div class="main clx">
+                    <div class="width_full">
+                        <div class="main-left ">
+
+                            <!-- 版面图片 -->
+                            <img src="../images/02.jpg" border="0" usemap="#PagetupMap" id="map">
+
+                            <!-- 跳转文章样例 -->
+                            <a class="hotspot" href="./02-01.html" style="clip-path: polygon(24px 76px,301px 76px,301px 460px,24px 460px,24px 76px,301px 74px,481px 74px,481px 403px,301px 403px,301px 74px);"></a>
+<a class="hotspot" href="./02-02.html" style="clip-path: polygon(26px 465px,301px 465px,301px 741px,26px 741px);"></a>
+<a class="hotspot" href="./02-03.html" style="clip-path: polygon(307px 409px,481px 409px,481px 736px,307px 736px);"></a>
+
+
+                        </div>
+                        <div class="main-right relative" style="width: 528px;margin-left: 25px;">
+                            <img class="absolute_full" src="../../resources/images/img-3.jpg" id="main-right"
+                                style="display: none;">
+                            <div class="absolute_full review_box mCustomScrollbar _mCS_2 mCS-autoHide" id="review_box"
+                                style="display: block; overflow: visible;">
+                                <div id="mCSB_2" class="mCustomScrollBox mCS-minimal mCSB_vertical mCSB_outside"
+                                    tabindex="0" style="max-height: none;">
+                                    <div id="mCSB_2_container" class="mCSB_container"
+                                        style="position:relative; top:0; left:0;" dir="ltr">
+                                        <div class="review_header">
+
+                                            <!-- 当前版次信息 -->
+                                            <div class="edit">第二版：维权</div>
+
+                                            <div class="logo"><img src="../../resources/images/header.png"
+                                                    style="width: 100%;" /></div>
+
+                                            <!-- 当前版次日期 -->
+                                            <div class="time">2026年10月22日</div>
+
+                                        </div>
+                                        <div class='video_inner'
+                                            style="width: 100%;padding-top:10px;display:none;position: relative">
+                                            <span class="close_video"
+                                                style="position: absolute;right: 10px;top:15px;color:#fff;z-index:2;cursor: pointer">关闭</span>
+                                            <video src="" controls="controls" autoplay loop
+                                                style="width: 100%;border-radius: 6px;position: relative;z-index:1"></video>
+                                        </div>
+                                        <div class="cont">
+                                            <div class="title">
+                                                <p></p>
+                                                <!-- 上标题填入h2 -->
+                                                <h2>案例分析</h2>
+                                                <p></p>
+                                                <p></p>
+                                                <!-- 标题填入h1 -->
+                                               <h1>工资支付别大意，特殊情况要合规</h1>
+                                                <p></p>
+                                                <!-- 下标题填入h3 -->
+                                                <h3></h3>
+                                                <p></p>
+                                                <p></p>
+
+                                                <div
+                                                    style="display: flex;align-items: center;justify-content: center;gap:20px">
+                                                </div>
+
+                                            </div>
+
+                                            <div class="article-detail">
+                                                <div class="article-tit">
+                                                </div>
+                                                <div class="article-cont" style="text-align: justify;">
+
+                                                    <p align="center"><img style="width: 500px; height: auto; margin-bottom: 8px;" src="../images/f0134566c1247954169ae10177bd3111.jpg" width="300" border="0" /></p>
+<p>1 &ldquo;三期&rdquo;女职工工资如何支付？</p>
+<p>案例回放</p>
+<p>李某于2023年10月入职某网络科技有限公司工作，双方签订为期三年的劳动合同，约定李某月工资由底薪6000元、绩效工资4000元构成。在劳动合同履行中，绩效工资每月固定发放。2025年2月，李某经检查确诊怀孕。公司以其工作量不饱和、工作任务减少为由，直接取消她每月绩效工资。李某不服，申请劳动仲裁，要求公司支付2025年2月至4月期间的工资差额共计12000元。庭审中，公司辩称，绩效工资与员工工作量、工作产出直接挂钩，李某怀孕后工作量减少，产出降低，取消绩效工资，并无不当，不同意补发工资差额。</p>
+<p>案例分析</p>
+<p>根据《女职工劳动保护特别规定》规定，用人单位不得因女职工怀孕、生育、哺乳而降低其工资、予以辞退、与其解除劳动或者聘用合同。由此可见，法律对女职工孕期、产期、哺乳期实行特殊倾斜保护，其核心原则就是&ldquo;三期&rdquo;期间工资待遇保持稳定、不得无故降低。在工资构成中，劳动合同对底薪、固定绩效、岗位津贴等待遇进行明确约定，且按月固定发放的，就属于法定工资组成部分，不属于可随意调整的福利或浮动奖金。企业不得以工作量减少、业绩变动、岗位调整等为由，变相扣减、停发、取消&ldquo;三期&rdquo;女职工工资待遇，此类操作本质上属于违法降薪，企业将面临补足工资差额、支付赔偿金等法律后果。</p>
+<p>回到案件中，李某处于孕期，依法受特殊保护。公司以其&ldquo;工作量不饱和&rdquo;等为由取消绩效工资，实质上降低了其工资待遇，违反了上述法律规定。同时，根据双方劳动合同的约定以及此前实际履行情况，绩效工资属于固定工资组成部分，且之前一直都是固定发放，并非与工作量挂钩的浮动奖金。因此，公司不能以李某怀孕后工作量减少等为由随意取消。仲裁委员会依法作出裁决，支持李某的仲裁请求。</p>
+<p>企业必须严守&ldquo;三期&rdquo;女职工不降薪的法律红线，彻底摒弃&ldquo;怀孕就降薪&rdquo;的错误认识，规范内部绩效考核制度，杜绝针对&ldquo;三期&rdquo;女职工的歧视性考核等。同时，企业确需调整&ldquo;三期&rdquo;女职工工作内容或工作量的，应当与女职工进行充分协商，征得其同意，但不得通过调整岗位、扣减绩效等方式变相降薪，否则要承担相应法律责任。</p>
+<p>2 带薪年休假工资如何支付？</p>
+<p>案例回放</p>
+<p>王某于2024年1月入职某物流公司工作，双方签订为期三年的劳动合同，约定王某月工资包含基本工资6000元、各类固定补贴500元、全勤奖500元。2025年2月王某向公司申请休2天带薪年休假，但公司以王某当月存在休假记录、未实现满勤为由，扣除其当月500元全勤奖。王某当即向公司提出异议，但公司不予理睬。2025年3月，王某再次申请2天年休假，公司依旧扣除当月500元全勤奖。之后王某提起劳动仲裁申请，要求公司补发2025年2月、3月被扣除的全勤奖合计1000元。庭审中，公司辩称，全勤奖的发放前提为员工当月无任何缺勤、无任何休假，王某休年假即不属于满勤，扣除全勤奖符合公司考勤制度，不存在违法扣薪行为，因此不同意王某的仲裁请求。</p>
+<p>案例分析</p>
+<p>依据《职工带薪年休假条例》规定，职工连续工作满一年以上，依法享有带薪年休假权利。由此可知，带薪年休假属于法定带薪、视同出勤的法定假期，其核心立法精神是保障职工休息休假权利，同时兼顾职工薪资权益不受休假影响。法律还明确规定，职工在年休假期间享受与正常工作期间相同的工资收入。因此，职工休年休假期间，正常出勤发放的基本工资、固定补贴、全勤奖等应当全额发放，不得以任何理由扣减。全勤奖的本质是对员工整月无缺勤、无迟到早退等情况的奖励，而员工休年假是依法行使法定权利，不属于事假、病假、无故缺勤，不会产生缺勤考勤记录，更不应当被扣除全勤奖等固定薪资待遇。</p>
+<p>回到案件中，王某依法享有带薪年休假权利，其在2025年2月和3月分别休2天年休假，属于法定视同出勤情形。公司以&ldquo;未实现满勤&rdquo;为由两次扣除王某全勤奖的行为，不符合法律上述规定。经仲裁庭依法释明后，公司与王某达成调解，补发王某工资差额1000元。</p>
+<p>企业在带薪年休假管理中，应当建立合法合规的考勤、薪资核算体系，牢固树立&ldquo;年假视同正常出勤&rdquo;的管理理念，严禁以休年假为由扣除全勤奖、固定补贴等薪资待遇。人事部门在日常核算薪资、统计考勤时，也要精准区分法定带薪假期与事假、病假，杜绝错误核算、违规扣薪，通过规范日常管理，减少争议发生。</p>
+<p>特殊情形下的工资支付，是企业用工合规管理的重点内容，也是劳动争议案件的高发地带。病假工资核算错误、&ldquo;三期&rdquo;女职工变相降薪、年休假违规扣薪等问题，大多源于企业制度不完善、法律认知不足、管理操作不规范，极易引发纠纷，使企业承担工资补发等法律责任。为防范风险，企业应建立常态化合规自查机制，及时修订与法律相悖的内部制度；加强人事管理人员法律培训，精准掌握病假、&ldquo;三期&rdquo;、年休假等特殊情形的工资计发规定；严格规范工资核算流程，杜绝随意扣薪、变相降薪，并妥善留存考勤、休假审批、薪资发放等材料。唯有坚守法律底线，尊重劳动者合法权益，才能从源头减少劳动纠纷，实现企业平稳、健康、长效发展。</p>
+<p><strong>（高燕）</strong></p>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="mCSB_2_scrollbar_vertical"
+                            class="mCSB_scrollTools mCSB_2_scrollbar mCS-minimal mCSB_scrollTools_vertical"
+                            style="display: block;">
+                            <div class="mCSB_draggerContainer">
+                                <div id="mCSB_2_dragger_vertical" class="mCSB_dragger"
+                                    style="position: absolute; min-height: 50px; display: block; height: 489px; max-height: 710px; top: 0px;">
+                                    <div class="mCSB_dragger_bar" style="line-height: 50px;"></div>
+                                </div>
+                                <div class="mCSB_draggerRail"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--右侧工具栏-->
+                    <div class="toolbar">
+                        <ul>
+                            <li class="toolbar-item transition_4 date">
+                                <i class="fa fa-calendar-alt"></i>
+                                <div class="hover-list transition_4">
+
+                                    <!-- 日历显示日期 -->
+                                    <input class="date_input jedate3097" style="display: none;" value="2026-10-22">
+
+                                    <div class="discls">
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="toolbar-item transition_4 up_news1" onclick="">
+                                上<br>一<br>版<br></li>
+                            <li class="toolbar-item transition_4 next_news1" onclick="">
+                                下<br>一<br>版<br></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-right no_login">
+            <div class="logo-box">
+                <a><img src="../../resources/images/header.png" width="200" height="60"></a>
+            </div>
+
+            <!--下拉菜单-->
+            <div class="dorpmenu">
+                <div class="subnav font_0 line_height_1">
+                    <a class='tab_item' index='0' href="#"><i class="fa fa-bars"></i><span>版面导航</span></a>
+                    <a class='tab_item' index='1' href="#"><i class="fa fa-search"></i><span>文章查询</span></a>
+                </div>
+                <div class="dorpmenu-content height_full pre_img_list">
+
+                    <div class='tab_content tab_0'>
+                        <ul class="clx ">
+                            <!-- 版面跳转模板 -->
+                            <li class="item">
+                                <a href="./01-01.html" class="block"><img src='../images/01.jpg' class="img" /></a>
+                                <div class="titlebox">
+                                    <span>第一版：要闻</span>
+                                </div>
+                            </li>
+                            <li class="item">
+                                <a href="./02-01.html" class="block"><img src='../images/02.jpg' class="img" /></a>
+                                <div class="titlebox">
+                                    <span>第二版：维权</span>
+                                </div>
+                            </li>
+                            <li class="item">
+                                <a href="./03-01.html" class="block"><img src='../images/03.jpg' class="img" /></a>
+                                <div class="titlebox">
+                                    <span>第三版：岗位</span>
+                                </div>
+                            </li>
+                            <li class="item">
+                                <a href="./04-01.html" class="block"><img src='../images/04.jpg' class="img" /></a>
+                                <div class="titlebox">
+                                    <span>第四版：便民</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+
+                    <div class="tab_content tab_1">
+                        <ul>
+                            <li class="item2 active">
+                                <a href="./01-01.html" class="tit">第一版：要闻</a>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li class="item2 active">
+                                <a href="javascript:showmenu_zzjs(0)" class="tit">第二版：维权
+                                    <span style="cursor:pointer;margin-left:50px;"
+                                        onclick="window.open('../pdf/02.pdf','_blank')" title="打开PDF">
+                                        <img src="../../resources/images/icon4.png" alt="PDF"
+                                            style="width:20px;height:20px;vertical-align:middle;">
+                                    </span>
+                                </a>
+                                <div class="item2-menu transition_3">
+                                    <ul>
+                                        <!-- 文章模板 -->
+                                        <li class="item2-menu-item"><img src="../../resources/images/icon-1.png" /><a href="./02-01.html">工资支付别大意，特殊情况要合规</a></li>
+<li class="item2-menu-item"><img src="../../resources/images/icon-1.png" /><a href="./02-02.html">女职工在“三期”内  单位能不能解除或者终止劳动合同？</a></li>
+<li class="item2-menu-item"><img src="../../resources/images/icon-1.png" /><a href="./02-03.html">年休假折算后不足一天能休吗?</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li class="item2 active">
+                                <a href="./03-01.html" class="tit">第三版：岗位</a>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li class="item2 active">
+                                <a href="./04-01.html" class="tit">第四版：便民</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!--侧栏btn开关-->
+        <div class="side-btn"></div>
+        <!--侧栏btn开关结束-->
+        <!--ie版本判断-->
+
+
+
+        <script type="text/javascript" src="../../resources/js/jquery.min.js"></script>
+        <!--滚动条插件-->
+        <script src="../../resources/js/jquery.mCustomScrollbar.concat.min.js"></script>
+        <!--日历插件-->
+        <script src="../../resources/js/jedate.js"></script>
+
+        </script>
+        <script type="text/javascript">
+            // 上一期按钮
+            const prevIssueBtn = $('.up_news');
+            if ($('.havpre').val() === '0') {
+                prevIssueBtn.css('background', '#787878');
+                prevIssueBtn.unbind('click');
+            } else {
+                prevIssueBtn.click(() => {
+                    window.location.href = `../../2026-10-15/2026-10-15.html`;
+                });
+            }
+            // 下一期按钮
+            const nextIssueBtn = $('.next_news');
+            if ($('.havnext').val() === '0') {
+                nextIssueBtn.css('background', '#787878');
+                nextIssueBtn.unbind('click');
+            } else {
+                nextIssueBtn.click(() => {
+                    window.location.href = `../../2026-10-29/2026-10-29.html`;
+                });
+            }
+            // 上一版按钮
+            const prevPageBtn = $('.up_news1');
+            if ($('.havpre1').val() === '0') {
+                prevPageBtn.css('background', '#787878');
+                prevPageBtn.unbind('click');
+            } else {
+                prevPageBtn.click(() => {
+                    window.location.href = `./01-01.html`;
+                });
+            }
+            // 下一版按钮
+            const nextPageBtn = $('.next_news1');
+            if ($('.havnext1').val() === '0') {
+                nextPageBtn.css('background', '#787878');
+                nextPageBtn.unbind('click');
+            } else {
+                nextPageBtn.click(() => {
+                    window.location.href = `./03-01.html`;
+                });
+            }
+        </script>
+        <script>
+            //滚动条插件
+            $(".pre_img_list").mCustomScrollbar({
+                theme: "minimal"
+            });
+            $("#review_box").mCustomScrollbar({
+                theme: "minimal"
+            });
+            //列表伸缩
+            $('.item2').find('.tit').click(function () {
+                $(this).parent().toggleClass('active');
+            });
+            //日历插件
+            var url = "../../";
+
+            // 填入日期信息
+            var dianji = ['2026-10-22', '2026-10-15', '2026-10-08', '2026-09-24', '2026-09-17', '2026-09-10', '2026-09-03', '2026-08-27', '2026-08-20', '2026-08-13', '2026-08-06', '2026-07-30', '2026-07-23', '2026-07-16', '2026-07-09', '2026-07-02', '2026-06-25', '2026-06-18', '2026-06-11', '2026-06-04', '2026-05-28', '2026-05-21', '2026-05-14', '2026-05-07', '2026-04-30', '2026-04-23', '2026-04-16', '2026-04-09', '2026-04-02', '2026-03-26', '2026-03-19', '2026-03-12', '2026-03-05', '2026-02-26', '2026-02-12', '2026-02-05', '2026-01-29', '2026-01-22', '2026-01-15', '2026-01-08', '2026-01-01', '2025-12-25', '2025-12-18', '2025-12-11', '2025-12-04', '2025-11-27', '2025-11-20', '2025-11-13', '2025-11-06', '2025-10-30', '2025-10-23', '2025-10-16', '2025-10-09', '2025-09-25', '2025-09-18', '2025-09-11', '2025-09-04', '2025-08-28', '2025-08-21', '2025-08-14', '2025-08-07', '2025-07-31', '2025-07-24', '2025-07-17', '2025-07-10', '2025-07-03', '2025-06-26', '2025-06-19', '2025-06-12', '2025-06-05', '2025-05-29', '2025-05-22', '2025-05-15', '2025-05-08', '2025-05-01', '2025-04-24', '2025-04-17', '2025-04-10', '2025-04-03', '2025-03-27', '2025-03-20', '2025-03-13', '2025-03-06', '2025-02-27', '2025-02-20', '2025-02-13', '2025-02-06', '2025-01-23', '2025-01-16', '2025-01-09', '2025-01-02', '2024-12-26', '2024-12-19', '2024-12-12', '2024-12-05', '2024-11-28', '2024-11-21', '2024-11-14', '2024-11-07', '2024-10-31', '2024-10-24', '2024-10-17', '2024-10-10', '2024-09-26', '2024-09-19', '2024-09-12', '2024-09-05', '2024-08-29', '2024-08-22', '2024-08-15', '2024-08-08', '2024-08-01', '2024-07-25', '2024-07-18', '2024-07-11', '2024-07-04', '2024-06-27', '2024-06-20', '2024-06-13', '2024-06-06', '2024-05-30', '2024-05-23', '2024-05-16', '2024-05-09', '2024-05-02', '2024-04-25', '2024-04-18', '2024-04-11', '2024-04-04', '2024-03-28', '2024-03-21', '2024-03-14', '2024-03-07', '2024-02-29', '2024-02-22', '2024-02-08', '2024-02-01', '2024-01-25', '2024-01-18', '2024-01-11', '2024-01-04', '2023-12-28', '2023-12-21', '2023-12-14', '2023-12-07', '2023-11-30', '2023-11-23', '2023-11-16', '2023-11-09', '2023-11-02', '2023-10-26', '2023-10-19', '2023-10-12', '2023-09-28', '2023-09-21', '2023-09-14', '2023-09-07', '2023-08-31', '2023-08-24', '2023-08-17', '2023-08-10', '2023-08-03', '2023-07-27', '2023-07-20', '2023-07-13', '2023-07-06', '2023-06-29', '2023-06-22', '2023-06-15', '2023-06-08', '2023-06-01', '2023-05-25', '2023-05-18', '2023-05-11', '2023-05-04', '2023-04-27', '2023-04-20', '2023-04-13', '2023-04-06', '2023-03-30', '2023-03-23', '2023-03-16', '2023-03-09', '2023-03-02', '2023-02-23', '2023-02-16', '2023-02-09', '2023-02-02', '2023-01-19', '2023-01-12', '2023-01-05', '2022-12-29', '2022-12-22', '2022-12-15', '2022-12-08', '2022-12-01', '2022-11-24', '2022-11-17', '2022-11-10', '2022-11-03', '2022-10-27', '2022-10-20', '2022-10-13', '2022-09-29', '2022-09-22', '2022-09-15', '2022-09-08', '2022-09-01', '2022-08-25', '2022-08-18', '2022-08-11', '2022-08-04', '2022-07-28', '2022-07-21', '2022-07-14', '2022-07-07', '2022-06-30', '2022-06-23', '2022-06-16', '2022-06-09', '2022-06-02', '2022-05-26', '2022-05-19', '2022-05-12', '2022-05-05', '2022-04-28', '2022-04-21', '2022-04-14', '2022-04-07', '2022-03-31', '2022-03-24', '2022-03-17', '2022-03-10', '2022-03-03', '2022-02-24', '2022-02-17', '2022-02-10', '2022-01-27', '2022-01-20', '2022-01-20', '2022-01-13', '2022-01-06', '2021-12-30', '2021-12-23', '2021-12-16', '2021-12-09', '2021-12-02', '2021-11-25', '2021-11-18', '2021-11-11', '2021-11-04', '2021-10-28', '2021-10-21', '2021-10-14', '2021-09-30', '2021-09-23', '2021-09-16', '2021-09-09', '2021-09-02', '2021-08-26', '2021-08-19', '2021-08-12', '2021-08-05', '2021-07-29', '2021-07-22', '2021-07-15', '2021-07-08', '2021-07-01', '2021-06-24', '2021-06-17', '2021-06-10', '2021-06-03', '2021-05-27', '2021-05-20', '2021-05-13', '2021-05-06', '2021-04-29', '2021-04-22', '2021-04-15', '2021-04-08', '2021-04-01', '2021-03-25', '2021-03-18', '2021-03-11', '2021-03-04', '2021-02-25', '2021-02-18', '2021-02-04', '2021-01-28', '2021-01-21', '2021-01-14', '2021-01-07', '2020-12-31', '2020-12-24', '2020-12-17', '2020-12-10', '2020-12-03', '2020-11-26', '2020-11-19', '2020-11-12', '2020-11-05', '2020-10-29', '2020-10-22', '2020-10-15', '2020-10-01', '2020-09-24', '2020-09-17', '2020-09-10', '2020-09-03', '2020-08-27', '2020-08-20', '2020-08-13', '2020-08-06', '2020-07-30', '2020-07-23', '2020-07-16', '2020-07-09', '2020-07-02', '2020-06-25', '2020-06-18', '2020-06-11', '2020-06-04', '2020-05-28', '2020-05-21', '2020-05-14', '2020-05-07', '2020-04-30', '2020-04-23', '2020-04-16', '2020-04-09', '2020-04-02', '2020-03-26', '2020-03-19', '2020-03-12', '2020-03-05', '2020-02-27', '2020-02-20', '2020-02-13', '2020-02-06', '2020-01-23', '2020-01-16', '2020-01-09', '2020-01-02'];
+
+            jeDate({
+                dateCell: ".date_input",
+                format: "YYYY-MM-DD",
+
+                isDisplay: true,
+                displayCell: ".discls",
+                isTime: true,
+                isinitVal: true,                      //是否初始化时间，默认不初始化时间
+                initAddVal: [1],                       //初始化时间，加减 天 时 分
+                isTime: false,                          //是否开启时间选择
+                ishmsLimit: false,                     //时分秒限制
+
+                isClear: true,                         //是否显示清空
+                isToday: false,                         //是否显示今天或本月
+                clearRestore: true,                    //清空输入框，返回预设日期，输入框非空的情况下有效
+                festival: false,                       //是否显示农历节日
+                fixed: false,                           //是否静止定位，为true时定位在输入框，为false时居中定位
+                zIndex: 2099,
+                festival: false, //显示节日
+                marks: dianji,
+                choosefun: function (dateText, inst) {
+
+                    if ($.inArray(dateText, dianji) >= 0) {
+                        // console.log(1);
+                        location.href = url + dateText + '/' + dateText + '.html';
+                    }
+                }
+
+            })
+
+            //Tab菜单切换
+            $('.tab_item').click(function () {
+                $(this).siblings().removeClass('active');
+                $(this).addClass('active');
+
+                var index = $(this).attr('index');
+
+                $('.tab_content').hide();
+                $('.tab_' + index).show();
+
+            })
+            //Tab菜单切换初始化
+            var curTabIndex = 1;
+
+            function init() {
+                $('.tab_item').eq(curTabIndex).click();
+            }
+            init();
+
+            //当页面分辨率小于1470时，右侧边栏收起，.container-left居中显示。
+            $(function () {
+                //获取浏览器宽度
+                var _width = $(window).width();
+
+                if (_width < 1470) {
+                    $(".container-right").css("display", "none");
+                    $(".triangle-part").hide();
+                    $(".container-left").css("paddingRight", "0");
+                    $(".side-btn").css("display", "block");
+                    var onOff = false;
+                    $(".side-btn").click(function () {
+                        if (onOff) {
+                            onOff = false;
+                            $(".container-right").hide();
+                            $(".side-btn").css({
+                                "right": "0",
+                                "background": "url('../resources/images/png-7.png') no-repeat"
+                            });
+                        } else {
+                            onOff = true;
+                            $(".container-right").show();
+                            $(".container-right").css("width", "310px");
+                            $(".side-btn").css({
+                                "right": "310px",
+                                "background": "url('../resources/images/png-6.png') no-repeat"
+                            });
+                        }
+                    });
+                };
+            });
+            // 初始化
+            $(document).ready(initSidebar);
+
+            // 窗口大小变化时重新初始化
+            $(window).resize(initSidebar);
+
+
+            function ExChgClsName(Obj, NameA, NameB) {
+                var Obj = document.getElementById(Obj) ? document.getElementById(Obj) : Obj;
+                Obj.className = Obj.className == NameA ? NameB : NameA;
+            }
+            function showmenu_zzjs(iNo) {
+                ExChgClsName("xker_" + iNo, "menu_xker_1", "menu_xker_2");
+            }
+
+            let searchword = window.location.search;
+            if (searchword.indexOf("searchword") != -1) {
+                let searchkeyword = getQueryString("searchword");
+                if (searchkeyword != null) {
+                    $(".article-detail p").each(function () {
+                        let str = $(this).text();
+                        let res = brightenKeyword(str, searchkeyword);
+                        $(this).html(res)
+                    })
+                    $(".title p,h1").each(function () {
+                        let str = $(this).text();
+                        let res = brightenKeyword(str, searchkeyword);
+                        $(this).html(res)
+                    })
+                }
+            }
+            function getQueryString(name) {
+                var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)", "i");
+                //(^|&)      字符串开始或者&
+                //name       匹配字段名
+                //([^&]*)    除了&之外的其他字符0个或多个
+                // (&|$)     匹配&或者字符串结束
+                var r = window.location.search.substr(1).match(reg);
+                if (r != null) {
+                    return decodeURIComponent(r[2]);
+                }
+                //unescape    解码方法
+                return null;
+            }
+            function brightenKeyword(val, keyword) {
+                const Reg = new RegExp(keyword, 'g');
+                let res = '';
+                if (val) {
+                    res = val.replace(Reg, `<span style="color: red;">${keyword}</span>`);
+                    return res;
+                }
+            }
+
+
+        </script>
+        <script>
+            $(".showVideo").click(function () {
+                //先判断视频播放是否出现
+                // var isshow = window.getComputedStyle($('.video_inner'));
+                // if(isshow.display !== 'none' && $('.video_inner').offsetWidth > 0 && $('.video_inner').offsetHeight > 0){
+                if ($('.video_inner').is(':visible')) {
+                    $('.video_inner').css('display', 'none');
+                    $('.video_inner video')[0].pause();
+                } else {
+                    var id = $(this).attr('data-id');
+                    console.log(id, 'ppppppp')
+                    $.ajax({
+                        url: "/Home/Article/getvideo",
+                        type: "get",
+                        dataType: "json",
+                        data: { id: id },
+                        success: function (resp) {
+                            $('.video_inner').css('display', 'block');
+                            $('.video_inner video').attr('src', 'https://epaper.oss-cn-hangzhou.aliyuncs.com/' + resp.list.url);
+                        }
+                    })
+                }
+
+            })
+
+            $('.close_video').click(function () {
+                $('.video_inner').css('display', 'none');
+                $('.video_inner video')[0].pause();
+            })
+
+            function Base64() {
+                // private property
+                _keyStr = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+                // public method for encoding
+                this.encode = function (input) {
+                    var output = "";
+                    var chr1, chr2, chr3, enc1, enc2, enc3, enc4;
+                    var i = 0;
+                    input = _utf8_encode(input);
+                    while (i < input.length) {
+                        chr1 = input.charCodeAt(i++);
+                        chr2 = input.charCodeAt(i++);
+                        chr3 = input.charCodeAt(i++);
+                        enc1 = chr1 >> 2;
+                        enc2 = ((chr1 & 3) << 4) | (chr2 >> 4);
+                        enc3 = ((chr2 & 15) << 2) | (chr3 >> 6);
+                        enc4 = chr3 & 63;
+                        if (isNaN(chr2)) {
+                            enc3 = enc4 = 64;
+                        } else if (isNaN(chr3)) {
+                            enc4 = 64;
+                        }
+                        output = output +
+                            _keyStr.charAt(enc1) + _keyStr.charAt(enc2) +
+                            _keyStr.charAt(enc3) + _keyStr.charAt(enc4);
+                    }
+                    return output;
+                }
+
+                // public method for decoding
+                this.decode = function (input) {
+                    var output = "";
+                    var chr1, chr2, chr3;
+                    var enc1, enc2, enc3, enc4;
+                    var i = 0;
+                    input = input.replace(/[^A-Za-z0-9\+\/\=]/g, "");
+                    while (i < input.length) {
+                        enc1 = _keyStr.indexOf(input.charAt(i++));
+                        enc2 = _keyStr.indexOf(input.charAt(i++));
+                        enc3 = _keyStr.indexOf(input.charAt(i++));
+                        enc4 = _keyStr.indexOf(input.charAt(i++));
+                        chr1 = (enc1 << 2) | (enc2 >> 4);
+                        chr2 = ((enc2 & 15) << 4) | (enc3 >> 2);
+                        chr3 = ((enc3 & 3) << 6) | enc4;
+                        output = output + String.fromCharCode(chr1);
+                        if (enc3 != 64) {
+                            output = output + String.fromCharCode(chr2);
+                        }
+                        if (enc4 != 64) {
+                            output = output + String.fromCharCode(chr3);
+                        }
+                    }
+                    output = _utf8_decode(output);
+                    return output;
+                }
+
+                // private method for UTF-8 encoding
+                _utf8_encode = function (string) {
+                    string = string.replace(/\r\n/g, "\n");
+                    var utftext = "";
+                    for (var n = 0; n < string.length; n++) {
+                        var c = string.charCodeAt(n);
+                        if (c < 128) {
+                            utftext += String.fromCharCode(c);
+                        } else if ((c > 127) && (c < 2048)) {
+                            utftext += String.fromCharCode((c >> 6) | 192);
+                            utftext += String.fromCharCode((c & 63) | 128);
+                        } else {
+                            utftext += String.fromCharCode((c >> 12) | 224);
+                            utftext += String.fromCharCode(((c >> 6) & 63) | 128);
+                            utftext += String.fromCharCode((c & 63) | 128);
+                        }
+
+                    }
+                    return utftext;
+                }
+
+                // private method for UTF-8 decoding
+                _utf8_decode = function (utftext) {
+                    var string = "";
+                    var i = 0;
+                    var c = c1 = c2 = 0;
+                    while (i < utftext.length) {
+                        c = utftext.charCodeAt(i);
+                        if (c < 128) {
+                            string += String.fromCharCode(c);
+                            i++;
+                        } else if ((c > 191) && (c < 224)) {
+                            c2 = utftext.charCodeAt(i + 1);
+                            string += String.fromCharCode(((c & 31) << 6) | (c2 & 63));
+                            i += 2;
+                        } else {
+                            c2 = utftext.charCodeAt(i + 1);
+                            c3 = utftext.charCodeAt(i + 2);
+                            string += String.fromCharCode(((c & 15) << 12) | ((c2 & 63) << 6) | (c3 & 63));
+                            i += 3;
+                        }
+                    }
+                    return string;
+                }
+            }
+        </script>
+</body>
+
+</html>

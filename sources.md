@@ -421,3 +421,47 @@
 
 同步 PDF 可核验路径形如：`https://rsj.sh.gov.cn/dzb/rsj/<date>/pdf/02.pdf`。原始抓取另存 `tools/data/raw-round16/`。
 
+## 第十七批信源（2026-12-05，lwkb-966…1002）
+
+本批新增 **37** 条（`lwkb-966`…`lwkb-1002`），知识库合计 **1002** 条。主要来源：上海市人社局《人力资源社会保障》电子报维权版案例分析/监察之窗、上海欠薪治理典型案例补缺第12则、江苏法院网个案，以及上海市人社局侵害劳动者就业权益典型案例（2026-09-03）。原始抓取见 `tools/data/raw-round17/`，结构化数据见 `tools/data/43-round17.json`。
+
+- https://rsj.sh.gov.cn/dzb/rsj/2026-02-12/aid/02-03.html （lwkb-966）
+- https://www.jsfy.gov.cn/article/103830.html （lwkb-967）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-07-16/aid/02-01.html （lwkb-968）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-07-23/aid/02-01.html （lwkb-969）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-07-30/aid/02-01.html （lwkb-970）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-08-06/aid/02-01.html （lwkb-971）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-08-13/aid/02-01.html （lwkb-972）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-08-20/aid/02-01.html （lwkb-973）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-09-10/aid/02-01.html （lwkb-974）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-10-08/aid/02-01.html （lwkb-975）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-10-15/aid/02-01.html （lwkb-976）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-11-05/aid/02-01.html （lwkb-977）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-11-12/aid/02-01.html （lwkb-978）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-11-19/aid/02-01.html （lwkb-979）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-11-26/aid/02-01.html （lwkb-980）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-08-20/aid/02-02.html （lwkb-981）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-11-19/aid/02-02.html （lwkb-982）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-07-23/aid/02-02.html （lwkb-983）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-07-16/aid/02-02.html （lwkb-984）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-10-15/aid/02-02.html （lwkb-985）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-10-22/aid/02-01.html （lwkb-986）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-10-22/aid/02-01.html （lwkb-987）
+- https://rsj.sh.gov.cn/dzb/rsj/2025-09-04/aid/02-01.html （lwkb-988）
+- https://rsj.sh.gov.cn/dzb/rsj/2025-09-04/aid/02-02.html （lwkb-989）
+- https://rsj.sh.gov.cn/dzb/rsj/2025-09-11/aid/02-01.html （lwkb-990）
+- https://rsj.sh.gov.cn/dzb/rsj/2025-09-18/aid/02-01.html （lwkb-991）
+- https://rsj.sh.gov.cn/dzb/rsj/2025-09-18/aid/02-02.html （lwkb-992）
+- https://rsj.sh.gov.cn/dzb/rsj/2025-09-25/aid/02-01.html （lwkb-993）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-12-03/aid/02-01.html （lwkb-994）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-08-06/aid/02-02.html （lwkb-995）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-10-08/aid/02-02.html （lwkb-996）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-11-05/aid/02-02.html （lwkb-997）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html （lwkb-998）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html （lwkb-999）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html （lwkb-1000）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html （lwkb-1001）
+- https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html （lwkb-1002）
+
+同步 PDF 可核验路径形如：`https://rsj.sh.gov.cn/dzb/rsj/<date>/pdf/02.pdf`（就业权益专集见 `https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/pdf/02.pdf`）。
+
