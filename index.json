@@ -14030,5 +14030,203 @@
     "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
     "theme": "other",
     "source_type": "北京市2024年度劳动人事争议仲裁十大典型案例"
+  },
+  {
+    "id": "lwkb-922",
+    "title": "临近毕业的在校生全日制提供劳动的，可认定劳动关系并主张未签合同二倍工资",
+    "tags": [
+      "在校生",
+      "劳动关系认定",
+      "二倍工资",
+      "社会保险",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-02-03",
+    "court": "昆山市人民法院；二审法院（江苏法院网载明二审驳回上诉、维持原判，未公布具体法院名称）",
+    "path": "cases/unsigned-contract/lwkb-922-js-ks-student-worker-double-wage.md",
+    "source_url": "https://www.jsfy.gov.cn/article/106727.html",
+    "theme": "unsigned-contract",
+    "source_type": "江苏法院网刊载的昆山市人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-923",
+    "title": "续签无固定期限合同时“同薪单休”变相降低劳动条件的，终止合同应支付赔偿金",
+    "tags": [
+      "无固定期限劳动合同",
+      "续签条件",
+      "工时",
+      "加班费",
+      "违法终止"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-12-01",
+    "court": "昆山市人民法院；二审中公司撤回上诉，一审判决生效",
+    "path": "cases/layoff-compensation/lwkb-923-js-ks-renewal-same-pay-six-day-week.md",
+    "source_url": "https://www.jsfy.gov.cn/article/108176.html",
+    "theme": "layoff-compensation",
+    "source_type": "江苏法院网刊载的昆山市人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-924",
+    "title": "消极怠工且未经批准擅自到岗“加班”无产出的，加班费请求一般不予支持",
+    "tags": [
+      "加班审批",
+      "恶意加班",
+      "规章制度",
+      "合法解除",
+      "加班费"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-04-20",
+    "court": "昆山市人民法院；二审法院（载明二审驳回上诉、维持原判）",
+    "path": "cases/overtime-pay/lwkb-924-js-ks-malicious-unauthorized-overtime.md",
+    "source_url": "https://www.jsfy.gov.cn/article/107374.html",
+    "theme": "overtime-pay",
+    "source_type": "江苏法院网刊载的昆山市人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-925",
+    "title": "下班后在家线上处理客户业务可构成加班，不能仅以未审批否定",
+    "tags": [
+      "远程加班",
+      "新业态",
+      "加班审批",
+      "客服",
+      "碎片化加班"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-08",
+    "court": "南通市通州区人民法院；南通市中级人民法院二审维持原判",
+    "path": "cases/overtime-pay/lwkb-925-js-nt-remote-customer-service-overtime.md",
+    "source_url": "https://www.jsfy.gov.cn/article/106170.html",
+    "theme": "overtime-pay",
+    "source_type": "江苏法院网刊载的南通市通州区人民法院劳动争议典型裁判案例（南通中院二审维持）"
+  },
+  {
+    "id": "lwkb-926",
+    "title": "劳动者要求涨薪致续签僵局、公司善意维持用工的，一般不支持二倍工资",
+    "tags": [
+      "合同续签",
+      "二倍工资",
+      "善意维持用工",
+      "涨薪协商",
+      "诚信原则"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-06-11",
+    "court": "昆山市人民法院；二审法院（载明二审驳回上诉、维持原判）",
+    "path": "cases/unsigned-contract/lwkb-926-js-ks-renewal-stalemate-no-double-wage.md",
+    "source_url": "https://www.jsfy.gov.cn/article/107587.html",
+    "theme": "unsigned-contract",
+    "source_type": "江苏法院网刊载的昆山市人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-927",
+    "title": "哺乳期内以履历轻微不符为由辞退，构成违法解除",
+    "tags": [
+      "哺乳期",
+      "三期保护",
+      "违法解除",
+      "工作履历",
+      "经济赔偿金"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-01-17",
+    "court": "镇江市润州区人民法院；镇江市中级人民法院二审调解",
+    "path": "cases/forced-resignation/lwkb-927-js-zj-breastfeeding-dismissal-resume.md",
+    "source_url": "https://www.jsfy.gov.cn/article/102649.html",
+    "theme": "forced-resignation",
+    "source_type": "江苏法院网刊载的镇江市润州区人民法院劳动争议典型裁判案例（镇江中院二审调解）"
+  },
+  {
+    "id": "lwkb-928",
+    "title": "劳动者已履行竞业限制的，用人单位不得以“无商业秘密”拒付补偿金",
+    "tags": [
+      "竞业限制",
+      "经济补偿",
+      "商业秘密",
+      "技术总监",
+      "协议履行"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-08",
+    "court": "无锡市惠山区人民法院",
+    "path": "cases/non-compete/lwkb-928-js-wx-noncompete-must-pay-compensation.md",
+    "source_url": "https://www.jsfy.gov.cn/article/107431.html",
+    "theme": "non-compete",
+    "source_type": "江苏法院网刊载的无锡市惠山区人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-929",
+    "title": "员工微信骚扰女领导并散布不当言论的，用人单位解除一般不构成违法",
+    "tags": [
+      "职场性骚扰",
+      "公序良俗",
+      "合法解除",
+      "微信证据",
+      "女职工保护"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-04-24",
+    "court": "南通市崇川区人民法院；劳动人事争议仲裁委员会（仲裁未支持赔偿金请求）",
+    "path": "cases/workplace-bullying/lwkb-929-js-nt-harass-female-supervisor-dismissal.md",
+    "source_url": "https://www.jsfy.gov.cn/article/98512.html",
+    "theme": "workplace-bullying",
+    "source_type": "江苏法院网刊载的南通市崇川区人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-930",
+    "title": "厨师长对女同事持续发送淫秽信息构成性骚扰的，用人单位可依法解除",
+    "tags": [
+      "职场性骚扰",
+      "员工手册",
+      "合法解除",
+      "女职工保护",
+      "微信证据"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-03-08",
+    "court": "苏州市吴中区人民法院",
+    "path": "cases/workplace-bullying/lwkb-930-js-sz-chef-harass-colleague-dismissal.md",
+    "source_url": "https://www.jsfy.gov.cn/article/97700.html",
+    "theme": "workplace-bullying",
+    "source_type": "江苏法院网刊载的苏州市吴中区人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-931",
+    "title": "试用期合理考核未达标且劳动者签字确认的，用人单位可依法解除",
+    "tags": [
+      "试用期",
+      "录用条件",
+      "绩效考核",
+      "合法解除",
+      "工会程序"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-12",
+    "court": "新沂市人民法院",
+    "path": "cases/probation/lwkb-931-js-xy-probation-exam-fail-lawful-dismissal.md",
+    "source_url": "https://www.jsfy.gov.cn/article/104082.html",
+    "theme": "probation",
+    "source_type": "江苏法院网刊载的新沂市人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-932",
+    "title": "第三方项目合作因未续标终止且岗位依附该项目的，可构成客观情况重大变化",
+    "tags": [
+      "客观情况发生重大变化",
+      "项目外包",
+      "协商变更",
+      "经济补偿",
+      "代通知金"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-01-22",
+    "court": "劳动人事争议仲裁机构（上海市人社局官网维权栏目载明裁决结果，未公布具体机构名称）",
+    "path": "cases/layoff-compensation/lwkb-932-sh-rsj-third-party-project-end-objective-change.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-01-22/pdf/02.pdf",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局官网维权栏目发布的劳动争议案例分析（载明基本案情与裁决结果）"
   }
 ]

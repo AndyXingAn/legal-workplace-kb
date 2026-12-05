@@ -1,10 +1,10 @@
 # 案例总目录
 
-本库共收录 **921** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
+本库共收录 **932** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
 
 > 这是普法科普与内容生产用知识库，不是法律意见；覆盖并非全部五年案例。
 
-## 裁员赔偿与经济补偿（156）
+## 裁员赔偿与经济补偿（158）
 
 - [lwkb-012](layoff-compensation/lwkb-012-guiding-180-dismissal-notice-grounds.md) 判断违法解除，以解除通知载明的理由为准，单位不能事后补理由（2022-07-06；（2018）苏0724民初2732号；（2019）苏07民终658号）
 - [lwkb-015](layoff-compensation/lwkb-015-guiding-183-year-end-bonus-after-dismissal.md) 非因劳动者单方过失或主动辞职而离职，符合条件的仍可主张年终奖（2022-07-06；（2018）沪0101民初10726号；（2018）沪02民终11292号）
@@ -162,8 +162,10 @@
 - [lwkb-900](layoff-compensation/lwkb-900-py26-02-still-working-after-claim.md) 起诉要求解除劳动合同并支付经济补偿后仍正常在岗的，相关请求不能支持（2026-05-08；官方发布时未公布案号）
 - [lwkb-909](layoff-compensation/lwkb-909-wf26-08-dismissal-burden-of-proof.md) 用人单位主张劳动者严重违纪解除的，应对冲突情节和严重程度承担举证责任（2026-05-13；官方发布时未公布案号）
 - [lwkb-916](layoff-compensation/lwkb-916-hz25-01-last-place-elimination-transfer-compensation.md) 末位淘汰不等于不能胜任，单方跨地调岗后以合同到期终止仍应支付经济补偿（2025-04-29；官方发布时未公布案号）
+- [lwkb-923](layoff-compensation/lwkb-923-js-ks-renewal-same-pay-six-day-week.md) 续签无固定期限合同时“同薪单休”变相降低劳动条件的，终止合同应支付赔偿金（2026-12-01；官方发布时未公布案号）
+- [lwkb-932](layoff-compensation/lwkb-932-sh-rsj-third-party-project-end-objective-change.md) 第三方项目合作因未续标终止且岗位依附该项目的，可构成客观情况重大变化（2026-01-22；官方发布时未公布案号）
 
-## 变相逼退 / 恶意调岗（31）
+## 变相逼退 / 恶意调岗（32）
 
 - [lwkb-036](forced-resignation/lwkb-036-batch4-pregnant-transfer-pay-cut.md) 用人单位不得因女职工怀孕擅自调岗并降低工资待遇（2025-04-16；官方发布时未公布案号）
 - [lwkb-050](forced-resignation/lwkb-050-wage2024-change-pay-method.md) 用人单位变更工资支付方式应与劳动者协商一致（2024-01-25；官方发布时未公布案号）
@@ -196,8 +198,9 @@
 - [lwkb-915](forced-resignation/lwkb-915-cd25-04-unpaid-leave-proposal-not-illegal-dismissal.md) 用人单位提议签订停薪留职协议并不当然构成违法解除劳动合同（2025-05-06；官方发布时未公布案号）
 - [lwkb-918](forced-resignation/lwkb-918-hz25-03-wechat-group-removal-not-dismissal.md) 仅微信群通知并移出群聊不构成合法解除，劳动关系可持续至仲裁确认之日（2025-04-29；官方发布时未公布案号）
 - [lwkb-919](forced-resignation/lwkb-919-hz25-04-breastfeeding-time-illegal-dismissal.md) 考勤未剔除法定哺乳时间即以迟到早退辞退，构成违法解除（2025-04-29；官方发布时未公布案号）
+- [lwkb-927](forced-resignation/lwkb-927-js-zj-breastfeeding-dismissal-resume.md) 哺乳期内以履历轻微不符为由辞退，构成违法解除（2025-01-17；官方发布时未公布案号）
 
-## 试用期被辞退（9）
+## 试用期被辞退（10）
 
 - [lwkb-001](probation/lwkb-001-refuse-illegal-overtime-probation.md) 试用期拒绝违法超时加班，不能被认定为不符合录用条件（2021-08-26；官方发布时未公布案号）
 - [lwkb-061](probation/lwkb-061-gd2024-offer-breach.md) 发出聘用通知后又拒绝建立劳动关系，构成预约合同违约（2024-04-30；官方发布时未公布案号）
@@ -208,8 +211,9 @@
 - [lwkb-845](probation/lwkb-845-bj2025-10-institution-reform-probation.md) 事业单位改革中不得以缺乏证据的“试用期不胜任”草率解除聘用（2025-12-26；官方发布时未公布案号）
 - [lwkb-896](probation/lwkb-896-cz25-04-extended-probation-invalid.md) 即使双方协商同意，延长试用期仍属于二次约定试用期，应当认定无效（2026-05-06；官方发布时未公布案号）
 - [lwkb-902](probation/lwkb-902-ha26-01-overlong-probation-dismissal.md) 一年期劳动合同约定三个月试用期违法，试用期法定届满后仍以试用期为由解除构成违法解除（2026-05-08；官方发布时未公布案号）
+- [lwkb-931](probation/lwkb-931-js-xy-probation-exam-fail-lawful-dismissal.md) 试用期合理考核未达标且劳动者签字确认的，用人单位可依法解除（2025-05-12；官方发布时未公布案号）
 
-## 加班费取证与工时（27）
+## 加班费取证与工时（29）
 
 - [lwkb-002](overtime-pay/lwkb-002-waiver-of-overtime-pay-void.md) 签订“放弃加班费”“奋斗者计划”协议后，仍可依法主张加班费（2021-08-26；官方发布时未公布案号）
 - [lwkb-003](overtime-pay/lwkb-003-overtime-without-approval-form.md) 公司未走加班审批手续，不等于可以不认定加班事实（2021-08-26；官方发布时未公布案号）
@@ -238,8 +242,10 @@
 - [lwkb-851](overtime-pay/lwkb-851-spc25-yhs-02-delivery-injury-ot.md) 外卖代理商未办工伤、恶劣天气防护和加班报酬的，工会可联合部门督促整改（2025-12-25；官方发布时未公布案号）
 - [lwkb-887](overtime-pay/lwkb-887-ln22-unapproved-irregular-hours.md) 未经人社部门审批，仅在劳动合同中约定不定时工作制的，不能免除休息日加班工资（2022-07-22；官方发布时未公布案号）
 - [lwkb-898](overtime-pay/lwkb-898-cz25-06-comprehensive-hours-cycle.md) 经审批以年为周期综合计算工时的，周期届满前不能以未月结加班费为由主张经济补偿（2026-05-06；官方发布时未公布案号）
+- [lwkb-924](overtime-pay/lwkb-924-js-ks-malicious-unauthorized-overtime.md) 消极怠工且未经批准擅自到岗“加班”无产出的，加班费请求一般不予支持（2026-04-20；官方发布时未公布案号）
+- [lwkb-925](overtime-pay/lwkb-925-js-nt-remote-customer-service-overtime.md) 下班后在家线上处理客户业务可构成加班，不能仅以未审批否定（2025-12-08；官方发布时未公布案号）
 
-## 不签劳动合同的双倍工资（49）
+## 不签劳动合同的双倍工资（51）
 
 - [lwkb-011](unsigned-contract/lwkb-011-guiding-179-cooperation-as-employment.md) 名为“合作经营”、实为劳动管理的，应当认定存在劳动关系（2022-07-06；（2017）京0108民初45496号；（2018）京01民终5911号；（2019）京民申986号）
 - [lwkb-022](unsigned-contract/lwkb-022-guiding-240-ride-hailing-no-employment.md) 代驾平台必要的运营管理和风控，不等于支配性劳动管理（2024-12-24；（2023）京01民终6036号）
@@ -290,8 +296,10 @@
 - [lwkb-889](unsigned-contract/lwkb-889-ln22-deemed-open-ended-no-double-wage.md) 用工满一年已视为订立无固定期限劳动合同的，不能再主张此后未签书面合同的二倍工资（2022-06-29；官方发布时未公布案号）
 - [lwkb-907](unsigned-contract/lwkb-907-wf26-06-fake-freelance-cooperation.md) 通过第三方平台代发报酬的“自由职业合作协议”，仍可能被认定为与实际用工企业存在劳动关系（2026-05-13；官方发布时未公布案号）
 - [lwkb-917](unsigned-contract/lwkb-917-hz25-02-backdated-contract-no-double-wage.md) 补签劳动合同且期限覆盖入职日的，一般不再支持未签合同二倍工资（2025-04-29；官方发布时未公布案号）
+- [lwkb-922](unsigned-contract/lwkb-922-js-ks-student-worker-double-wage.md) 临近毕业的在校生全日制提供劳动的，可认定劳动关系并主张未签合同二倍工资（2026-02-03；官方发布时未公布案号）
+- [lwkb-926](unsigned-contract/lwkb-926-js-ks-renewal-stalemate-no-double-wage.md) 劳动者要求涨薪致续签僵局、公司善意维持用工的，一般不支持二倍工资（2026-06-11；官方发布时未公布案号）
 
-## 竞业限制（40）
+## 竞业限制（41）
 
 - [lwkb-016](non-compete/lwkb-016-guiding-184-noncompete-period-suspension-void.md) 约定“仲裁诉讼期间不计入竞业限制期限”的条款无效（2022-07-06；（2017）京0108民初45728号；（2018）京01民终5826号）
 - [lwkb-018](non-compete/lwkb-018-guiding-190-competition-not-just-business-scope.md) 判断竞业限制中的竞争关系，不能只看营业执照经营范围是否重合（2022-12-09；（2021）沪0115民初35993号；（2021）沪01民终12282号）
@@ -333,8 +341,9 @@
 - [lwkb-879](non-compete/lwkb-879-wh25-03-noncompete-damages-range.md) 违反竞业限制的，应停止违约并返还已付补偿，违约金可在约定幅度内酌定（2025-04-30；官方发布时未公布案号）
 - [lwkb-888](non-compete/lwkb-888-ln22-noncompete-unpaid-compensation.md) 用人单位因自身原因超过三个月未支付竞业限制经济补偿的，劳动者此后无需承担违约责任（2022-07-15；官方发布时未公布案号）
 - [lwkb-914](non-compete/lwkb-914-cd25-03-employer-unilateral-end-noncompete.md) 用人单位可单方解除竞业限制协议，但须支付解除前相应经济补偿（2025-05-06；官方发布时未公布案号）
+- [lwkb-928](non-compete/lwkb-928-js-wx-noncompete-must-pay-compensation.md) 劳动者已履行竞业限制的，用人单位不得以“无商业秘密”拒付补偿金（2026-05-08；官方发布时未公布案号）
 
-## 职场霸凌与职场性骚扰（9）
+## 职场霸凌与职场性骚扰（11）
 
 - [lwkb-013](workplace-bullying/lwkb-013-guiding-181-harassment-manager-dismissal.md) 管理人员纵容职场性骚扰或干扰调查的，单位依法解除一般不构成违法（2022-07-06；请以指导案例181号官方全文为准；本条不编造案号）
 - [lwkb-077](workplace-bullying/lwkb-077-bj2024-workplace-bullying-forced-resignation.md) 遭遇职场霸凌、被取消原岗位并罚抄经书的，可被迫解除并主张经济补偿（2024-12-17；官方发布时未公布案号）
@@ -345,8 +354,10 @@
 - [lwkb-209](workplace-bullying/lwkb-209-sh26-05-harassment-dismissal.md) 性骚扰行为引发的劳动合同解除案（2026-06-11；官方发布时未公布案号）
 - [lwkb-259](workplace-bullying/lwkb-259-fj23-05-harassment-female-worker-dismissal.md) 男职工在工作场所性骚扰女职工，用人单位是否可根据规章制度解除劳动合同？（2023-07-26；官方发布时未公布案号）
 - [lwkb-309](workplace-bullying/lwkb-309-rmfy-huangmou-harassment-lawful-dismissal.md) 利用从属关系对女职工实施性骚扰并严重违反规章制度的，用人单位有权解除且不必支付赔偿金（2023-12-07；（2023）渝0101民初12337号）
+- [lwkb-929](workplace-bullying/lwkb-929-js-nt-harass-female-supervisor-dismissal.md) 员工微信骚扰女领导并散布不当言论的，用人单位解除一般不构成违法（2024-04-24；官方发布时未公布案号）
+- [lwkb-930](workplace-bullying/lwkb-930-js-sz-chef-harass-colleague-dismissal.md) 厨师长对女同事持续发送淫秽信息构成性骚扰的，用人单位可依法解除（2024-03-08；官方发布时未公布案号）
 
-## 其他高频劳动争议（602）
+## 其他高频劳动争议（600）
 
 - [lwkb-014](other/lwkb-014-guiding-182-bonus-approval-duty.md) 奖金条件已成就，单位无正当理由拒绝审批的，仍应按规定发放（2022-07-06；（2018）苏0104民初6032号；（2018）苏01民终10066号）
 - [lwkb-017](other/lwkb-017-guiding-185-regional-employment-discrimination.md) 仅因地域等与工作内在要求无关的因素拒绝录用，构成就业歧视（2022-07-06；（2019）浙0192民初6405号；（2020）浙01民终736号）
