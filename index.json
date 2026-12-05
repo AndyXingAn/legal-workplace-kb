@@ -13851,5 +13851,184 @@
     "source_url": "https://www.sdcourt.gov.cn/wfzy/442541/442542/44587478/index.html",
     "theme": "forced-resignation",
     "source_type": "潍坊市中级人民法院与潍坊市人力资源和社会保障局联合发布的维护劳动者合法权益典型案例"
+  },
+  {
+    "id": "lwkb-912",
+    "title": "工伤认定与伤残鉴定前签订且赔偿明显偏低的工伤赔偿协议可因显失公平撤销",
+    "tags": [
+      "工伤",
+      "工伤赔偿协议",
+      "显失公平",
+      "撤销权",
+      "劳动能力鉴定"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-06",
+    "court": "审理法院（官方发布时未公布具体法院名称）；劳动仲裁机构曾未受理其仲裁申请",
+    "path": "cases/other/lwkb-912-cd25-01-work-injury-settlement-revocation.md",
+    "source_url": "https://mohrss.changde.gov.cn/zhdt/gzdt/content_78153564",
+    "theme": "other",
+    "source_type": "常德市人社局与常德市中级人民法院联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-913",
+    "title": "用人单位未参保且未经清算即注销的，清算义务人股东应承担工伤保险责任",
+    "tags": [
+      "工伤",
+      "公司注销",
+      "清算义务",
+      "股东责任",
+      "未参保"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-06",
+    "court": "审理法院（官方发布时未公布具体法院名称）；劳动仲裁机构曾未受理其仲裁申请",
+    "path": "cases/other/lwkb-913-cd25-02-company-deregister-without-liquidation-injury.md",
+    "source_url": "https://mohrss.changde.gov.cn/zhdt/gzdt/content_78153564",
+    "theme": "other",
+    "source_type": "常德市人社局与常德市中级人民法院联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-914",
+    "title": "用人单位可单方解除竞业限制协议，但须支付解除前相应经济补偿",
+    "tags": [
+      "竞业限制",
+      "单方解除",
+      "经济补偿",
+      "安全工程师"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-06",
+    "court": "劳动仲裁机构（官方发布时未公布具体仲裁委员会名称）",
+    "path": "cases/non-compete/lwkb-914-cd25-03-employer-unilateral-end-noncompete.md",
+    "source_url": "https://mohrss.changde.gov.cn/zhdt/gzdt/content_78153564",
+    "theme": "non-compete",
+    "source_type": "常德市人社局与常德市中级人民法院联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-915",
+    "title": "用人单位提议签订停薪留职协议并不当然构成违法解除劳动合同",
+    "tags": [
+      "停薪留职",
+      "违法解除",
+      "调岗",
+      "诚信原则",
+      "赔偿金"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-06",
+    "court": "劳动仲裁机构（官方发布时未公布具体仲裁委员会名称）",
+    "path": "cases/forced-resignation/lwkb-915-cd25-04-unpaid-leave-proposal-not-illegal-dismissal.md",
+    "source_url": "https://mohrss.changde.gov.cn/zhdt/gzdt/content_78153564",
+    "theme": "forced-resignation",
+    "source_type": "常德市人社局与常德市中级人民法院联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-916",
+    "title": "末位淘汰不等于不能胜任，单方跨地调岗后以合同到期终止仍应支付经济补偿",
+    "tags": [
+      "末位淘汰",
+      "调岗",
+      "合同到期终止",
+      "经济补偿",
+      "不能胜任"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-29",
+    "court": "黄冈市黄州区人民法院；黄州区劳动人事争议仲裁委员会",
+    "path": "cases/layoff-compensation/lwkb-916-hz25-01-last-place-elimination-transfer-compensation.md",
+    "source_url": "http://www.hzqfy.hbfy.gov.cn/DocManage/ViewDoc?docId=b1a7e9c1-5025-4d22-b4b4-46f67e2e140a",
+    "theme": "layoff-compensation",
+    "source_type": "黄州区人民法院与黄州区劳动人事仲裁委员会联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-917",
+    "title": "补签劳动合同且期限覆盖入职日的，一般不再支持未签合同二倍工资",
+    "tags": [
+      "未签劳动合同",
+      "二倍工资",
+      "补签",
+      "覆盖入职日",
+      "诚信"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-29",
+    "court": "黄冈市黄州区人民法院；黄州区劳动人事争议仲裁委员会",
+    "path": "cases/unsigned-contract/lwkb-917-hz25-02-backdated-contract-no-double-wage.md",
+    "source_url": "http://www.hzqfy.hbfy.gov.cn/DocManage/ViewDoc?docId=b1a7e9c1-5025-4d22-b4b4-46f67e2e140a",
+    "theme": "unsigned-contract",
+    "source_type": "黄州区人民法院与黄州区劳动人事仲裁委员会联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-918",
+    "title": "仅微信群通知并移出群聊不构成合法解除，劳动关系可持续至仲裁确认之日",
+    "tags": [
+      "解除程序",
+      "微信群",
+      "移出群聊",
+      "劳动关系确认",
+      "书面通知"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-29",
+    "court": "黄冈市黄州区人民法院；劳动人事争议仲裁委员会（官方载明裁决作出日为2024-05-08）",
+    "path": "cases/forced-resignation/lwkb-918-hz25-03-wechat-group-removal-not-dismissal.md",
+    "source_url": "http://www.hzqfy.hbfy.gov.cn/DocManage/ViewDoc?docId=b1a7e9c1-5025-4d22-b4b4-46f67e2e140a",
+    "theme": "forced-resignation",
+    "source_type": "黄州区人民法院与黄州区劳动人事仲裁委员会联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-919",
+    "title": "考勤未剔除法定哺乳时间即以迟到早退辞退，构成违法解除",
+    "tags": [
+      "哺乳期",
+      "女职工保护",
+      "考勤",
+      "违法解除",
+      "赔偿金"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-29",
+    "court": "黄冈市黄州区人民法院；劳动人事争议仲裁委员会",
+    "path": "cases/forced-resignation/lwkb-919-hz25-04-breastfeeding-time-illegal-dismissal.md",
+    "source_url": "http://www.hzqfy.hbfy.gov.cn/DocManage/ViewDoc?docId=b1a7e9c1-5025-4d22-b4b4-46f67e2e140a",
+    "theme": "forced-resignation",
+    "source_type": "黄州区人民法院与黄州区劳动人事仲裁委员会联合发布的劳动争议典型案例"
+  },
+  {
+    "id": "lwkb-920",
+    "title": "高管隐瞒利益冲突且违规关联交易嫌疑的，用人单位可依法解除劳动合同",
+    "tags": [
+      "高级管理人员",
+      "利益冲突",
+      "规章制度",
+      "合法解除",
+      "忠实义务"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会；一审法院（官方载明一审判决已生效，未公布具体法院名称）",
+    "path": "cases/other/lwkb-920-bj24-08-executive-conflict-of-interest-dismissal.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "other",
+    "source_type": "北京市2024年度劳动人事争议仲裁十大典型案例"
+  },
+  {
+    "id": "lwkb-921",
+    "title": "事业单位出资脱产医师培训可约定服务期，协商支付的培训违约金一般不予返还",
+    "tags": [
+      "事业单位",
+      "服务期",
+      "培训违约金",
+      "住院医师规范化培训",
+      "诚信"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2024-12-17",
+    "court": "劳动人事争议仲裁委员会；一审、二审法院（官方未公布具体法院名称）",
+    "path": "cases/other/lwkb-921-bj24-10-hospital-training-service-period-penalty.md",
+    "source_url": "https://rsj.beijing.gov.cn/bm/ztzl/dxal/202412/t20241217_3968004.html",
+    "theme": "other",
+    "source_type": "北京市2024年度劳动人事争议仲裁十大典型案例"
   }
 ]
