@@ -1,10 +1,10 @@
 # 案例总目录
 
-本库共收录 **911** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
+本库共收录 **921** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
 
 > 这是普法科普与内容生产用知识库，不是法律意见；覆盖并非全部五年案例。
 
-## 裁员赔偿与经济补偿（155）
+## 裁员赔偿与经济补偿（156）
 
 - [lwkb-012](layoff-compensation/lwkb-012-guiding-180-dismissal-notice-grounds.md) 判断违法解除，以解除通知载明的理由为准，单位不能事后补理由（2022-07-06；（2018）苏0724民初2732号；（2019）苏07民终658号）
 - [lwkb-015](layoff-compensation/lwkb-015-guiding-183-year-end-bonus-after-dismissal.md) 非因劳动者单方过失或主动辞职而离职，符合条件的仍可主张年终奖（2022-07-06；（2018）沪0101民初10726号；（2018）沪02民终11292号）
@@ -161,8 +161,9 @@
 - [lwkb-897](layoff-compensation/lwkb-897-cz25-05-undisclosed-discipline-invalid.md) 违纪处理未及时告知劳动者的，不能事后累计次数作为合法解除依据（2026-05-06；官方发布时未公布案号）
 - [lwkb-900](layoff-compensation/lwkb-900-py26-02-still-working-after-claim.md) 起诉要求解除劳动合同并支付经济补偿后仍正常在岗的，相关请求不能支持（2026-05-08；官方发布时未公布案号）
 - [lwkb-909](layoff-compensation/lwkb-909-wf26-08-dismissal-burden-of-proof.md) 用人单位主张劳动者严重违纪解除的，应对冲突情节和严重程度承担举证责任（2026-05-13；官方发布时未公布案号）
+- [lwkb-916](layoff-compensation/lwkb-916-hz25-01-last-place-elimination-transfer-compensation.md) 末位淘汰不等于不能胜任，单方跨地调岗后以合同到期终止仍应支付经济补偿（2025-04-29；官方发布时未公布案号）
 
-## 变相逼退 / 恶意调岗（28）
+## 变相逼退 / 恶意调岗（31）
 
 - [lwkb-036](forced-resignation/lwkb-036-batch4-pregnant-transfer-pay-cut.md) 用人单位不得因女职工怀孕擅自调岗并降低工资待遇（2025-04-16；官方发布时未公布案号）
 - [lwkb-050](forced-resignation/lwkb-050-wage2024-change-pay-method.md) 用人单位变更工资支付方式应与劳动者协商一致（2024-01-25；官方发布时未公布案号）
@@ -192,6 +193,9 @@
 - [lwkb-835](forced-resignation/lwkb-835-sh260528-sick-leave-opinion-letter.md) 医疗机构病情处理意见书具备诊断和休息时间的，可作为病假依据（2026-05-28；官方发布时未公布案号）
 - [lwkb-875](forced-resignation/lwkb-875-ln26-reinstate-after-illegal-dismissal.md) 违法解除后单位单方支付赔偿金的，不能据此拒绝劳动者要求继续履行劳动合同（2026-01-13；官方发布时未公布案号）
 - [lwkb-911](forced-resignation/lwkb-911-wf26-10-unreasonable-relocation.md) 未经协商将劳动者调往外省且对生活影响较大的，不能以未到新岗构成旷工为由解除（2026-05-13；官方发布时未公布案号）
+- [lwkb-915](forced-resignation/lwkb-915-cd25-04-unpaid-leave-proposal-not-illegal-dismissal.md) 用人单位提议签订停薪留职协议并不当然构成违法解除劳动合同（2025-05-06；官方发布时未公布案号）
+- [lwkb-918](forced-resignation/lwkb-918-hz25-03-wechat-group-removal-not-dismissal.md) 仅微信群通知并移出群聊不构成合法解除，劳动关系可持续至仲裁确认之日（2025-04-29；官方发布时未公布案号）
+- [lwkb-919](forced-resignation/lwkb-919-hz25-04-breastfeeding-time-illegal-dismissal.md) 考勤未剔除法定哺乳时间即以迟到早退辞退，构成违法解除（2025-04-29；官方发布时未公布案号）
 
 ## 试用期被辞退（9）
 
@@ -235,7 +239,7 @@
 - [lwkb-887](overtime-pay/lwkb-887-ln22-unapproved-irregular-hours.md) 未经人社部门审批，仅在劳动合同中约定不定时工作制的，不能免除休息日加班工资（2022-07-22；官方发布时未公布案号）
 - [lwkb-898](overtime-pay/lwkb-898-cz25-06-comprehensive-hours-cycle.md) 经审批以年为周期综合计算工时的，周期届满前不能以未月结加班费为由主张经济补偿（2026-05-06；官方发布时未公布案号）
 
-## 不签劳动合同的双倍工资（48）
+## 不签劳动合同的双倍工资（49）
 
 - [lwkb-011](unsigned-contract/lwkb-011-guiding-179-cooperation-as-employment.md) 名为“合作经营”、实为劳动管理的，应当认定存在劳动关系（2022-07-06；（2017）京0108民初45496号；（2018）京01民终5911号；（2019）京民申986号）
 - [lwkb-022](unsigned-contract/lwkb-022-guiding-240-ride-hailing-no-employment.md) 代驾平台必要的运营管理和风控，不等于支配性劳动管理（2024-12-24；（2023）京01民终6036号）
@@ -285,8 +289,9 @@
 - [lwkb-836](unsigned-contract/lwkb-836-sh260702-observation-period-double-wage.md) “考察期”不能成为劳动合同到期后不续签书面合同的挡箭牌（2026-07-02；官方发布时未公布案号）
 - [lwkb-889](unsigned-contract/lwkb-889-ln22-deemed-open-ended-no-double-wage.md) 用工满一年已视为订立无固定期限劳动合同的，不能再主张此后未签书面合同的二倍工资（2022-06-29；官方发布时未公布案号）
 - [lwkb-907](unsigned-contract/lwkb-907-wf26-06-fake-freelance-cooperation.md) 通过第三方平台代发报酬的“自由职业合作协议”，仍可能被认定为与实际用工企业存在劳动关系（2026-05-13；官方发布时未公布案号）
+- [lwkb-917](unsigned-contract/lwkb-917-hz25-02-backdated-contract-no-double-wage.md) 补签劳动合同且期限覆盖入职日的，一般不再支持未签合同二倍工资（2025-04-29；官方发布时未公布案号）
 
-## 竞业限制（39）
+## 竞业限制（40）
 
 - [lwkb-016](non-compete/lwkb-016-guiding-184-noncompete-period-suspension-void.md) 约定“仲裁诉讼期间不计入竞业限制期限”的条款无效（2022-07-06；（2017）京0108民初45728号；（2018）京01民终5826号）
 - [lwkb-018](non-compete/lwkb-018-guiding-190-competition-not-just-business-scope.md) 判断竞业限制中的竞争关系，不能只看营业执照经营范围是否重合（2022-12-09；（2021）沪0115民初35993号；（2021）沪01民终12282号）
@@ -327,6 +332,7 @@
 - [lwkb-796](non-compete/lwkb-796-sz24-10-noncompete-injunction-defiance-fine.md) 负有竞业限制义务的劳动者拒不履行行为保全裁定的，法院可处以罚款（2025-04-30；官方发布时未公布案号）
 - [lwkb-879](non-compete/lwkb-879-wh25-03-noncompete-damages-range.md) 违反竞业限制的，应停止违约并返还已付补偿，违约金可在约定幅度内酌定（2025-04-30；官方发布时未公布案号）
 - [lwkb-888](non-compete/lwkb-888-ln22-noncompete-unpaid-compensation.md) 用人单位因自身原因超过三个月未支付竞业限制经济补偿的，劳动者此后无需承担违约责任（2022-07-15；官方发布时未公布案号）
+- [lwkb-914](non-compete/lwkb-914-cd25-03-employer-unilateral-end-noncompete.md) 用人单位可单方解除竞业限制协议，但须支付解除前相应经济补偿（2025-05-06；官方发布时未公布案号）
 
 ## 职场霸凌与职场性骚扰（9）
 
@@ -340,7 +346,7 @@
 - [lwkb-259](workplace-bullying/lwkb-259-fj23-05-harassment-female-worker-dismissal.md) 男职工在工作场所性骚扰女职工，用人单位是否可根据规章制度解除劳动合同？（2023-07-26；官方发布时未公布案号）
 - [lwkb-309](workplace-bullying/lwkb-309-rmfy-huangmou-harassment-lawful-dismissal.md) 利用从属关系对女职工实施性骚扰并严重违反规章制度的，用人单位有权解除且不必支付赔偿金（2023-12-07；（2023）渝0101民初12337号）
 
-## 其他高频劳动争议（596）
+## 其他高频劳动争议（602）
 
 - [lwkb-014](other/lwkb-014-guiding-182-bonus-approval-duty.md) 奖金条件已成就，单位无正当理由拒绝审批的，仍应按规定发放（2022-07-06；（2018）苏0104民初6032号；（2018）苏01民终10066号）
 - [lwkb-017](other/lwkb-017-guiding-185-regional-employment-discrimination.md) 仅因地域等与工作内在要求无关的因素拒绝录用，构成就业歧视（2022-07-06；（2019）浙0192民初6405号；（2020）浙01民终736号）
@@ -938,3 +944,7 @@
 - [lwkb-906](other/lwkb-906-wf26-05-work-injury-tort-concurrence.md) 因第三人侵权导致工亡的，家属在获得部分民事赔偿后仍可主张法定工伤保险待遇（2026-05-13；官方发布时未公布案号）
 - [lwkb-908](other/lwkb-908-wf26-07-medical-period-leave-form.md) 因先兆流产住院治疗的，请假手续存在瑕疵不能阻却劳动者享受医疗期及病假工资（2026-05-13；官方发布时未公布案号）
 - [lwkb-910](other/lwkb-910-wf26-09-contract-with-legal-rep.md) 与公司法定代表人个人签订分成式司机劳务合同的，仍可能认定与公司存在劳动关系（2026-05-13；官方发布时未公布案号）
+- [lwkb-912](other/lwkb-912-cd25-01-work-injury-settlement-revocation.md) 工伤认定与伤残鉴定前签订且赔偿明显偏低的工伤赔偿协议可因显失公平撤销（2025-05-06；官方发布时未公布案号）
+- [lwkb-913](other/lwkb-913-cd25-02-company-deregister-without-liquidation-injury.md) 用人单位未参保且未经清算即注销的，清算义务人股东应承担工伤保险责任（2025-05-06；官方发布时未公布案号）
+- [lwkb-920](other/lwkb-920-bj24-08-executive-conflict-of-interest-dismissal.md) 高管隐瞒利益冲突且违规关联交易嫌疑的，用人单位可依法解除劳动合同（2024-12-17；官方发布时未公布案号）
+- [lwkb-921](other/lwkb-921-bj24-10-hospital-training-service-period-penalty.md) 事业单位出资脱产医师培训可约定服务期，协商支付的培训违约金一般不予返还（2024-12-17；官方发布时未公布案号）
