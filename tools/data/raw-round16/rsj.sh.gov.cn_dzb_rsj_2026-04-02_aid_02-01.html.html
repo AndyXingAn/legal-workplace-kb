@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="initial-scale=0.7,width=device-width,user-scalable=no">
+    <link rel="icon" href="../../resources/images/favicon.png" type="image/png">
+
+    <title>人力资源社会保障</title>
+
+    <link rel="stylesheet" href="../../resources/css/all.css">
+    <link rel="stylesheet" href="../../resources/css/iconfont.css" type="text/css">
+    <link rel="stylesheet" href="../../resources/css/common.css" type="text/css">
+    <!--引入滚动条插件css-->
+    <link rel="stylesheet" href="../../resources/css/jquery.mCustomScrollbar.css">
+    <!--引入日历插件css-->
+    <link rel="stylesheet" href="../../resources/css/jedate.css" type="text/css">
+    <!--轮播图-->
+    <link rel="stylesheet" href="../../resources/css/superSlide.css" type="text/css">
+    <link rel="stylesheet" href="../../resources/css/swiper-bundle.min.css">
+    <!--style-->
+    <link rel="stylesheet" href="../../resources/css/style.css" type="text/css">
+    <script type="text/javascript" src="../../resources/js/jweixin-1.2.0.js" charset="utf-8"></script>
+    <style type="text/css">
+        .up_news {
+            padding: 5px 15px;
+            background: #474747;
+            font-size: 18px;
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            cursor: pointer;
+        }
+
+        .next_news {
+            padding: 5px 15px;
+            background: #474747;
+            font-size: 18px;
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            cursor: pointer;
+        }
+
+        .up_news:hover {
+            text-decoration: none;
+            color: #fff
+        }
+
+        .next_news:hover {
+            text-decoration: none;
+            color: #fff
+        }
+
+        .back_index {
+            padding: 5px 15px;
+            background: #474747;
+            font-size: 18px;
+            display: inline-block;
+            text-decoration: none;
+            color: #fff;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            cursor: pointer;
+        }
+
+        .back_index:hover {
+            text-decoration: none;
+            color: #fff
+        }
+
+        .dialog_header1 {
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            left: 0;
+            top: 0;
+            display: none;
+            z-index: -1;
+        }
+
+        .dialog_inner1 {
+            width: 357px;
+            height: 360px;
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            background: #fff;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .close_dialog1 {
+            width: 264px;
+            height: 50px;
+            font-size: 20px;
+            color: #fff;
+            line-height: 50px;
+            background-color: #1B5FA6;
+            border-radius: 25px;
+            display: inline-block;
+            margin-top: 40px;
+            cursor: pointer;
+        }
+
+        .article-cont p img {
+            max-width: 100%;
+        }
+
+        .hotspot {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            z-index: 100;
+            text-decoration: none;
+        }
+        .hotspot:hover {
+            opacity: 0.3;
+            background: rgba(0, 128, 255, 0.3);
+        }
+
+        @media screen and (max-width:767px) {
+            .container-left .main .toolbar {
+                right: revert-layer;
+                z-index: 999 !important;
+            }
+
+            .container-left .main .toolbar .date .hover-list {
+                left: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 是否有上/下一期 -->
+    <input type="" name="" value="1" hidden="" class="havpre">
+    <input type="" name="" value="1" hidden="" class="havnext">
+    <!-- 是否有上/下一版 -->
+    <input type="" name="" value="1" hidden="" class="havpre1">
+    <input type="" name="" value="1" hidden="" class="havnext1">
+
+    <div class="container">
+        <div class="dialog_header1">
+            <div class="dialog_inner1">
+                <p style="color: #141414;font-size: 24px;margin-top: 50px;">这已经是最后一期了哦！</p>
+                <img src="../../resources/images/gt.png" style="width: 168px;margin-top: 40px;">
+                <span class="close_dialog1">我知道了</span>
+            </div>
+        </div>
+
+        <div class="container-left">
+
+            <div style="position: absolute;left: 54.15%;top: 50px;width: 400px;display: inline-block;z-index: 10">
+                <span style="display: inline-block; margin-right: 20px"">
+                    <a href=" ../../index.html" class="back_index">首页</a>
+                </span>
+                <span style="display: inline-block;">
+                    <a class="up_news">上一期</a>
+                </span>
+                <span style="display: inline-block;margin-top: 20px;margin-left: 20px">
+                    <a class="next_news">下一期</a>
+                </span>
+            </div>
+            <div class="triangle-part"></div>
+            <!--左边主体-->
+            <div class="main-box">
+                <div class="main clx">
+                    <div class="width_full">
+                        <div class="main-left ">
+
+                            <!-- 版面图片 -->
+                            <img src="../images/02.jpg" border="0" usemap="#PagetupMap" id="map">
+
+                            <!-- 跳转文章样例 -->
+                            <a class="hotspot" href="./02-01.html" style="clip-path: polygon(25px 75px,292px 75px,292px 417px,25px 417px,25px 75px,296px 78px,484px 78px,484px 355px,296px 355px,296px 78px);"></a>
+<a class="hotspot" href="./02-02.html" style="clip-path: polygon(25px 429px,300px 429px,300px 741px,25px 741px);"></a>
+<a class="hotspot" href="./02-03.html" style="clip-path: polygon(307px 363px,477px 363px,477px 741px,307px 741px);"></a>
+
+
+                        </div>
+                        <div class="main-right relative" style="width: 528px;margin-left: 25px;">
+                            <img class="absolute_full" src="../../resources/images/img-3.jpg" id="main-right"
+                                style="display: none;">
+                            <div class="absolute_full review_box mCustomScrollbar _mCS_2 mCS-autoHide" id="review_box"
+                                style="display: block; overflow: visible;">
+                                <div id="mCSB_2" class="mCustomScrollBox mCS-minimal mCSB_vertical mCSB_outside"
+                                    tabindex="0" style="max-height: none;">
+                                    <div id="mCSB_2_container" class="mCSB_container"
+                                        style="position:relative; top:0; left:0;" dir="ltr">
+                                        <div class="review_header">
+
+                                            <!-- 当前版次信息 -->
+                                            <div class="edit">第二版：维权</div>
+
+                                            <div class="logo"><img src="../../resources/images/header.png"
+                                                    style="width: 100%;" /></div>
+
+                                            <!-- 当前版次日期 -->
+                                            <div class="time">2026年04月02日</div>
+
+                                        </div>
+                                        <div class='video_inner'
+                                            style="width: 100%;padding-top:10px;display:none;position: relative">
+                                            <span class="close_video"
+                                                style="position: absolute;right: 10px;top:15px;color:#fff;z-index:2;cursor: pointer">关闭</span>
+                                            <video src="" controls="controls" autoplay loop
+                                                style="width: 100%;border-radius: 6px;position: relative;z-index:1"></video>
+                                        </div>
+                                        <div class="cont">
+                                            <div class="title">
+                                                <p></p>
+                                                <!-- 上标题填入h2 -->
+                                                <h2>案例分析</h2>
+                                                <p></p>
+                                                <p></p>
+                                                <!-- 标题填入h1 -->
+                                               <h1>企业可以自行规定年休假天数吗？</h1>
+                                                <p></p>
+                                                <!-- 下标题填入h3 -->
+                                                <h3></h3>
+                                                <p></p>
+                                                <p></p>
+
+                                                <div
+                                                    style="display: flex;align-items: center;justify-content: center;gap:20px">
+                                                </div>
+
+                                            </div>
+
+                                            <div class="article-detail">
+                                                <div class="article-tit">
+                                                </div>
+                                                <div class="article-cont" style="text-align: justify;">
+
+                                                    <p align='center'><img src='../images/b0ff9670fa92f07596e34f0221829bba.jpg' border=0 width=300 /></p><br/><p>基本案情 </p>				<p>陆某于2018年9月入职于某百货公司，至2019年为止其累计工作年限已满10年。该公司按员工手册的规定，每年给予陆某7天年休假，直至陆某2025年9月离职。其后陆某提出仲裁申请，要求某百货公司支付年休假工资差额。</p>				<p>双方陈述 </p>				<p>陆某认为：公司规章制度规定的年休假天数与法定标准不一致，严重损害其合法权益，要求补差。 </p>				<p>百货公司则认为：虽然公司规定的年休假天数与法定标准存在差别，但在实际履行过程中，陆某从未提出过异议，应当视为双方就年休假天数达成了新的约定，不同意补差。</p>				<p>裁判结果 </p>				<p>仲裁委经审理认为，根据法律规定，企业规章制度中关于劳动报酬、工作时间、休息休假等直接涉及劳动者切身利益的条款，其内容不得低于法定最低标准，年休假天数作为保障劳动者休息权的核心内容，企业无权通过内部规定予以削减。 </p>				<p>本案中，陆某依法自2019年起即应享受每年10天的年休假。然而，某百货公司依据其《员工手册》的规定，始终仅给予陆某每年7天年休假，该规定与法定标准相抵触，违反法律规定。故裁决某百货公司支付陆某年休假工资差额。</p>				<p>仲裁讲堂 </p>				<p>用人单位的用工自主权及规章制度制定权并非没有限制，其合法性边界由《中华人民共和国劳动合同法》第四条所框定。企业制定的任何规章制度，如违反法律强制性规定的，属于自始无效，对员工不具有法律约束力。企业需建立规章制度的合法审查机制，在制定或修订员工手册等规章制度时，由人力资源、法务等部门联合进行法律合规审查，确保所有条款不低于劳动法律法规的底线标准。重点要审查年休假、加班费、社会保险、解除劳动合同等高风险领域，避免侵害劳动者合法权益。</p>				<p>劳动者发现用人单位制定的规章制度存在不合法的情形时，可主动与用人单位进行沟通协商，并保留沟通记录，有助于问题及时解决。同时，也应注意保存与年休假相关的证据，以便在争议发生时维护自身的合法权益。 </p>				<p>企业合规管理不仅是风险防控的要求，更是构建可持续劳动关系的基石。通过建立制度化的沟通机制和常态化的合规审查，企业在尊重劳动者法定权益的同时，亦提升了自身管理的规范性与透明度，从而为双方创造更为稳定、公平、高效的工作环境，最终实现企业与劳动者的共同发展。</p>				<p>法条链接</p>				<p>《中华人民共和国劳动合同法》</p>				<p>第四条用人单位应当依法建立和完善劳动规章制度，保障劳动者享有劳动权利、履行劳动义务。 </p>				<p>用人单位在制定、修改或者决定有关劳动报酬、工作时间、休息休假、劳动安全卫生、保险福利、职工培训、劳动纪律以及劳动定额管理等直接涉及劳动者切身利益的规章制度或者重大事项时，应当经职工代表大会或者全体职工讨论，提出方案和意见，与工会或者职工代表平等协商确定。</p>				<p>《职工带薪年休假条例》</p>				<p>第三条职工累计工作已满1年不满10年的，年休假5天；已满10年不满20年的，年休假10天；已满20年的，年休假15天。 </p>				<p>国家法定休假日、休息日不计入年休假的假期。 </p>				<p>第五条单位根据生产、工作的具体情况，并考虑职工本人意愿，统筹安排职工年休假。 </p>				<p>年休假在1个年度内可以集中安排，也可以分段安排，一般不跨年度安排。单位因生产、工作特点确有必要跨年度安排职工年休假的，可以跨1个年度安排。 </p>				<p>单位确因工作需要不能安排职工休年休假的，经职工本人同意，可以不安排职工休年休假。对职工应休未休的年休假天数，单位应当按照该职工日工资收入的300%支付年休假工资报酬。</p>				<p>《企业职工带薪年休假实施办法》</p>				<p>第三条职工连续工作满12个月以上的，享受带薪年休假。 </p>				<p>第十条用人单位经职工同意不安排年休假或者安排职工年休假天数少于应休年休假天数，应当在本年度内对职工应休未休年休假天数，按照其日工资收入的300%支付未休年休假工资报酬，其中包含用人单位支付职工正常工作期间的工资收入。 </p>				<p>用人单位安排职工休年休假，但是职工因本人原因且书面提出不休年休假的，用人单位可以只支付其正常工作期间的工资收入。</p>				<p><strong>（张雯珺）</strong></p>
+
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div id="mCSB_2_scrollbar_vertical"
+                            class="mCSB_scrollTools mCSB_2_scrollbar mCS-minimal mCSB_scrollTools_vertical"
+                            style="display: block;">
+                            <div class="mCSB_draggerContainer">
+                                <div id="mCSB_2_dragger_vertical" class="mCSB_dragger"
+                                    style="position: absolute; min-height: 50px; display: block; height: 489px; max-height: 710px; top: 0px;">
+                                    <div class="mCSB_dragger_bar" style="line-height: 50px;"></div>
+                                </div>
+                                <div class="mCSB_draggerRail"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!--右侧工具栏-->
+                    <div class="toolbar">
+                        <ul>
+                            <li class="toolbar-item transition_4 date">
+                                <i class="fa fa-calendar-alt"></i>
+                                <div class="hover-list transition_4">
+
+                                    <!-- 日历显示日期 -->
+                                    <input class="date_input jedate3097" style="display: none;" value="2026-04-02">
+
+                                    <div class="discls">
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="toolbar-item transition_4 up_news1" onclick="">
+                                上<br>一<br>版<br></li>
+                            <li class="toolbar-item transition_4 next_news1" onclick="">
+                                下<br>一<br>版<br></li>
+                        </ul>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container-right no_login">
+            <div class="logo-box">
+                <a><img src="../../resources/images/header.png" width="200" height="60"></a>
+            </div>
+
+            <!--下拉菜单-->
+            <div class="dorpmenu">
+                <div class="subnav font_0 line_height_1">
+                    <a class='tab_item' index='0' href="#"><i class="fa fa-bars"></i><span>版面导航</span></a>
+                    <a class='tab_item' index='1' href="#"><i class="fa fa-search"></i><span>文章查询</span></a>
+                </div>
+                <div class="dorpmenu-content height_full pre_img_list">
+
+                    <div class='tab_content tab_0'>
+                        <ul class="clx ">
+                            <!-- 版面跳转模板 -->
+                            <li class="item">
+                                <a href="./01-01.html" class="block"><img src='../images/01.jpg' class="img" /></a>
+                                <div class="titlebox">
+                                    <span>第一版：要闻</span>
+                                </div>
+                            </li>
+                            <li class="item">
+                                <a href="./02-01.html" class="block"><img src='../images/02.jpg' class="img" /></a>
+                                <div class="titlebox">
+                                    <span>第二版：维权</span>
+                                </div>
+                            </li>
+                            <li class="item">
+                                <a href="./03-01.html" class="block"><img src='../images/03.jpg' class="img" /></a>
+                                <div class="titlebox">
+                                    <span>第三版：岗位</span>
+                                </div>
+                            </li>
+                            <li class="item">
+                                <a href="./04-01.html" class="block"><img src='../images/04.jpg' class="img" /></a>
+                                <div class="titlebox">
+                                    <span>第四版：便民</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+
+                    <div class="tab_content tab_1">
+                        <ul>
+                            <li class="item2 active">
+                                <a href="./01-01.html" class="tit">第一版：要闻</a>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li class="item2 active">
+                                <a href="javascript:showmenu_zzjs(0)" class="tit">第二版：维权
+                                    <span style="cursor:pointer;margin-left:50px;"
+                                        onclick="window.open('../pdf/02.pdf','_blank')" title="打开PDF">
+                                        <img src="../../resources/images/icon4.png" alt="PDF"
+                                            style="width:20px;height:20px;vertical-align:middle;">
+                                    </span>
+                                </a>
+                                <div class="item2-menu transition_3">
+                                    <ul>
+                                        <!-- 文章模板 -->
+                                        <li class="item2-menu-item"><img src="../../resources/images/icon-1.png" /><a href="./02-01.html">企业可以自行规定年休假天数吗？</a></li>
+<li class="item2-menu-item"><img src="../../resources/images/icon-1.png" /><a href="./02-02.html">首违不罚促整改  宽严相济显温度</a></li>
+<li class="item2-menu-item"><img src="../../resources/images/icon-1.png" /><a href="./02-03.html">劳务派遣公司可以收取介绍费吗?</a></li>
+                                    </ul>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li class="item2 active">
+                                <a href="./03-01.html" class="tit">第三版：岗位</a>
+                            </li>
+                        </ul>
+                        <ul>
+                            <li class="item2 active">
+                                <a href="./04-01.html" class="tit">第四版：便民</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        <!--侧栏btn开关-->
+        <div class="side-btn"></div>
+        <!--侧栏btn开关结束-->
+        <!--ie版本判断-->
+
+
+
+        <script type="text/javascript" src="../../resources/js/jquery.min.js"></script>
+        <!--滚动条插件-->
+        <script src="../../resources/js/jquery.mCustomScrollbar.concat.min.js"></script>
+        <!--日历插件-->
+        <script src="../../resources/js/jedate.js"></script>
+
+        </script>
+        <script type="text/javascript">
+            // 上一期按钮
+            const prevIssueBtn = $('.up_news');
+            if ($('.havpre').val() === '0') {
+                prevIssueBtn.css('background', '#787878');
+                prevIssueBtn.unbind('click');
+            } else {
+                prevIssueBtn.click(() => {
+                    window.location.href = `../../2026-03-26/2026-03-26.html`;
+                });
+            }
+            // 下一期按钮
+            const nextIssueBtn = $('.next_news');
+            if ($('.havnext').val() === '0') {
+                nextIssueBtn.css('background', '#787878');
+                nextIssueBtn.unbind('click');
+            } else {
+                nextIssueBtn.click(() => {
+                    window.location.href = `../../2026-04-09/2026-04-09.html`;
+                });
+            }
+            // 上一版按钮
+            const prevPageBtn = $('.up_news1');
+            if ($('.havpre1').val() === '0') {
+                prevPageBtn.css('background', '#787878');
+                prevPageBtn.unbind('click');
+            } else {
+                prevPageBtn.click(() => {
+                    window.location.href = `./01-01.html`;
+                });
+            }
+            // 下一版按钮
+            const nextPageBtn = $('.next_news1');
+            if ($('.havnext1').val() === '0') {
+                nextPageBtn.css('background', '#787878');
+                nextPageBtn.unbind('click');
+            } else {
+                nextPageBtn.click(() => {
+                    window.location.href = `./03-01.html`;
+                });
+            }
+        </script>
+        <script>
+            //滚动条插件
+            $(".pre_img_list").mCustomScrollbar({
+                theme: "minimal"
+            });
+            $("#review_box").mCustomScrollbar({
+                theme: "minimal"
+            });
+            //列表伸缩
+            $('.item2').find('.tit').click(function () {
+                $(this).parent().toggleClass('active');
+            });
+            //日历插件
+            var url = "../../";
+
+            // 填入日期信息
+            var dianji = ['2026-04-02', '2026-03-26', '2026-03-19', '2026-03-12', '2026-03-05', '2026-02-26', '2026-02-12', '2026-02-05', '2026-01-29', '2026-01-22', '2026-01-15', '2026-01-08', '2026-01-01', '2025-12-25', '2025-12-18', '2025-12-11', '2025-12-04', '2025-11-27', '2025-11-20', '2025-11-13', '2025-11-06', '2025-10-30', '2025-10-23', '2025-10-16', '2025-10-09', '2025-09-25', '2025-09-18', '2025-09-11', '2025-09-04', '2025-08-28', '2025-08-21', '2025-08-14', '2025-08-07', '2025-07-31', '2025-07-24', '2025-07-17', '2025-07-10', '2025-07-03', '2025-06-26', '2025-06-19', '2025-06-12', '2025-06-05', '2025-05-29', '2025-05-22', '2025-05-15', '2025-05-08', '2025-05-01', '2025-04-24', '2025-04-17', '2025-04-10', '2025-04-03', '2025-03-27', '2025-03-20', '2025-03-13', '2025-03-06', '2025-02-27', '2025-02-20', '2025-02-13', '2025-02-06', '2025-01-23', '2025-01-16', '2025-01-09', '2025-01-02', '2024-12-26', '2024-12-19', '2024-12-12', '2024-12-05', '2024-11-28', '2024-11-21', '2024-11-14', '2024-11-07', '2024-10-31', '2024-10-24', '2024-10-17', '2024-10-10', '2024-09-26', '2024-09-19', '2024-09-12', '2024-09-05', '2024-08-29', '2024-08-22', '2024-08-15', '2024-08-08', '2024-08-01', '2024-07-25', '2024-07-18', '2024-07-11', '2024-07-04', '2024-06-27', '2024-06-20', '2024-06-13', '2024-06-06', '2024-05-30', '2024-05-23', '2024-05-16', '2024-05-09', '2024-05-02', '2024-04-25', '2024-04-18', '2024-04-11', '2024-04-04', '2024-03-28', '2024-03-21', '2024-03-14', '2024-03-07', '2024-02-29', '2024-02-22', '2024-02-08', '2024-02-01', '2024-01-25', '2024-01-18', '2024-01-11', '2024-01-04', '2023-12-28', '2023-12-21', '2023-12-14', '2023-12-07', '2023-11-30', '2023-11-23', '2023-11-16', '2023-11-09', '2023-11-02', '2023-10-26', '2023-10-19', '2023-10-12', '2023-09-28', '2023-09-21', '2023-09-14', '2023-09-07', '2023-08-31', '2023-08-24', '2023-08-17', '2023-08-10', '2023-08-03', '2023-07-27', '2023-07-20', '2023-07-13', '2023-07-06', '2023-06-29', '2023-06-22', '2023-06-15', '2023-06-08', '2023-06-01', '2023-05-25', '2023-05-18', '2023-05-11', '2023-05-04', '2023-04-27', '2023-04-20', '2023-04-13', '2023-04-06', '2023-03-30', '2023-03-23', '2023-03-16', '2023-03-09', '2023-03-02', '2023-02-23', '2023-02-16', '2023-02-09', '2023-02-02', '2023-01-19', '2023-01-12', '2023-01-05', '2022-12-29', '2022-12-22', '2022-12-15', '2022-12-08', '2022-12-01', '2022-11-24', '2022-11-17', '2022-11-10', '2022-11-03', '2022-10-27', '2022-10-20', '2022-10-13', '2022-09-29', '2022-09-22', '2022-09-15', '2022-09-08', '2022-09-01', '2022-08-25', '2022-08-18', '2022-08-11', '2022-08-04', '2022-07-28', '2022-07-21', '2022-07-14', '2022-07-07', '2022-06-30', '2022-06-23', '2022-06-16', '2022-06-09', '2022-06-02', '2022-05-26', '2022-05-19', '2022-05-12', '2022-05-05', '2022-04-28', '2022-04-21', '2022-04-14', '2022-04-07', '2022-03-31', '2022-03-24', '2022-03-17', '2022-03-10', '2022-03-03', '2022-02-24', '2022-02-17', '2022-02-10', '2022-01-27', '2022-01-20', '2022-01-20', '2022-01-13', '2022-01-06', '2021-12-30', '2021-12-23', '2021-12-16', '2021-12-09', '2021-12-02', '2021-11-25', '2021-11-18', '2021-11-11', '2021-11-04', '2021-10-28', '2021-10-21', '2021-10-14', '2021-09-30', '2021-09-23', '2021-09-16', '2021-09-09', '2021-09-02', '2021-08-26', '2021-08-19', '2021-08-12', '2021-08-05', '2021-07-29', '2021-07-22', '2021-07-15', '2021-07-08', '2021-07-01', '2021-06-24', '2021-06-17', '2021-06-10', '2021-06-03', '2021-05-27', '2021-05-20', '2021-05-13', '2021-05-06', '2021-04-29', '2021-04-22', '2021-04-15', '2021-04-08', '2021-04-01', '2021-03-25', '2021-03-18', '2021-03-11', '2021-03-04', '2021-02-25', '2021-02-18', '2021-02-04', '2021-01-28', '2021-01-21', '2021-01-14', '2021-01-07', '2020-12-31', '2020-12-24', '2020-12-17', '2020-12-10', '2020-12-03', '2020-11-26', '2020-11-19', '2020-11-12', '2020-11-05', '2020-10-29', '2020-10-22', '2020-10-15', '2020-10-01', '2020-09-24', '2020-09-17', '2020-09-10', '2020-09-03', '2020-08-27', '2020-08-20', '2020-08-13', '2020-08-06', '2020-07-30', '2020-07-23', '2020-07-16', '2020-07-09', '2020-07-02', '2020-06-25', '2020-06-18', '2020-06-11', '2020-06-04', '2020-05-28', '2020-05-21', '2020-05-14', '2020-05-07', '2020-04-30', '2020-04-23', '2020-04-16', '2020-04-09', '2020-04-02', '2020-03-26', '2020-03-19', '2020-03-12', '2020-03-05', '2020-02-27', '2020-02-20', '2020-02-13', '2020-02-06', '2020-01-23', '2020-01-16', '2020-01-09', '2020-01-02'];
+
+            jeDate({
+                dateCell: ".date_input",
+                format: "YYYY-MM-DD",
+
+                isDisplay: true,
+                displayCell: ".discls",
+                isTime: true,
+                isinitVal: true,                      //是否初始化时间，默认不初始化时间
+                initAddVal: [1],                       //初始化时间，加减 天 时 分
+                isTime: false,                          //是否开启时间选择
+                ishmsLimit: false,                     //时分秒限制
+
+                isClear: true,                         //是否显示清空
+                isToday: false,                         //是否显示今天或本月
+                clearRestore: true,                    //清空输入框，返回预设日期，输入框非空的情况下有效
+                festival: false,                       //是否显示农历节日
+                fixed: false,                           //是否静止定位，为true时定位在输入框，为false时居中定位
+                zIndex: 2099,
+                festival: false, //显示节日
+                marks: dianji,
+                choosefun: function (dateText, inst) {
+
+                    if ($.inArray(dateText, dianji) >= 0) {
+                        // console.log(1);
+                        location.href = url + dateText + '/' + dateText + '.html';
+                    }
+                }
+
+            })
+
+            //Tab菜单切换
+            $('.tab_item').click(function () {
+                $(this).siblings().removeClass('active');
+                $(this).addClass('active');
+
+                var index = $(this).attr('index');
+
+                $('.tab_content').hide();
+                $('.tab_' + index).show();
+
+            })
+            //Tab菜单切换初始化
+            var curTabIndex = 1;
+
+            function init() {
+                $('.tab_item').eq(curTabIndex).click();
+            }
+            init();
+
+            //当页面分辨率小于1470时，右侧边栏收起，.container-left居中显示。
+            $(function () {
+                //获取浏览器宽度
+                var _width = $(window).width();
+
+                if (_width < 1470) {
+                    $(".container-right").css("display", "none");
+                    $(".triangle-part").hide();
+                    $(".container-left").css("paddingRight", "0");
+                    $(".side-btn").css("display", "block");
+                    var onOff = false;
+                    $(".side-btn").click(function () {
+                        if (onOff) {
+                            onOff = false;
+                            $(".container-right").hide();
+                            $(".side-btn").css({
+                                "right": "0",
+                                "background": "url('../resources/images/png-7.png') no-repeat"
+                            });
+                        } else {
+                            onOff = true;
+                            $(".container-right").show();
+                            $(".container-right").css("width", "310px");
+                            $(".side-btn").css({
+                                "right": "310px",
+                                "background": "url('../resources/images/png-6.png') no-repeat"
+                            });
+                        }
+                    });
+                };
+            });
+            // 初始化
+            $(document).ready(initSidebar);
+
+            // 窗口大小变化时重新初始化
+            $(window).resize(initSidebar);
+
+
+            function ExChgClsName(Obj, NameA, NameB) {
+                var Obj = document.getElementById(Obj) ? document.getElementById(Obj) : Obj;
+                Obj.className = Obj.className == NameA ? NameB : NameA;
+            }
+            function showmenu_zzjs(iNo) {
+                ExChgClsName("xker_" + iNo, "menu_xker_1", "menu_xker_2");
+            }
+
+            let searchword = window.location.search;
+            if (searchword.indexOf("searchword") != -1) {
+                let searchkeyword = getQueryString("searchword");
+                if (searchkeyword != null) {
+                    $(".article-detail p").each(function () {
+                        let str = $(this).text();
+                        let res = brightenKeyword(str, searchkeyword);
+                        $(this).html(res)
+                    })
+                    $(".title p,h1").each(function () {
+                        let str = $(this).text();
+                        let res = brightenKeyword(str, searchkeyword);
+                        $(this).html(res)
+                    })
+                }
+            }
+            function getQueryString(name) {
+                var reg = new RegExp("(^|&)" + name + "=([^&]*)(&|$)", "i");
+                //(^|&)      字符串开始或者&
+                //name       匹配字段名
+                //([^&]*)    除了&之外的其他字符0个或多个
+                // (&|$)     匹配&或者字符串结束
+                var r = window.location.search.substr(1).match(reg);
+                if (r != null) {
+                    return decodeURIComponent(r[2]);
+                }
+                //unescape    解码方法
+                return null;
+            }
+            function brightenKeyword(val, keyword) {
+                const Reg = new RegExp(keyword, 'g');
+                let res = '';
+                if (val) {
+                    res = val.replace(Reg, `<span style="color: red;">${keyword}</span>`);
+                    return res;
+                }
+            }
+
+
+        </script>
+        <script>
+            $(".showVideo").click(function () {
+                //先判断视频播放是否出现
+                // var isshow = window.getComputedStyle($('.video_inner'));
+                // if(isshow.display !== 'none' && $('.video_inner').offsetWidth > 0 && $('.video_inner').offsetHeight > 0){
+                if ($('.video_inner').is(':visible')) {
+                    $('.video_inner').css('display', 'none');
+                    $('.video_inner video')[0].pause();
+                } else {
+                    var id = $(this).attr('data-id');
+                    console.log(id, 'ppppppp')
+                    $.ajax({
+                        url: "/Home/Article/getvideo",
+                        type: "get",
+                        dataType: "json",
+                        data: { id: id },
+                        success: function (resp) {
+                            $('.video_inner').css('display', 'block');
+                            $('.video_inner video').attr('src', 'https://epaper.oss-cn-hangzhou.aliyuncs.com/' + resp.list.url);
+                        }
+                    })
+                }
+
+            })
+
+            $('.close_video').click(function () {
+                $('.video_inner').css('display', 'none');
+                $('.video_inner video')[0].pause();
+            })
+
+            function Base64() {
+                // private property
+                _keyStr = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+                // public method for encoding
+                this.encode = function (input) {
+                    var output = "";
+                    var chr1, chr2, chr3, enc1, enc2, enc3, enc4;
+                    var i = 0;
+                    input = _utf8_encode(input);
+                    while (i < input.length) {
+                        chr1 = input.charCodeAt(i++);
+                        chr2 = input.charCodeAt(i++);
+                        chr3 = input.charCodeAt(i++);
+                        enc1 = chr1 >> 2;
+                        enc2 = ((chr1 & 3) << 4) | (chr2 >> 4);
+                        enc3 = ((chr2 & 15) << 2) | (chr3 >> 6);
+                        enc4 = chr3 & 63;
+                        if (isNaN(chr2)) {
+                            enc3 = enc4 = 64;
+                        } else if (isNaN(chr3)) {
+                            enc4 = 64;
+                        }
+                        output = output +
+                            _keyStr.charAt(enc1) + _keyStr.charAt(enc2) +
+                            _keyStr.charAt(enc3) + _keyStr.charAt(enc4);
+                    }
+                    return output;
+                }
+
+                // public method for decoding
+                this.decode = function (input) {
+                    var output = "";
+                    var chr1, chr2, chr3;
+                    var enc1, enc2, enc3, enc4;
+                    var i = 0;
+                    input = input.replace(/[^A-Za-z0-9\+\/\=]/g, "");
+                    while (i < input.length) {
+                        enc1 = _keyStr.indexOf(input.charAt(i++));
+                        enc2 = _keyStr.indexOf(input.charAt(i++));
+                        enc3 = _keyStr.indexOf(input.charAt(i++));
+                        enc4 = _keyStr.indexOf(input.charAt(i++));
+                        chr1 = (enc1 << 2) | (enc2 >> 4);
+                        chr2 = ((enc2 & 15) << 4) | (enc3 >> 2);
+                        chr3 = ((enc3 & 3) << 6) | enc4;
+                        output = output + String.fromCharCode(chr1);
+                        if (enc3 != 64) {
+                            output = output + String.fromCharCode(chr2);
+                        }
+                        if (enc4 != 64) {
+                            output = output + String.fromCharCode(chr3);
+                        }
+                    }
+                    output = _utf8_decode(output);
+                    return output;
+                }
+
+                // private method for UTF-8 encoding
+                _utf8_encode = function (string) {
+                    string = string.replace(/\r\n/g, "\n");
+                    var utftext = "";
+                    for (var n = 0; n < string.length; n++) {
+                        var c = string.charCodeAt(n);
+                        if (c < 128) {
+                            utftext += String.fromCharCode(c);
+                        } else if ((c > 127) && (c < 2048)) {
+                            utftext += String.fromCharCode((c >> 6) | 192);
+                            utftext += String.fromCharCode((c & 63) | 128);
+                        } else {
+                            utftext += String.fromCharCode((c >> 12) | 224);
+                            utftext += String.fromCharCode(((c >> 6) & 63) | 128);
+                            utftext += String.fromCharCode((c & 63) | 128);
+                        }
+
+                    }
+                    return utftext;
+                }
+
+                // private method for UTF-8 decoding
+                _utf8_decode = function (utftext) {
+                    var string = "";
+                    var i = 0;
+                    var c = c1 = c2 = 0;
+                    while (i < utftext.length) {
+                        c = utftext.charCodeAt(i);
+                        if (c < 128) {
+                            string += String.fromCharCode(c);
+                            i++;
+                        } else if ((c > 191) && (c < 224)) {
+                            c2 = utftext.charCodeAt(i + 1);
+                            string += String.fromCharCode(((c & 31) << 6) | (c2 & 63));
+                            i += 2;
+                        } else {
+                            c2 = utftext.charCodeAt(i + 1);
+                            c3 = utftext.charCodeAt(i + 2);
+                            string += String.fromCharCode(((c & 15) << 12) | ((c2 & 63) << 6) | (c3 & 63));
+                            i += 3;
+                        }
+                    }
+                    return string;
+                }
+            }
+        </script>
+</body>
+
+</html>

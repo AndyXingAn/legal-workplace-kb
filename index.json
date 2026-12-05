@@ -14228,5 +14228,597 @@
     "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-01-22/pdf/02.pdf",
     "theme": "layoff-compensation",
     "source_type": "上海市人力资源和社会保障局官网维权栏目发布的劳动争议案例分析（载明基本案情与裁决结果）"
+  },
+  {
+    "id": "lwkb-933",
+    "title": "平级调岗却改上夜班且不付夜班津贴的，劳动者可被迫解除并主张经济补偿",
+    "tags": [
+      "调岗",
+      "夜班",
+      "夜班津贴",
+      "变相降薪",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-05-08",
+    "court": "南通市海门区人民法院",
+    "path": "cases/forced-resignation/lwkb-933-js-hm-day-to-night-shift-forced-quit.md",
+    "source_url": "https://www.jsfy.gov.cn/article/107432.html",
+    "theme": "forced-resignation",
+    "source_type": "江苏法院网刊载的南通市海门区人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-934",
+    "title": "病愈返岗后单方待岗发最低工资并以违纪解雇的，构成违法解除",
+    "tags": [
+      "病假返岗",
+      "待岗",
+      "变相降薪",
+      "违法解除",
+      "医疗期后"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-06-11",
+    "court": "昆山市人民法院；二审法院（载明二审驳回上诉、维持原判）",
+    "path": "cases/forced-resignation/lwkb-934-js-ks-return-from-illness-standby-illegal-dismissal.md",
+    "source_url": "https://www.jsfy.gov.cn/article/107588.html",
+    "theme": "forced-resignation",
+    "source_type": "江苏法院网刊载的昆山市人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-935",
+    "title": "微信确认且具备核心要素的用工协议可认定为书面劳动合同；口头辞退构成违法解除",
+    "tags": [
+      "电子劳动合同",
+      "微信",
+      "口头解除",
+      "二倍工资",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-02-17",
+    "court": "苏州市吴中区人民法院；苏州市中级人民法院二审维持原判",
+    "path": "cases/unsigned-contract/lwkb-935-js-sz-wechat-labor-contract-oral-dismissal.md",
+    "source_url": "https://www.jsfy.gov.cn/article/103150.html",
+    "theme": "unsigned-contract",
+    "source_type": "江苏法院网刊载的苏州市吴中区人民法院劳动争议典型裁判案例（苏州中院二审维持）"
+  },
+  {
+    "id": "lwkb-936",
+    "title": "明知劳动者因病不宜夜班仍强行安排并以旷工违纪解除的，构成违法解除",
+    "tags": [
+      "患病",
+      "夜班",
+      "用工关怀",
+      "违纪解除",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-15",
+    "court": "昆山市人民法院；二审法院（载明二审驳回上诉、维持原判）",
+    "path": "cases/forced-resignation/lwkb-936-js-ks-illness-refuse-night-shift-illegal-dismissal.md",
+    "source_url": "https://www.jsfy.gov.cn/article/104093.html",
+    "theme": "forced-resignation",
+    "source_type": "江苏法院网刊载的昆山市人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-937",
+    "title": "对多年前已处罚过错“翻旧账”再行解除且未通知工会的，构成违法解除",
+    "tags": [
+      "翻旧账",
+      "重复处罚",
+      "通知工会",
+      "违法解除",
+      "病假"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-03-31",
+    "court": "无锡市锡山区人民法院",
+    "path": "cases/layoff-compensation/lwkb-937-js-wx-old-account-repeated-punishment-dismissal.md",
+    "source_url": "https://www.jsfy.gov.cn/article/103710.html",
+    "theme": "layoff-compensation",
+    "source_type": "江苏法院网刊载的无锡市锡山区人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-938",
+    "title": "单方调岗增加工作量与通勤且不提待遇，劳动者被迫离职可获经济补偿",
+    "tags": [
+      "调岗",
+      "通勤",
+      "工作量",
+      "经济补偿",
+      "单身母亲"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-12",
+    "court": "淮安市清江浦区人民法院",
+    "path": "cases/forced-resignation/lwkb-938-js-huan-cui-unreasonable-transfer-commute-compensation.md",
+    "source_url": "https://www.jsfy.gov.cn/article/104081.html",
+    "theme": "forced-resignation",
+    "source_type": "江苏法院网刊载的淮安市清江浦区人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-939",
+    "title": "拒绝不合理异地全脱产培训并继续原岗出勤，不构成旷工；据此解除属违法",
+    "tags": [
+      "异地培训",
+      "调岗",
+      "旷工",
+      "违法解除",
+      "用工自主权"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-18",
+    "court": "上海市某区劳动人事争议仲裁委员会（上海市人力资源和社会保障局《人力资源社会保障》电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-939-sh-rsj-refuse-remote-training-not-absenteeism.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-12-18/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-940",
+    "title": "已审批入账的报销仍可事后复核；虚假报销构成严重违纪的可合法解除",
+    "tags": [
+      "虚假报销",
+      "员工手册",
+      "事后复核",
+      "合法解除",
+      "严重违纪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-01-15",
+    "court": "劳动人事争议仲裁委员会（上海市人力资源和社会保障局《人力资源社会保障》电子报刊载）",
+    "path": "cases/layoff-compensation/lwkb-940-sh-rsj-false-expense-claim-lawful-dismissal.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-01-15/aid/02-01.html",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-941",
+    "title": "解除理由以通知书载明内容为准，用人单位不得事后补充或扩大解释",
+    "tags": [
+      "解除理由",
+      "事后补充",
+      "形成权",
+      "违法解除",
+      "员工手册"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-01-29",
+    "court": "劳动人事争议仲裁委员会（上海市人力资源和社会保障局《人力资源社会保障》电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-941-sh-rsj-dismissal-reason-cannot-be-supplemented.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-01-29/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-942",
+    "title": "仅有晚餐补贴与晚打卡、无审批及安排证据的，不足以支持延时加班工资",
+    "tags": [
+      "加班工资",
+      "晚餐补贴",
+      "加班审批",
+      "举证责任",
+      "打卡记录"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-02-05",
+    "court": "劳动人事争议仲裁委员会；一审法院（载明维持仲裁结果）（上海市人社局电子报刊载）",
+    "path": "cases/overtime-pay/lwkb-942-sh-rsj-dinner-allowance-not-proof-of-overtime.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-02-05/aid/02-02.html",
+    "theme": "overtime-pay",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-943",
+    "title": "仅凭GPS轨迹与销售报告不完全吻合不足以认定伪造记录并合法解除",
+    "tags": [
+      "GPS",
+      "销售拜访",
+      "伪造记录",
+      "举证责任",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-10-09",
+    "court": "劳动人事争议仲裁委员会（上海市人社局电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-943-sh-rsj-gps-mismatch-not-enough-for-dismissal.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-10-09/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-944",
+    "title": "三年期合同试用期已满六个月后再延长的，超期部分应支付违法约定试用期赔偿金",
+    "tags": [
+      "试用期",
+      "延长试用期",
+      "违法约定",
+      "赔偿金",
+      "三年期合同"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-10-16",
+    "court": "劳动人事争议仲裁委员会（上海市人社局电子报刊载）",
+    "path": "cases/probation/lwkb-944-sh-rsj-illegal-extend-probation-compensation.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-10-16/aid/02-01.html",
+    "theme": "probation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-945",
+    "title": "约定连续两季度业绩不达标可无补偿解除的条款无效，径行解除构成违法解除",
+    "tags": [
+      "业绩考核",
+      "不能胜任",
+      "约定解除",
+      "违法解除",
+      "培训调岗"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-10-23",
+    "court": "劳动人事争议仲裁委员会（上海市人社局电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-945-sh-rsj-performance-target-clause-cannot-bypass-law.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-10-23/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-946",
+    "title": "劳动合同履行地与注册地不一致且无特约时，经济补偿封顶按履行地社平工资标准",
+    "tags": [
+      "经济补偿",
+      "履行地",
+      "注册地",
+      "社平工资封顶",
+      "调岗不成"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-10-30",
+    "court": "上海市某区劳动人事争议仲裁委员会（上海市人社局电子报刊载）",
+    "path": "cases/layoff-compensation/lwkb-946-sh-rsj-economic-compensation-cap-by-performance-place.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-10-30/aid/02-01.html",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-947",
+    "title": "劳动合同期满时劳动者同时达到法定退休年龄的，终止合同一般无需支付经济补偿",
+    "tags": [
+      "法定退休年龄",
+      "合同终止",
+      "经济补偿",
+      "合同期满"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-11-06",
+    "court": "劳动人事争议仲裁委员会（载明后续一审、二审亦未支持；上海市人社局电子报刊载）",
+    "path": "cases/layoff-compensation/lwkb-947-sh-rsj-retire-at-contract-expiry-no-severance.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-11-06/aid/02-01.html",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-948",
+    "title": "非恶意短期迟延发薪且已纠正的，劳动者据此被迫解除未必获经济补偿",
+    "tags": [
+      "被迫解除",
+      "未及时足额支付",
+      "迟延发薪",
+      "主观恶意",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-11-13",
+    "court": "上海市某区劳动人事争议仲裁委员会（上海市人社局电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-948-sh-rsj-short-wage-delay-no-forced-quit-severance.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-11-13/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-949",
+    "title": "竞业限制未约定补偿标准的，劳动者履约后可主张解除前十二个月平均工资的30%",
+    "tags": [
+      "竞业限制",
+      "未约定补偿",
+      "百分之三十",
+      "最低工资"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-11",
+    "court": "劳动人事争议仲裁委员会（上海市人社局电子报刊载）",
+    "path": "cases/non-compete/lwkb-949-sh-rsj-noncompete-no-rate-default-30-percent.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-12-11/aid/02-01.html",
+    "theme": "non-compete",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-950",
+    "title": "利用岗位便利将非会员消费积分转入亲属账户兑换礼品，可构成严重违纪合法解除",
+    "tags": [
+      "严重违纪",
+      "会员积分",
+      "谋取私利",
+      "员工手册",
+      "合法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-25",
+    "court": "劳动人事争议仲裁委员会（上海市人社局电子报刊载）",
+    "path": "cases/layoff-compensation/lwkb-950-sh-rsj-member-points-diversion-serious-misconduct.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-12-25/aid/02-01.html",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-951",
+    "title": "多部门联合约谈追回转移资金，18名劳动者欠薪执行款当日到位",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-02-12",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-951-sh-wage-exec-20260212-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-02-12/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-952",
+    "title": "群体性欠薪执行中运用阶梯式震慑与精准保障兑现劳动者工资",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-02-26",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-952-sh-wage-exec-20260226-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-02-26/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-953",
+    "title": "物流企业欠薪执行中通过财产查控与联动督促兑现劳动者报酬",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-02-26",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-953-sh-wage-exec-20260226-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-02-26/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-954",
+    "title": "仲裁调解后拒不履行的，法院财产保全与执行联动保障欠薪兑现",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-03-05",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-954-sh-wage-exec-20260305-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-03-05/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-955",
+    "title": "人社行政处理决定待诉期内法院保全，助力建设工程领域欠薪执行",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-03-05",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-955-sh-wage-exec-20260305-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-03-05/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-956",
+    "title": "网络科技公司欠薪执行中通过查控与协商兑现多名劳动者工资",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-03-12",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-956-sh-wage-exec-20260312-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-03-12/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-957",
+    "title": "人社与法院联动推进美容诊所欠薪行政处理决定的执行兑现",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-03-12",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-957-sh-wage-exec-20260312-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-03-12/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-958",
+    "title": "执行中追查关联资金与责任主体，推动塑料制品企业欠薪兑现",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-03-19",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-958-sh-wage-exec-20260319-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-03-19/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-959",
+    "title": "保健服务企业欠薪执行中通过联动措施兑现劳动者工资",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-03-19",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-959-sh-wage-exec-20260319-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-03-19/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-960",
+    "title": "信息科技公司拖欠百余名劳动者工资的欠薪治理与执行处置",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "府院联动",
+      "劳动报酬",
+      "典型案例"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-03-26",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-960-sh-wage-exec-20260326-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-03-26/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-961",
+    "title": "无财产可执行时启用企业欠薪保障金垫付保障破产企业职工基本生活",
+    "tags": [
+      "欠薪",
+      "欠薪保障金",
+      "破产",
+      "职工工资",
+      "府院联动"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-03-26",
+    "court": "上海市相关人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-961-sh-wage-exec-20260326-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-03-26/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-962",
+    "title": "无正当理由拒赴合理项目现场的，用人单位可依约扣发浮动“表现奖”",
+    "tags": [
+      "表现奖",
+      "绩效奖金",
+      "用工自主权",
+      "勤勉义务",
+      "项目安排"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-05-09",
+    "court": "江苏省相关人民法院（江苏法院网刊载；载明判决后双方均未上诉）",
+    "path": "cases/other/lwkb-962-js-refuse-onsite-project-performance-bonus-deduction.md",
+    "source_url": "https://www.jsfy.gov.cn/article/104075.html",
+    "theme": "other",
+    "source_type": "江苏法院网刊载的劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-963",
+    "title": "超龄务工人员工伤认定超期不被受理的，仍可按提供劳务者受害责任主张民事赔偿",
+    "tags": [
+      "超龄用工",
+      "工伤认定超期",
+      "劳务关系",
+      "人身损害",
+      "银发就业"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-12-10",
+    "court": "如皋市人民法院",
+    "path": "cases/other/lwkb-963-js-rg-overage-worker-injury-civil-claim-after-workinjury-timeout.md",
+    "source_url": "https://www.jsfy.gov.cn/article/106210.html",
+    "theme": "other",
+    "source_type": "江苏法院网刊载的如皋市人民法院典型裁判案例"
+  },
+  {
+    "id": "lwkb-964",
+    "title": "工厂整体搬迁引发62人群体劳资纠纷，可通过府院联动与示范调解分期兑现工资与补偿",
+    "tags": [
+      "工厂搬迁",
+      "群体性纠纷",
+      "府院联动",
+      "示范调解",
+      "经济补偿"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-11",
+    "court": "淮安市清江浦区人民法院（府院联动调解）",
+    "path": "cases/layoff-compensation/lwkb-964-js-huan-factory-relocation-62-workers-mediation.md",
+    "source_url": "https://www.jsfy.gov.cn/article/108100.html",
+    "theme": "layoff-compensation",
+    "source_type": "江苏法院网刊载的淮安市清江浦区人民法院群体性劳资纠纷化解典型案例"
+  },
+  {
+    "id": "lwkb-965",
+    "title": "工作疏漏类“违纪”不得套用“不服从命令”罚款条款过度扣款，监察督促后应补发",
+    "tags": [
+      "克扣工资",
+      "违纪扣款",
+      "劳动监察",
+      "规章制度",
+      "物业"
+    ],
+    "case_no": "官方发布时未公布案号（劳动监察案件）",
+    "date": "2025-11-20",
+    "court": "上海市普陀区人力资源和社会保障局行政执法科（劳动监察）",
+    "path": "cases/other/lwkb-965-sh-putuo-discipline-deduction-vs-wage-withholding.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-11-20/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
   }
 ]
