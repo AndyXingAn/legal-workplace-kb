@@ -1,10 +1,10 @@
 # 案例总目录
 
-本库共收录 **932** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
+本库共收录 **965** 条已核验官方出处的案例。分类计数见 README。条目按主题排列，同一主题内按官方发布日期、再按编号排列。
 
 > 这是普法科普与内容生产用知识库，不是法律意见；覆盖并非全部五年案例。
 
-## 裁员赔偿与经济补偿（158）
+## 裁员赔偿与经济补偿（164）
 
 - [lwkb-012](layoff-compensation/lwkb-012-guiding-180-dismissal-notice-grounds.md) 判断违法解除，以解除通知载明的理由为准，单位不能事后补理由（2022-07-06；（2018）苏0724民初2732号；（2019）苏07民终658号）
 - [lwkb-015](layoff-compensation/lwkb-015-guiding-183-year-end-bonus-after-dismissal.md) 非因劳动者单方过失或主动辞职而离职，符合条件的仍可主张年终奖（2022-07-06；（2018）沪0101民初10726号；（2018）沪02民终11292号）
@@ -164,8 +164,14 @@
 - [lwkb-916](layoff-compensation/lwkb-916-hz25-01-last-place-elimination-transfer-compensation.md) 末位淘汰不等于不能胜任，单方跨地调岗后以合同到期终止仍应支付经济补偿（2025-04-29；官方发布时未公布案号）
 - [lwkb-923](layoff-compensation/lwkb-923-js-ks-renewal-same-pay-six-day-week.md) 续签无固定期限合同时“同薪单休”变相降低劳动条件的，终止合同应支付赔偿金（2026-12-01；官方发布时未公布案号）
 - [lwkb-932](layoff-compensation/lwkb-932-sh-rsj-third-party-project-end-objective-change.md) 第三方项目合作因未续标终止且岗位依附该项目的，可构成客观情况重大变化（2026-01-22；官方发布时未公布案号）
+- [lwkb-937](layoff-compensation/lwkb-937-js-wx-old-account-repeated-punishment-dismissal.md) 对多年前已处罚过错“翻旧账”再行解除且未通知工会的，构成违法解除（2025-03-31；官方发布时未公布案号）
+- [lwkb-940](layoff-compensation/lwkb-940-sh-rsj-false-expense-claim-lawful-dismissal.md) 已审批入账的报销仍可事后复核；虚假报销构成严重违纪的可合法解除（2026-01-15；官方发布时未公布案号）
+- [lwkb-946](layoff-compensation/lwkb-946-sh-rsj-economic-compensation-cap-by-performance-place.md) 劳动合同履行地与注册地不一致且无特约时，经济补偿封顶按履行地社平工资标准（2025-10-30；官方发布时未公布案号）
+- [lwkb-947](layoff-compensation/lwkb-947-sh-rsj-retire-at-contract-expiry-no-severance.md) 劳动合同期满时劳动者同时达到法定退休年龄的，终止合同一般无需支付经济补偿（2025-11-06；官方发布时未公布案号）
+- [lwkb-950](layoff-compensation/lwkb-950-sh-rsj-member-points-diversion-serious-misconduct.md) 利用岗位便利将非会员消费积分转入亲属账户兑换礼品，可构成严重违纪合法解除（2025-12-25；官方发布时未公布案号）
+- [lwkb-964](layoff-compensation/lwkb-964-js-huan-factory-relocation-62-workers-mediation.md) 工厂整体搬迁引发62人群体劳资纠纷，可通过府院联动与示范调解分期兑现工资与补偿（2026-11-11；官方发布时未公布案号）
 
-## 变相逼退 / 恶意调岗（32）
+## 变相逼退 / 恶意调岗（41）
 
 - [lwkb-036](forced-resignation/lwkb-036-batch4-pregnant-transfer-pay-cut.md) 用人单位不得因女职工怀孕擅自调岗并降低工资待遇（2025-04-16；官方发布时未公布案号）
 - [lwkb-050](forced-resignation/lwkb-050-wage2024-change-pay-method.md) 用人单位变更工资支付方式应与劳动者协商一致（2024-01-25；官方发布时未公布案号）
@@ -199,8 +205,17 @@
 - [lwkb-918](forced-resignation/lwkb-918-hz25-03-wechat-group-removal-not-dismissal.md) 仅微信群通知并移出群聊不构成合法解除，劳动关系可持续至仲裁确认之日（2025-04-29；官方发布时未公布案号）
 - [lwkb-919](forced-resignation/lwkb-919-hz25-04-breastfeeding-time-illegal-dismissal.md) 考勤未剔除法定哺乳时间即以迟到早退辞退，构成违法解除（2025-04-29；官方发布时未公布案号）
 - [lwkb-927](forced-resignation/lwkb-927-js-zj-breastfeeding-dismissal-resume.md) 哺乳期内以履历轻微不符为由辞退，构成违法解除（2025-01-17；官方发布时未公布案号）
+- [lwkb-933](forced-resignation/lwkb-933-js-hm-day-to-night-shift-forced-quit.md) 平级调岗却改上夜班且不付夜班津贴的，劳动者可被迫解除并主张经济补偿（2026-05-08；官方发布时未公布案号）
+- [lwkb-934](forced-resignation/lwkb-934-js-ks-return-from-illness-standby-illegal-dismissal.md) 病愈返岗后单方待岗发最低工资并以违纪解雇的，构成违法解除（2026-06-11；官方发布时未公布案号）
+- [lwkb-936](forced-resignation/lwkb-936-js-ks-illness-refuse-night-shift-illegal-dismissal.md) 明知劳动者因病不宜夜班仍强行安排并以旷工违纪解除的，构成违法解除（2025-05-15；官方发布时未公布案号）
+- [lwkb-938](forced-resignation/lwkb-938-js-huan-cui-unreasonable-transfer-commute-compensation.md) 单方调岗增加工作量与通勤且不提待遇，劳动者被迫离职可获经济补偿（2025-05-12；官方发布时未公布案号）
+- [lwkb-939](forced-resignation/lwkb-939-sh-rsj-refuse-remote-training-not-absenteeism.md) 拒绝不合理异地全脱产培训并继续原岗出勤，不构成旷工；据此解除属违法（2025-12-18；官方发布时未公布案号）
+- [lwkb-941](forced-resignation/lwkb-941-sh-rsj-dismissal-reason-cannot-be-supplemented.md) 解除理由以通知书载明内容为准，用人单位不得事后补充或扩大解释（2026-01-29；官方发布时未公布案号）
+- [lwkb-943](forced-resignation/lwkb-943-sh-rsj-gps-mismatch-not-enough-for-dismissal.md) 仅凭GPS轨迹与销售报告不完全吻合不足以认定伪造记录并合法解除（2025-10-09；官方发布时未公布案号）
+- [lwkb-945](forced-resignation/lwkb-945-sh-rsj-performance-target-clause-cannot-bypass-law.md) 约定连续两季度业绩不达标可无补偿解除的条款无效，径行解除构成违法解除（2025-10-23；官方发布时未公布案号）
+- [lwkb-948](forced-resignation/lwkb-948-sh-rsj-short-wage-delay-no-forced-quit-severance.md) 非恶意短期迟延发薪且已纠正的，劳动者据此被迫解除未必获经济补偿（2025-11-13；官方发布时未公布案号）
 
-## 试用期被辞退（10）
+## 试用期被辞退（11）
 
 - [lwkb-001](probation/lwkb-001-refuse-illegal-overtime-probation.md) 试用期拒绝违法超时加班，不能被认定为不符合录用条件（2021-08-26；官方发布时未公布案号）
 - [lwkb-061](probation/lwkb-061-gd2024-offer-breach.md) 发出聘用通知后又拒绝建立劳动关系，构成预约合同违约（2024-04-30；官方发布时未公布案号）
@@ -212,8 +227,9 @@
 - [lwkb-896](probation/lwkb-896-cz25-04-extended-probation-invalid.md) 即使双方协商同意，延长试用期仍属于二次约定试用期，应当认定无效（2026-05-06；官方发布时未公布案号）
 - [lwkb-902](probation/lwkb-902-ha26-01-overlong-probation-dismissal.md) 一年期劳动合同约定三个月试用期违法，试用期法定届满后仍以试用期为由解除构成违法解除（2026-05-08；官方发布时未公布案号）
 - [lwkb-931](probation/lwkb-931-js-xy-probation-exam-fail-lawful-dismissal.md) 试用期合理考核未达标且劳动者签字确认的，用人单位可依法解除（2025-05-12；官方发布时未公布案号）
+- [lwkb-944](probation/lwkb-944-sh-rsj-illegal-extend-probation-compensation.md) 三年期合同试用期已满六个月后再延长的，超期部分应支付违法约定试用期赔偿金（2025-10-16；官方发布时未公布案号）
 
-## 加班费取证与工时（29）
+## 加班费取证与工时（30）
 
 - [lwkb-002](overtime-pay/lwkb-002-waiver-of-overtime-pay-void.md) 签订“放弃加班费”“奋斗者计划”协议后，仍可依法主张加班费（2021-08-26；官方发布时未公布案号）
 - [lwkb-003](overtime-pay/lwkb-003-overtime-without-approval-form.md) 公司未走加班审批手续，不等于可以不认定加班事实（2021-08-26；官方发布时未公布案号）
@@ -244,8 +260,9 @@
 - [lwkb-898](overtime-pay/lwkb-898-cz25-06-comprehensive-hours-cycle.md) 经审批以年为周期综合计算工时的，周期届满前不能以未月结加班费为由主张经济补偿（2026-05-06；官方发布时未公布案号）
 - [lwkb-924](overtime-pay/lwkb-924-js-ks-malicious-unauthorized-overtime.md) 消极怠工且未经批准擅自到岗“加班”无产出的，加班费请求一般不予支持（2026-04-20；官方发布时未公布案号）
 - [lwkb-925](overtime-pay/lwkb-925-js-nt-remote-customer-service-overtime.md) 下班后在家线上处理客户业务可构成加班，不能仅以未审批否定（2025-12-08；官方发布时未公布案号）
+- [lwkb-942](overtime-pay/lwkb-942-sh-rsj-dinner-allowance-not-proof-of-overtime.md) 仅有晚餐补贴与晚打卡、无审批及安排证据的，不足以支持延时加班工资（2026-02-05；官方发布时未公布案号）
 
-## 不签劳动合同的双倍工资（51）
+## 不签劳动合同的双倍工资（52）
 
 - [lwkb-011](unsigned-contract/lwkb-011-guiding-179-cooperation-as-employment.md) 名为“合作经营”、实为劳动管理的，应当认定存在劳动关系（2022-07-06；（2017）京0108民初45496号；（2018）京01民终5911号；（2019）京民申986号）
 - [lwkb-022](unsigned-contract/lwkb-022-guiding-240-ride-hailing-no-employment.md) 代驾平台必要的运营管理和风控，不等于支配性劳动管理（2024-12-24；（2023）京01民终6036号）
@@ -298,8 +315,9 @@
 - [lwkb-917](unsigned-contract/lwkb-917-hz25-02-backdated-contract-no-double-wage.md) 补签劳动合同且期限覆盖入职日的，一般不再支持未签合同二倍工资（2025-04-29；官方发布时未公布案号）
 - [lwkb-922](unsigned-contract/lwkb-922-js-ks-student-worker-double-wage.md) 临近毕业的在校生全日制提供劳动的，可认定劳动关系并主张未签合同二倍工资（2026-02-03；官方发布时未公布案号）
 - [lwkb-926](unsigned-contract/lwkb-926-js-ks-renewal-stalemate-no-double-wage.md) 劳动者要求涨薪致续签僵局、公司善意维持用工的，一般不支持二倍工资（2026-06-11；官方发布时未公布案号）
+- [lwkb-935](unsigned-contract/lwkb-935-js-sz-wechat-labor-contract-oral-dismissal.md) 微信确认且具备核心要素的用工协议可认定为书面劳动合同；口头辞退构成违法解除（2025-02-17；官方发布时未公布案号）
 
-## 竞业限制（41）
+## 竞业限制（42）
 
 - [lwkb-016](non-compete/lwkb-016-guiding-184-noncompete-period-suspension-void.md) 约定“仲裁诉讼期间不计入竞业限制期限”的条款无效（2022-07-06；（2017）京0108民初45728号；（2018）京01民终5826号）
 - [lwkb-018](non-compete/lwkb-018-guiding-190-competition-not-just-business-scope.md) 判断竞业限制中的竞争关系，不能只看营业执照经营范围是否重合（2022-12-09；（2021）沪0115民初35993号；（2021）沪01民终12282号）
@@ -342,6 +360,7 @@
 - [lwkb-888](non-compete/lwkb-888-ln22-noncompete-unpaid-compensation.md) 用人单位因自身原因超过三个月未支付竞业限制经济补偿的，劳动者此后无需承担违约责任（2022-07-15；官方发布时未公布案号）
 - [lwkb-914](non-compete/lwkb-914-cd25-03-employer-unilateral-end-noncompete.md) 用人单位可单方解除竞业限制协议，但须支付解除前相应经济补偿（2025-05-06；官方发布时未公布案号）
 - [lwkb-928](non-compete/lwkb-928-js-wx-noncompete-must-pay-compensation.md) 劳动者已履行竞业限制的，用人单位不得以“无商业秘密”拒付补偿金（2026-05-08；官方发布时未公布案号）
+- [lwkb-949](non-compete/lwkb-949-sh-rsj-noncompete-no-rate-default-30-percent.md) 竞业限制未约定补偿标准的，劳动者履约后可主张解除前十二个月平均工资的30%（2025-12-11；官方发布时未公布案号）
 
 ## 职场霸凌与职场性骚扰（11）
 
@@ -357,7 +376,7 @@
 - [lwkb-929](workplace-bullying/lwkb-929-js-nt-harass-female-supervisor-dismissal.md) 员工微信骚扰女领导并散布不当言论的，用人单位解除一般不构成违法（2024-04-24；官方发布时未公布案号）
 - [lwkb-930](workplace-bullying/lwkb-930-js-sz-chef-harass-colleague-dismissal.md) 厨师长对女同事持续发送淫秽信息构成性骚扰的，用人单位可依法解除（2024-03-08；官方发布时未公布案号）
 
-## 其他高频劳动争议（600）
+## 其他高频劳动争议（614）
 
 - [lwkb-014](other/lwkb-014-guiding-182-bonus-approval-duty.md) 奖金条件已成就，单位无正当理由拒绝审批的，仍应按规定发放（2022-07-06；（2018）苏0104民初6032号；（2018）苏01民终10066号）
 - [lwkb-017](other/lwkb-017-guiding-185-regional-employment-discrimination.md) 仅因地域等与工作内在要求无关的因素拒绝录用，构成就业歧视（2022-07-06；（2019）浙0192民初6405号；（2020）浙01民终736号）
@@ -959,3 +978,17 @@
 - [lwkb-913](other/lwkb-913-cd25-02-company-deregister-without-liquidation-injury.md) 用人单位未参保且未经清算即注销的，清算义务人股东应承担工伤保险责任（2025-05-06；官方发布时未公布案号）
 - [lwkb-920](other/lwkb-920-bj24-08-executive-conflict-of-interest-dismissal.md) 高管隐瞒利益冲突且违规关联交易嫌疑的，用人单位可依法解除劳动合同（2024-12-17；官方发布时未公布案号）
 - [lwkb-921](other/lwkb-921-bj24-10-hospital-training-service-period-penalty.md) 事业单位出资脱产医师培训可约定服务期，协商支付的培训违约金一般不予返还（2024-12-17；官方发布时未公布案号）
+- [lwkb-951](other/lwkb-951-sh-wage-exec-20260212-0201.md) 多部门联合约谈追回转移资金，18名劳动者欠薪执行款当日到位（2026-02-12；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-952](other/lwkb-952-sh-wage-exec-20260226-0201.md) 群体性欠薪执行中运用阶梯式震慑与精准保障兑现劳动者工资（2026-02-26；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-953](other/lwkb-953-sh-wage-exec-20260226-0202.md) 物流企业欠薪执行中通过财产查控与联动督促兑现劳动者报酬（2026-02-26；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-954](other/lwkb-954-sh-wage-exec-20260305-0201.md) 仲裁调解后拒不履行的，法院财产保全与执行联动保障欠薪兑现（2026-03-05；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-955](other/lwkb-955-sh-wage-exec-20260305-0202.md) 人社行政处理决定待诉期内法院保全，助力建设工程领域欠薪执行（2026-03-05；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-956](other/lwkb-956-sh-wage-exec-20260312-0201.md) 网络科技公司欠薪执行中通过查控与协商兑现多名劳动者工资（2026-03-12；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-957](other/lwkb-957-sh-wage-exec-20260312-0202.md) 人社与法院联动推进美容诊所欠薪行政处理决定的执行兑现（2026-03-12；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-958](other/lwkb-958-sh-wage-exec-20260319-0201.md) 执行中追查关联资金与责任主体，推动塑料制品企业欠薪兑现（2026-03-19；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-959](other/lwkb-959-sh-wage-exec-20260319-0202.md) 保健服务企业欠薪执行中通过联动措施兑现劳动者工资（2026-03-19；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-960](other/lwkb-960-sh-wage-exec-20260326-0201.md) 信息科技公司拖欠百余名劳动者工资的欠薪治理与执行处置（2026-03-26；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-961](other/lwkb-961-sh-wage-exec-20260326-0202.md) 无财产可执行时启用企业欠薪保障金垫付保障破产企业职工基本生活（2026-03-26；官方发布时未公布案号（执行实施典型案例））
+- [lwkb-962](other/lwkb-962-js-refuse-onsite-project-performance-bonus-deduction.md) 无正当理由拒赴合理项目现场的，用人单位可依约扣发浮动“表现奖”（2025-05-09；官方发布时未公布案号）
+- [lwkb-963](other/lwkb-963-js-rg-overage-worker-injury-civil-claim-after-workinjury-timeout.md) 超龄务工人员工伤认定超期不被受理的，仍可按提供劳务者受害责任主张民事赔偿（2025-12-10；官方发布时未公布案号）
+- [lwkb-965](other/lwkb-965-sh-putuo-discipline-deduction-vs-wage-withholding.md) 工作疏漏类“违纪”不得套用“不服从命令”罚款条款过度扣款，监察督促后应补发（2025-11-20；官方发布时未公布案号（劳动监察案件））
