@@ -14820,5 +14820,606 @@
     "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-11-20/aid/02-01.html",
     "theme": "other",
     "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-966",
+    "title": "轻资产欠薪执行可查控微信公众号等数字财产促使企业履约",
+    "tags": [
+      "欠薪",
+      "强制执行",
+      "数字财产",
+      "微信公众号",
+      "府院联动"
+    ],
+    "case_no": "官方发布时未公布案号（执行实施典型案例）",
+    "date": "2026-02-12",
+    "court": "上海市嘉定区人民法院（上海市高院、市人社局联合发布欠薪治理典型案例）",
+    "path": "cases/other/lwkb-966-sh-wage-exec-wechat-official-account-digital-asset.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-02-12/aid/02-03.html",
+    "theme": "other",
+    "source_type": "上海市高级人民法院、上海市人力资源和社会保障局联合发布的欠薪治理典型案例（市人社局电子报刊载）"
+  },
+  {
+    "id": "lwkb-967",
+    "title": "用人单位将已申请的育儿假强行计为年休假并扣减年休假工资的，应补付未休年休假工资",
+    "tags": [
+      "育儿假",
+      "年休假",
+      "工资",
+      "生育支持"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-04-09",
+    "court": "昆山市人民法院",
+    "path": "cases/other/lwkb-967-js-ks-parental-leave-misclassified-as-annual-leave.md",
+    "source_url": "https://www.jsfy.gov.cn/article/103830.html",
+    "theme": "other",
+    "source_type": "江苏法院网刊载的昆山市人民法院劳动争议典型裁判案例"
+  },
+  {
+    "id": "lwkb-968",
+    "title": "用人单位投保商业意外险不能替代法定工伤保险缴费义务",
+    "tags": [
+      "工伤保险",
+      "意外险",
+      "替代"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-07-16",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/layoff-compensation/lwkb-968-sh-rsj-20260716-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-07-16/aid/02-01.html",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-969",
+    "title": "事假未获批准仍擅自不到岗的，用人单位可以旷工为由合法解除",
+    "tags": [
+      "事假",
+      "旷工",
+      "合法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-07-23",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-969-sh-rsj-20260723-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-07-23/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-970",
+    "title": "劳动合同约定十三薪且无“年底在职”限制的，中途离职可按比例折算",
+    "tags": [
+      "十三薪",
+      "工资"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-07-30",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/other/lwkb-970-sh-rsj-20260730-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-07-30/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-971",
+    "title": "对三期女职工单方加设绩效并全额扣发奖金的，特殊保护规则应优先适用",
+    "tags": [
+      "三期",
+      "女职工",
+      "奖金"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-08-06",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/other/lwkb-971-sh-rsj-20260806-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-08-06/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-972",
+    "title": "以不符合录用条件解除须在合理时限内作出，久拖再解除可能构成违法解除",
+    "tags": [
+      "试用期",
+      "录用条件",
+      "解除时限"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-08-13",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/probation/lwkb-972-sh-rsj-20260813-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-08-13/aid/02-01.html",
+    "theme": "probation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-973",
+    "title": "竞业限制违约不以造成实际损害为要件，离职设立竞争公司可追究违约责任",
+    "tags": [
+      "竞业限制",
+      "违约"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-08-20",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/non-compete/lwkb-973-sh-rsj-20260820-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-08-20/aid/02-01.html",
+    "theme": "non-compete",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-974",
+    "title": "口头降薪已实际履行超过一个月且无欺诈胁迫的，劳动者事后主张差额难获支持",
+    "tags": [
+      "口头变更",
+      "实际履行",
+      "降薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-09-10",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/other/lwkb-974-sh-rsj-20260910-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-09-10/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-975",
+    "title": "店长碎片化顾客沟通记录不足以单独证明用人单位安排延时加班",
+    "tags": [
+      "加班",
+      "店长",
+      "沟通记录"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-10-08",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/overtime-pay/lwkb-975-sh-rsj-20261008-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-10-08/aid/02-01.html",
+    "theme": "overtime-pay",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-976",
+    "title": "病假材料形式瑕疵与就诊事实应综合审查，不能仅凭材料瑕疵径行否定病假",
+    "tags": [
+      "病假",
+      "形式审查"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-10-15",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/other/lwkb-976-sh-rsj-20261015-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-10-15/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-977",
+    "title": "跨区合理调岗未超限度的，劳动者拒不到岗被按旷工解除可获支持",
+    "tags": [
+      "调岗",
+      "跨区"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-05",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-977-sh-rsj-20261105-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-11-05/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-978",
+    "title": "高管未申报外部任职利益冲突构成严重违纪的，用人单位可合法解除",
+    "tags": [
+      "高管",
+      "利益冲突",
+      "解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-12",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/layoff-compensation/lwkb-978-sh-rsj-20261112-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-11-12/aid/02-01.html",
+    "theme": "layoff-compensation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-979",
+    "title": "商品车短驳业务中劳动者与哪一主体建立劳动关系应综合从属性认定",
+    "tags": [
+      "劳动关系",
+      "短驳"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-19",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/other/lwkb-979-sh-rsj-20261119-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-11-19/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-980",
+    "title": "以手部天生胎记影响品牌形象为由解除，构成就业歧视与违法解除",
+    "tags": [
+      "就业歧视",
+      "胎记",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-26",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-980-sh-rsj-20261126-0201.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-11-26/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-981",
+    "title": "试用期内不办社保致员工无法医保报销的，监察可责令补缴并由企业承担相应责任",
+    "tags": [
+      "劳动监察",
+      "维权"
+    ],
+    "case_no": "官方发布时未公布案号（劳动监察案件）",
+    "date": "2026-08-20",
+    "court": "上海市相关区人力资源和社会保障局（劳动监察）",
+    "path": "cases/other/lwkb-981-sh-rsj-insp-20260820-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-08-20/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-982",
+    "title": "仅以未打卡为由扣发工资的，监察可认定克扣工资并督促补发",
+    "tags": [
+      "劳动监察",
+      "维权"
+    ],
+    "case_no": "官方发布时未公布案号（劳动监察案件）",
+    "date": "2026-11-19",
+    "court": "上海市相关区人力资源和社会保障局（劳动监察）",
+    "path": "cases/other/lwkb-982-sh-rsj-insp-20261119-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-11-19/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-983",
+    "title": "未获批非标准工时仍超时延长工时的，监察可查处并督促整改",
+    "tags": [
+      "劳动监察",
+      "维权"
+    ],
+    "case_no": "官方发布时未公布案号（劳动监察案件）",
+    "date": "2026-07-23",
+    "court": "上海市相关区人力资源和社会保障局（劳动监察）",
+    "path": "cases/other/lwkb-983-sh-rsj-insp-20260723-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-07-23/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-984",
+    "title": "招聘登记表询问女性是否怀孕等婚育信息的，监察可认定就业歧视并责令改正",
+    "tags": [
+      "劳动监察",
+      "维权"
+    ],
+    "case_no": "官方发布时未公布案号（劳动监察案件）",
+    "date": "2026-07-16",
+    "court": "上海市相关区人力资源和社会保障局（劳动监察）",
+    "path": "cases/other/lwkb-984-sh-rsj-insp-20260716-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-07-16/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-985",
+    "title": "病假工资拖欠与未交合同文本等交叉投诉，监察可柔性调处促成补发与规范",
+    "tags": [
+      "劳动监察",
+      "维权"
+    ],
+    "case_no": "官方发布时未公布案号（劳动监察案件）",
+    "date": "2026-10-15",
+    "court": "上海市相关区人力资源和社会保障局（劳动监察）",
+    "path": "cases/other/lwkb-985-sh-rsj-insp-20261015-0202.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-10-15/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-986",
+    "title": "孕期取消每月固定发放的绩效工资构成违法降薪，应补足差额",
+    "tags": [
+      "三期",
+      "女职工",
+      "绩效工资",
+      "降薪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-10-22",
+    "court": "劳动人事争议仲裁委员会（上海市人社局电子报刊载）",
+    "path": "cases/other/lwkb-986-sh-rsj-pregnancy-cancel-fixed-performance-pay.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-10-22/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-987",
+    "title": "休带薪年休假视同出勤，用人单位不得据此扣除全勤奖",
+    "tags": [
+      "年休假",
+      "全勤奖",
+      "视同出勤"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-10-22",
+    "court": "劳动人事争议仲裁委员会（上海市人社局电子报刊载；载明调解补发）",
+    "path": "cases/other/lwkb-987-sh-rsj-annual-leave-cannot-cut-full-attendance-bonus.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-10-22/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-988",
+    "title": "以打车报销违纪为由解除缺乏制度与审批依据的，构成违法解除",
+    "tags": [
+      "违法解除",
+      "打车报销",
+      "规章制度",
+      "举证责任"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-09-04",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-988-sh-rsj-20250904-cheng-taxi.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-09-04/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-989",
+    "title": "职业中介不成功的，不得以合同约定拒绝退还中介服务费",
+    "tags": [
+      "职业中介",
+      "中介服务费",
+      "退费",
+      "劳动监察"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-09-04",
+    "court": "上海市区级人力资源和社会保障局劳动保障监察（电子报刊载）",
+    "path": "cases/other/lwkb-989-sh-rsj-20250904-fei-agency-fee.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-09-04/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-990",
+    "title": "营业性理发店“学徒工”具备从属性的，可认定劳动关系并调解补偿",
+    "tags": [
+      "学徒工",
+      "劳动关系认定",
+      "从属性",
+      "未签劳动合同"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-09-11",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/unsigned-contract/lwkb-990-sh-rsj-20250911-huang-apprentice.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-09-11/aid/02-01.html",
+    "theme": "unsigned-contract",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-991",
+    "title": "劳动者预告辞职后单位要求提前离岗的，一般不另行构成违法解除",
+    "tags": [
+      "预告解除",
+      "提前离岗",
+      "三十日通知期",
+      "违法解除"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-09-18",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-991-sh-rsj-20250918-tan-early-leave.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-09-18/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-992",
+    "title": "营业执照经营范围不等于人力资源服务许可，擅自职介可没收违法所得",
+    "tags": [
+      "职业中介",
+      "行政许可",
+      "劳务派遣",
+      "过罚相当"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-09-18",
+    "court": "上海市区级人力资源和社会保障局劳动保障监察（电子报刊载）",
+    "path": "cases/other/lwkb-992-sh-rsj-20250918-jinshan-zhongjie.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-09-18/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-993",
+    "title": "休年休假不等于可全额扣发当月高温津贴，可按实际出勤日协商折算",
+    "tags": [
+      "高温津贴",
+      "年休假",
+      "劳动报酬",
+      "调解"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2025-09-25",
+    "court": "街道劳动人事争议调解中心（上海市人社局电子报刊载）",
+    "path": "cases/other/lwkb-993-sh-rsj-20250925-gaowen.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2025-09-25/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-994",
+    "title": "主张销售订单被篡改构成严重违纪解除的，用人单位须就违纪事实充分举证",
+    "tags": [
+      "违法解除",
+      "举证责任",
+      "销售业绩",
+      "严重违纪"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-12-03",
+    "court": "劳动人事争议仲裁委员会或人民法院（上海市人社局《人力资源社会保障》电子报刊载）",
+    "path": "cases/forced-resignation/lwkb-994-sh-rsj-20261203-ding-jewelry.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-12-03/aid/02-01.html",
+    "theme": "forced-resignation",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版案例分析"
+  },
+  {
+    "id": "lwkb-995",
+    "title": "超龄返聘人员亦享有及时足额获得劳动报酬的基本权益，不得以“劳务费”推诿",
+    "tags": [
+      "超龄劳动者",
+      "欠薪",
+      "退休返聘",
+      "劳动监察"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-08-06",
+    "court": "上海市区级人力资源和社会保障局劳动保障监察（电子报刊载）",
+    "path": "cases/other/lwkb-995-sh-rsj-20260806-chaoling-wage.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-08-06/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-996",
+    "title": "招聘沟通中作出“不需要男性茶艺师”等倾向性表述的，监察可发执法建议书纠治隐性歧视风险",
+    "tags": [
+      "就业歧视",
+      "招聘",
+      "隐性歧视",
+      "劳动监察"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-10-08",
+    "court": "上海市区级人力资源和社会保障局劳动保障监察（电子报刊载）",
+    "path": "cases/other/lwkb-996-sh-rsj-20261008-yinxing-zhaopin.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-10-08/aid/02-02.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-997",
+    "title": "综合工时超时加班经查实后及时整改且危害轻微的，可依法不予行政处罚",
+    "tags": [
+      "超时加班",
+      "综合计算工时",
+      "过罚相当",
+      "不予处罚"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-11-05",
+    "court": "上海市区级人力资源和社会保障局劳动保障监察（电子报刊载）",
+    "path": "cases/overtime-pay/lwkb-997-sh-rsj-20261105-g-overtime.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-11-05/aid/02-02.html",
+    "theme": "overtime-pay",
+    "source_type": "上海市人力资源和社会保障局《人力资源社会保障》电子报维权版监察之窗"
+  },
+  {
+    "id": "lwkb-998",
+    "title": "招聘信息含不合法薪资结算条款的，人社部门可责令人力资源服务机构改正",
+    "tags": [
+      "招聘信息",
+      "人力资源服务",
+      "工价结算",
+      "责令改正"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-09-03",
+    "court": "上海市区级人力资源和社会保障局（典型案例公布）",
+    "path": "cases/other/lwkb-998-sh-rsj-20260903-er1-illegal-recruit.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-999",
+    "title": "招聘信息写“只要男工”且岗位非女职工禁忌劳动范围的，构成就业歧视应责令改正",
+    "tags": [
+      "就业歧视",
+      "性别歧视",
+      "招聘信息",
+      "责令改正"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-09-03",
+    "court": "上海市区级人力资源和社会保障局（典型案例公布）",
+    "path": "cases/other/lwkb-999-sh-rsj-20260903-er2-gender.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-1000",
+    "title": "网络招聘平台未履行账号核验登记义务致虚假招聘信息存留的，应责令改正",
+    "tags": [
+      "网络招聘",
+      "平台核验",
+      "虚假招聘",
+      "电子商务"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-09-03",
+    "court": "上海市区级人力资源和社会保障局（典型案例公布）",
+    "path": "cases/other/lwkb-1000-sh-rsj-20260903-er3-platform.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-1001",
+    "title": "未经许可擅自从事职业中介并收取高额费用的，可没收违法所得并罚款，涉嫌犯罪移送公安",
+    "tags": [
+      "非法职业中介",
+      "没收违法所得",
+      "行政处罚",
+      "刑事衔接"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-09-03",
+    "court": "上海市区级人力资源和社会保障局（典型案例公布）",
+    "path": "cases/other/lwkb-1001-sh-rsj-20260903-er4-unlicensed.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
+  },
+  {
+    "id": "lwkb-1002",
+    "title": "以高薪招工为名行套路租车诈骗的，人社典型案例警示并依法刑事追究",
+    "tags": [
+      "招聘诈骗",
+      "套路租车",
+      "押金",
+      "刑事"
+    ],
+    "case_no": "官方发布时未公布案号",
+    "date": "2026-09-03",
+    "court": "公安机关查处（上海市人社局作为侵害劳动者就业权益典型案例公布）",
+    "path": "cases/other/lwkb-1002-sh-rsj-20260903-er5-rentcar.md",
+    "source_url": "https://rsj.sh.gov.cn/dzb/rsj/2026-09-03/aid/02-01.html",
+    "theme": "other",
+    "source_type": "上海市人力资源和社会保障局公布的侵害劳动者就业权益典型案例"
   }
 ]
